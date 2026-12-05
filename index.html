@@ -264,17 +264,17 @@ html[data-hatch-target="tv"] .wrap{max-width:1500px}
   <header class="app-hero">
     <svg class="hero-coin" viewBox="0 0 200 200" role="img" aria-label="Logo aplikasi huruf B kuning"><circle cx="100" cy="100" r="96" fill="#f7b500"/><text x="100" y="138" font-size="112" font-family="Arial Black,Arial,sans-serif" font-weight="900" text-anchor="middle" fill="#1a1400">B</text></svg>
     <h1>Sinyal Trading Gold, BTC, Nasdaq &amp; Saham IDX</h1>
-    <p class="hero-sub">Snapshot harga: <b>Sabtu, 5 Des 2026 · 18:56 WITA</b> · Sumber: Yahoo Finance (GC=F, BTC-USD, ^NDX, BEI .JK). Install sebagai aplikasi supaya muncul di layar laptop &amp; HP-mu dengan ikon B kuning di atas — terbuka di jendela sendiri, tanpa bilah browser.</p>
+    <p class="hero-sub">Harga &amp; candle: <b>LIVE — diperbarui otomatis mengikuti harga live</b> dari Yahoo Finance (GC=F, BTC-USD, ^NDX, BEI .JK), BTC juga langsung dari Binance. Snapshot <b>Sabtu, 5 Des 2026 · 18:56 WITA</b> hanya jadi cadangan kalau koneksi gagal. Install sebagai aplikasi supaya muncul di layar laptop &amp; HP-mu dengan ikon B kuning di atas — terbuka di jendela sendiri, tanpa bilah browser.</p>
     <div class="standalone-badge">✓ Mode Aplikasi Aktif — kamu sedang membuka versi yang sudah ter-install</div>
     <div class="hero-actions">
       <button class="btn installbtn" id="installBtn" type="button">⬇ Install Aplikasi</button>
-      <button class="btn" id="refreshBtn" type="button">↻ Coba Refresh Live</button>
+      <button class="btn" id="refreshBtn" type="button">↻ Refresh Live Sekarang</button>
       <a class="btn goldbtn" id="downloadBtn" href="#" download="sinyal-trading-gold-btc-nasdaq-saham-idx.html" style="text-decoration:none">⬇ Download File (.html)</a>
       <a class="btn" id="openFileBtn" href="#" target="_blank" rel="noopener" style="text-decoration:none">↗ Buka File di Tab Baru</a>
     </div>
     <p class="install-status" id="installStatus"><span class="install-when-browser"><b>Cara install di laptop (Chrome / Edge):</b> ketuk <b>Install Aplikasi</b> di atas — kalau tombolnya tidak memunculkan jendela install, ketuk menu <b>⋮</b> di kanan atas browser → <b>Simpan dan bagikan → Install halaman sebagai aplikasi</b> (Edge: <b>… → Aplikasi → Install situs ini sebagai aplikasi</b>). Ikon <b>B kuning</b> akan muncul di desktop &amp; taskbar. Di HP Android: menu <b>⋮ → Tambahkan ke Layar Utama</b>. Di iPhone: <b>Bagikan → Tambah ke Layar Utama</b>.</span></p>
   </header>
-  <div class="note" id="refreshNote" style="margin-top:8px">Status data: snapshot build 5 Des 2026. Tombol refresh mencoba mengambil data terbaru dari Yahoo Finance lewat proxy publik — kalau gagal (offline / proxy sibuk), snapshot tetap dipakai dan diberi label.</div>
+  <div class="note" id="refreshNote" style="margin-top:8px">Status data: <b>menghubungkan ke data live…</b> Candle diperbarui otomatis mengikuti harga live selama halaman ini terbuka (BTC tiap ±10 detik, aset lain berkala). Snapshot 5 Des 2026 dipakai hanya sebagai cadangan untuk aset yang belum terhubung.</div>
   <div class="ticker" id="ticker"></div>
 
   <nav class="tabs" id="tabs">
@@ -372,7 +372,7 @@ html[data-hatch-target="tv"] .wrap{max-width:1500px}
           <div class="ind-grid" id="pivotGrid"></div>
         </div>
         <div class="card">
-          <h2>Riwayat Sinyal (dari candle snapshot)</h2>
+          <h2>Riwayat Sinyal (dari candle yang tampil)</h2>
           <div id="historyBox"></div>
         </div>
       </div>
@@ -432,7 +432,7 @@ html[data-hatch-target="tv"] .wrap{max-width:1500px}
   <div class="risk"><b style="color:var(--text)">Jujur soal risiko:</b> tidak ada indikator yang menjamin cuan. Mesin Sinyal v2 di halaman ini memang lebih selektif — sinyal buruk ditahan jadi TUNGGU, SL ditaruh struktural di balik swing + minimal 1,5× ATR biar tidak gampang kesapu spike (seperti BTC yang spike naik dulu baru turun). Tetap pakai SL, jangan all-in, dan ambil yang grade A / A+ saja kalau mau paling selektif. Besok Minggu hanya BTC yang jalan 24/7 — Emas, Nasdaq & saham IDX tutup akhir pekan, buka lagi Senin.</div>
 
   <footer>
-    Versi static dari “Sinyal Trading Gold, BTC, Nasdaq & Saham IDX”. Harga & candle: snapshot Yahoo Finance 5 Des 2026 18:56 WITA (Gold GC=F sebagai proksi XAU/USD). Berita: Geo TV, Anadolu Agency, Ajaib / Kontan, Maybank Sekuritas — tautan sumber ada di tiap kartu berita. Kalender: jadwal BLS, Federal Reserve, BEA & Census. Ini alat bantu analisis, bukan rekomendasi beli/jual dan bukan nasihat keuangan.
+    Versi static dari “Sinyal Trading Gold, BTC, Nasdaq & Saham IDX”. Harga & candle: live dari Yahoo Finance (BTC juga Binance), diperbarui otomatis selama halaman terbuka; snapshot Yahoo Finance 5 Des 2026 18:56 WITA (Gold GC=F sebagai proksi XAU/USD) menjadi cadangan saat koneksi gagal. Berita: Geo TV, Anadolu Agency, Ajaib / Kontan, Maybank Sekuritas — tautan sumber ada di tiap kartu berita. Kalender: jadwal BLS, Federal Reserve, BEA & Census. Ini alat bantu analisis, bukan rekomendasi beli/jual dan bukan nasihat keuangan.
   </footer>
 </div></div>
 
@@ -613,13 +613,16 @@ function renderAsset(){
   const assetId = state.tab==="saham" ? state.stock : state.asset;
   const asset = ASSETS[assetId];
   const sig = computeSignal(assetId, state.tf);
-  $("#assetTitle").innerHTML = asset.logo + '<div><h1>'+asset.name+'</h1><div class="sub">'+SNAPSHOT_LABEL+' · Timeframe '+state.tf+' · '+(asset.currency==="IDR"?"Bursa Efek Indonesia (BEI)":"Harga spot / futures proksi")+'</div></div>';
+  $("#assetTitle").innerHTML = asset.logo + '<div><h1>'+asset.name+'</h1><div class="sub">'+dataLabel(assetId)+' · Timeframe '+state.tf+' · '+(asset.currency==="IDR"?"Bursa Efek Indonesia (BEI)":"Harga spot / futures proksi")+'</div></div>';
   $("#priceNow").textContent = fmtPrice(asset, sig.price);
   const chgEl=$("#priceChg"); const chg=sig.chgPct;
   chgEl.textContent=(chg>=0?"▲ +":"▼ ")+fmt(chg,2)+"% hari ini · H "+fmtPrice(asset,sig.dayHigh)+" · L "+fmtPrice(asset,sig.dayLow);
   chgEl.className="price-chg "+(chg>=0?"up":"down");
   $("#chartTitle").textContent="Grafik Candle — "+asset.short+" · "+state.tf;
-  $("#chartNote").textContent = state.tf==="M5" ? "Candle M5 asli dari snapshot (140 candle terakhir ditampilkan 56)." : "Candle "+state.tf+" diagregasi dari candle M5 snapshot — jumlah candle lebih sedikit, itu batas data sumbernya.";
+  $("#chartNote").textContent = (LIVE.lastOk[assetId]
+    ? "Data LIVE: candle terakhir masih berjalan (forming) — close, high & low-nya bergerak mengikuti harga live dan grafik diperbarui otomatis. "
+    : "Koneksi live untuk aset ini belum berhasil — masih menampilkan snapshot. Candle akan mulai bergerak begitu data live masuk. ")
+    + (state.tf==="M5" ? "200 candle M5 terakhir, ditampilkan 56." : "Candle "+state.tf+" diagregasi dari candle M5.");
   drawChart(sig, asset);
   // signal card
   const badge=$("#sigBadge");
@@ -822,22 +825,128 @@ function prepareDownloadLinks(){
     $("#dlStatus").textContent="Link otomatis gagal disiapkan di browser ini — pakai Cara 3: tekan Ctrl+S untuk menyimpan halaman ini sebagai file .html.";
   }
 }
-$("#refreshBtn").addEventListener("click", async ()=>{
-  const note=$("#refreshNote"); note.textContent="Mencoba mengambil data live dari Yahoo Finance…";
-  const symMap={GOLD:"GC=F",BTC:"BTC-USD",NASDAQ:"%5ENDX",BBCA:"BBCA.JK",BBRI:"BBRI.JK",BMRI:"BMRI.JK",TLKM:"TLKM.JK",GOTO:"GOTO.JK",ASII:"ASII.JK",UNVR:"UNVR.JK",AMRT:"AMRT.JK",ICBP:"ICBP.JK",KLBF:"KLBF.JK"};
-  let ok=0;
-  for(const k of Object.keys(symMap)){
-    try{
-      const target="https://query1.finance.yahoo.com/v8/finance/chart/"+symMap[k]+"?interval=5m&range=5d";
-      const res=await fetch("https://api.allorigins.win/raw?url="+encodeURIComponent(target));
-      if(!res.ok) throw new Error("proxy");
-      const data=await res.json(); const r=data.chart.result[0]; const q=r.indicators.quote[0]; const candles=[];
-      r.timestamp.forEach((t,idx)=>{ if(q.open[idx]!=null&&q.close[idx]!=null) candles.push([t,q.open[idx],q.high[idx],q.low[idx],q.close[idx],q.volume?q.volume[idx]||0:0]); });
-      if(candles.length>20){ MARKET[k].candles=candles.slice(-140); MARKET[k].price=r.meta.regularMarketPrice; MARKET[k].high=r.meta.regularMarketDayHigh; MARKET[k].low=r.meta.regularMarketDayLow; const prev=r.meta.previousClose||r.meta.chartPreviousClose; if(prev) MARKET[k].chgPct=Math.round((r.meta.regularMarketPrice-prev)/prev*10000)/100; ok++; }
-    }catch(e){ /* keep snapshot */ }
+/* ---------- mesin LIVE: candle mengikuti harga live ----------
+   - Sinkronisasi candle penuh dari Yahoo Finance lewat 3 proxy publik yang dibalap
+     (yang pertama berhasil dipakai) — jauh lebih tahan gagal daripada 1 proxy dulu.
+   - Candle terakhir (forming) digerakkan tick harga: BTC langsung dari Binance
+     tiap ±10 detik (tanpa proxy, CORS terbuka), aset lain dari tiap sinkronisasi.
+   - Semua otomatis selama halaman terbuka; snapshot hanya cadangan. */
+const LIVE={lastOk:{}, started:false};
+const YSYM={GOLD:"GC=F",BTC:"BTC-USD",NASDAQ:"%5ENDX",BBCA:"BBCA.JK",BBRI:"BBRI.JK",BMRI:"BMRI.JK",TLKM:"TLKM.JK",GOTO:"GOTO.JK",ASII:"ASII.JK",UNVR:"UNVR.JK",AMRT:"AMRT.JK",ICBP:"ICBP.JK",KLBF:"KLBF.JK"};
+const ALL_KEYS=Object.keys(YSYM);
+function dataLabel(assetId){
+  const t=LIVE.lastOk[assetId];
+  return t ? "● LIVE · update "+new Date(t).toLocaleTimeString("id-ID") : SNAPSHOT_LABEL;
+}
+function currentAssetId(){ return state.tab==="saham" ? state.stock : state.asset; }
+function fetchTimeout(url, ms){
+  const ctl=new AbortController(); const id=setTimeout(()=>ctl.abort(), ms||9000);
+  return fetch(url,{signal:ctl.signal, cache:"no-store"}).then(r=>{ clearTimeout(id); return r; }, e=>{ clearTimeout(id); throw e; });
+}
+function fetchYahooChart(k){
+  const t1="https://query1.finance.yahoo.com/v8/finance/chart/"+YSYM[k]+"?interval=5m&range=5d";
+  const t2="https://query2.finance.yahoo.com/v8/finance/chart/"+YSYM[k]+"?interval=5m&range=5d";
+  const urls=[
+    "https://api.allorigins.win/raw?url="+encodeURIComponent(t1),
+    "https://corsproxy.io/?url="+encodeURIComponent(t1),
+    "https://api.codetabs.com/v1/proxy?quest="+encodeURIComponent(t1),
+    "https://proxy.corsfix.com/?"+t1,
+    "https://api.allorigins.win/raw?url="+encodeURIComponent(t2)
+  ];
+  return new Promise((resolve,reject)=>{
+    let left=urls.length, done=false;
+    urls.forEach(u=>{
+      fetchTimeout(u,14000).then(r=>{ if(!r.ok) throw new Error("http "+r.status); return r.json(); })
+        .then(j=>{ if(!done){ done=true; resolve(j); } })
+        .catch(()=>{ left--; if(left===0 && !done) reject(new Error("semua proxy gagal")); });
+    });
+  });
+}
+function applyYahoo(k, data){
+  const r=data && data.chart && data.chart.result && data.chart.result[0]; if(!r || !r.indicators) return false;
+  const q=r.indicators.quote[0]; const candles=[];
+  (r.timestamp||[]).forEach((t,idx)=>{ if(q.open[idx]!=null && q.close[idx]!=null) candles.push([t, q.open[idx], q.high[idx], q.low[idx], q.close[idx], q.volume ? (q.volume[idx]||0) : 0]); });
+  if(candles.length<=20) return false;
+  MARKET[k].candles=candles.slice(-200);
+  const m=r.meta||{};
+  if(m.regularMarketPrice) MARKET[k].price=m.regularMarketPrice;
+  if(m.regularMarketDayHigh) MARKET[k].high=m.regularMarketDayHigh;
+  if(m.regularMarketDayLow) MARKET[k].low=m.regularMarketDayLow;
+  const prev=m.chartPreviousClose||m.previousClose;
+  if(prev){ MARKET[k].prev=prev; MARKET[k].chgPct=Math.round((MARKET[k].price-prev)/prev*10000)/100; }
+  LIVE.lastOk[k]=Date.now();
+  return true;
+}
+/* Gerakkan candle forming mengikuti harga live. Kalau candle terakhir sudah basi
+   (market tutup / jeda terlalu lama), hanya harga di header & ticker yang diperbarui —
+   candle lama tidak diubah-ubah; riwayat diperbaiki oleh sinkronisasi Yahoo berikutnya. */
+function tickForming(k, price){
+  if(!price || isNaN(price)) return;
+  const arr=MARKET[k].candles; if(!arr.length) return;
+  const start=Math.floor(Date.now()/1000/300)*300;
+  const last=arr[arr.length-1];
+  const gap=start-last[0];
+  if(gap===0){
+    last[4]=price; if(price>last[2]) last[2]=price; if(price<last[3]) last[3]=price;
+  } else if(gap>0 && gap<=900){
+    arr.push([start, price, price, price, price, 0]);
+    if(arr.length>240) arr.splice(0, arr.length-240);
   }
-  if(ok){ note.innerHTML="Status data: <b>berhasil refresh live</b> untuk "+ok+" aset · "+new Date().toLocaleString("id-ID")+" · Sumber: Yahoo Finance via proxy publik."; renderAsset(); prepareDownloadLinks(); toast("Data berhasil di-refresh live untuk "+ok+" aset — link download juga diperbarui dengan data terbaru ini."); }
-  else { note.innerHTML="Status data: refresh live <b>gagal</b> (proxy publik tidak merespons / offline) — tetap memakai <b>snapshot 5 Des 2026 18:56 WITA</b>. Coba lagi nanti, atau pakai tombol Download untuk menyimpan versi snapshot ini."; toast("Refresh live gagal — snapshot tetap dipakai."); }
+  MARKET[k].price=price;
+  if(price>MARKET[k].high) MARKET[k].high=price;
+  if(price<MARKET[k].low) MARKET[k].low=price;
+  if(MARKET[k].prev) MARKET[k].chgPct=Math.round((price-MARKET[k].prev)/MARKET[k].prev*10000)/100;
+  LIVE.lastOk[k]=Date.now();
+}
+function updateLiveNote(){
+  const note=$("#refreshNote"); if(!note) return;
+  const keys=Object.keys(LIVE.lastOk);
+  if(!keys.length) return;
+  const latest=new Date(Math.max.apply(null, keys.map(k=>LIVE.lastOk[k])));
+  note.innerHTML="Status data: <b style=\"color:var(--green)\">● LIVE</b> — candle &amp; harga diperbarui otomatis mengikuti harga live · terakhir update "+latest.toLocaleTimeString("id-ID")+" · <b>"+keys.length+"/13 aset</b> terhubung live (Yahoo Finance; BTC juga Binance). Snapshot hanya cadangan untuk aset yang belum terhubung.";
+}
+function refreshAfterLive(k){
+  updateLiveNote();
+  if(k===currentAssetId() && ["gold","btc","nasdaq","saham"].includes(state.tab)){ renderAsset(); }
+  else { renderTicker(); renderWidget(); }
+  if(state.tab==="saham") renderStockChips();
+}
+async function syncOne(k){
+  try{ const j=await fetchYahooChart(k); if(applyYahoo(k,j)){ refreshAfterLive(k); return true; } }catch(e){ /* snapshot tetap dipakai */ }
+  return false;
+}
+async function tickBTC(){
+  /* Semua endpoint publik langsung (CORS terbuka, tanpa proxy & tanpa kunci) — dicoba berurutan. */
+  const sources=[
+    {u:"https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT", get:j=>parseFloat(j.price)},
+    {u:"https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT", get:j=>parseFloat(j.price)},
+    {u:"https://api.coinbase.com/v2/prices/BTC-USD/spot", get:j=>parseFloat(j.data && j.data.amount)},
+    {u:"https://api.kraken.com/0/public/Ticker?pair=XBTUSD", get:j=>{ const r=j.result && j.result.XXBTZUSD; return r ? parseFloat(r.c[0]) : NaN; }}
+  ];
+  for(const s of sources){
+    try{
+      const r=await fetchTimeout(s.u,6000); if(!r.ok) continue;
+      const p=s.get(await r.json());
+      if(p && !isNaN(p)){ tickForming("BTC",p); refreshAfterLive("BTC"); return; }
+    }catch(e){ /* coba sumber berikutnya */ }
+  }
+}
+let rotateIdx=0;
+function startLive(){
+  if(LIVE.started) return; LIVE.started=true;
+  syncOne(currentAssetId());
+  setTimeout(()=>tickBTC(), 2000);
+  ALL_KEYS.filter(k=>k!==currentAssetId()).forEach((k,i)=> setTimeout(()=>{ if(!document.hidden) syncOne(k); }, 5000+i*4000));
+  setInterval(()=>{ if(!document.hidden) syncOne(currentAssetId()); }, 30000);
+  setInterval(()=>{ if(!document.hidden){ rotateIdx=(rotateIdx+1)%ALL_KEYS.length; const k=ALL_KEYS[rotateIdx]; if(k!==currentAssetId()) syncOne(k); } }, 45000);
+  setInterval(()=>{ if(!document.hidden) tickBTC(); }, 10000);
+}
+$("#refreshBtn").addEventListener("click", async ()=>{
+  const note=$("#refreshNote"); note.textContent="Mengambil data live terbaru untuk semua aset…";
+  let ok=0;
+  for(const k of ALL_KEYS){ if(await syncOne(k)) ok++; }
+  if(ok){ updateLiveNote(); prepareDownloadLinks(); toast("Data live diperbarui untuk "+ok+" aset — candle sekarang mengikuti harga live, dan link download diperbarui dengan data ini."); }
+  else { note.innerHTML="Status data: refresh live <b>gagal</b> (semua proxy publik tidak merespons / offline) — tetap memakai data terakhir, atau <b>snapshot 5 Des 2026 18:56 WITA</b> untuk aset yang belum pernah terhubung. Mesin live tetap mencoba lagi otomatis — coba juga ketuk Refresh lagi sebentar lagi."; toast("Refresh live gagal — mesin live tetap mencoba otomatis."); }
 });
 
 /* ---------- widget ---------- */
@@ -845,7 +954,7 @@ function renderWidget(){
   try{
     const rows=["GOLD","BTC","NASDAQ","BBCA"].map(k=>{ const s=computeSignal(k,"M5"); const a=ASSETS[k];
       return '<div class="w-row"><span><b>'+a.short+'</b> · '+fmtPrice(a,s.price)+'</span><span style="font-weight:900;color:'+(s.dir==="BUY"?"#2ee59d":s.dir==="SELL"?"#ff7a76":"#ffb020")+'">'+s.dir+(s.dir!=="TUNGGU"?" · "+s.grade:"")+'</span></div>'; }).join("");
-    $("#widgetCard").innerHTML='<div style="font-weight:900;font-size:13px;margin-bottom:4px">Sinyal M5 · '+SNAPSHOT_LABEL+'</div>'+rows;
+    $("#widgetCard").innerHTML='<div style="font-weight:900;font-size:13px;margin-bottom:4px">Sinyal M5 · '+dataLabel("BTC")+'</div>'+rows;
   }catch(e){}
 }
 
@@ -894,7 +1003,7 @@ function renderWidget(){
 })();
 
 /* ---------- init ---------- */
-renderNews(); renderJournal(); syncTabs(); renderAsset(); prepareDownloadLinks();
+renderNews(); renderJournal(); syncTabs(); renderAsset(); prepareDownloadLinks(); startLive();
 </script>
 </body>
 </html>
