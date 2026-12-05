@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<meta name="theme-color" content="#f7b500"/>
+<meta name="description" content="Aplikasi sinyal trading Gold, Bitcoin, Nasdaq 100 dan Saham IDX — Mesin Sinyal v2, grafik M5/M15/H1, entry, SL, TP, berita dan jurnal. Bisa di-install di laptop dan HP."/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="apple-mobile-web-app-title" content="Sinyal Trading"/>
+<meta name="application-name" content="Sinyal Trading"/>
+<meta name="msapplication-TileColor" content="#0d1117"/>
+<meta name="msapplication-TileImage" content="data:image/png;base64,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"/>
+<title>Sinyal Trading Gold, BTC, Nasdaq &amp; Saham IDX</title>
+<link rel="manifest" href="data:application/octet-stream;base64,eyJiYWNrZ3JvdW5kX2NvbG9yIjoiIzBkMTExNyIsImNhdGVnb3JpZXMiOlsiZmluYW5jZSIsImJ1c2luZXNzIiwidXRpbGl0aWVzIl0sImRlc2NyaXB0aW9uIjoiU2lueWFsIHRyYWRpbmcgR29sZCwgQml0Y29pbiwgTmFzZGFxIDEwMCBkYW4gU2FoYW0gSURYIOKAlCBNZXNpbiBTaW55YWwgdjIsIGdyYWZpayBNNS9NMTUvSDEsIGVudHJ5L1NML1RQLCBiZXJpdGEgZGFuIGp1cm5hbC4iLCJkaXIiOiJsdHIiLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsImRpc3BsYXlfb3ZlcnJpZGUiOlsid2luZG93LWNvbnRyb2xzLW92ZXJsYXkiLCJzdGFuZGFsb25lIiwibWluaW1hbC11aSJdLCJpY29ucyI6W3sicHVycG9zZSI6ImFueSIsInNpemVzIjoiOTZ4OTYiLCJzcmMiOiJpY29uLTk2LnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifSx7InB1cnBvc2UiOiJhbnkiLCJzaXplcyI6IjE0NHgxNDQiLCJzcmMiOiJpY29uLTE0NC5wbmciLCJ0eXBlIjoiaW1hZ2UvcG5nIn0seyJwdXJwb3NlIjoiYW55Iiwic2l6ZXMiOiIxOTJ4MTkyIiwic3JjIjoiaWNvbi0xOTIucG5nIiwidHlwZSI6ImltYWdlL3BuZyJ9LHsicHVycG9zZSI6ImFueSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6Imljb24tNTEyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifSx7InB1cnBvc2UiOiJtYXNrYWJsZSIsInNpemVzIjoiNTEyeDUxMiIsInNyYyI6Imljb24tbWFza2FibGUtNTEyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifSx7InB1cnBvc2UiOiJhbnkiLCJzaXplcyI6IjE4MHgxODAiLCJzcmMiOiJhcHBsZS10b3VjaC1pY29uLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifV0sImlkIjoiLi4vaW5kZXguaHRtbCIsImxhbmciOiJpZCIsIm5hbWUiOiJTaW55YWwgVHJhZGluZyBHb2xkLCBCVEMsIE5hc2RhcSAmIFNhaGFtIElEWCIsIm9yaWVudGF0aW9uIjoiYW55Iiwic2NvcGUiOiIuLi8iLCJzaG9ydF9uYW1lIjoiU2lueWFsIFRyYWRpbmciLCJzaG9ydGN1dHMiOlt7Imljb25zIjpbeyJzaXplcyI6Ijk2eDk2Iiwic3JjIjoiaWNvbi05Ni5wbmciLCJ0eXBlIjoiaW1hZ2UvcG5nIn1dLCJuYW1lIjoiU2lueWFsIEVtYXMiLCJzaG9ydF9uYW1lIjoiRW1hcyIsInVybCI6Ii4uL2luZGV4Lmh0bWwjZ29sZCJ9LHsiaWNvbnMiOlt7InNpemVzIjoiOTZ4OTYiLCJzcmMiOiJpY29uLTk2LnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifV0sIm5hbWUiOiJTaW55YWwgQml0Y29pbiIsInNob3J0X25hbWUiOiJCaXRjb2luIiwidXJsIjoiLi4vaW5kZXguaHRtbCNidGMifSx7Imljb25zIjpbeyJzaXplcyI6Ijk2eDk2Iiwic3JjIjoiaWNvbi05Ni5wbmciLCJ0eXBlIjoiaW1hZ2UvcG5nIn1dLCJuYW1lIjoiU2FoYW0gSURYIiwic2hvcnRfbmFtZSI6IlNhaGFtIiwidXJsIjoiLi4vaW5kZXguaHRtbCNzYWhhbSJ9XSwic3RhcnRfdXJsIjoiLi4vaW5kZXguaHRtbCIsInRoZW1lX2NvbG9yIjoiI2Y3YjUwMCJ9"/>
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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"/>
+<link rel="icon" type="image/png" sizes="96x96" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAFN0lEQVR4nO2cW2gdRRzGf+dSa5JqiDa9WFNvLVWKCsUKVsVrwRrBKopV8YKC4ouCUBFTXypWX8QXaVFUFBTJi1hjwAdp8aHtg4pWCWKNFa1tLamoiIlpzunxYTlNsjlnd3Z3Zv+7s/ODvCS7Z7/5vvnP7OzsCThEKUkLUGVimEbUczr6s9++TAqMY7YqWQslE2JMGh6GdCCiF5c03o9UEKlfNEumtyPNMFK7UB6M95NGEGXTF4B8mg/p6DaacF6Nb4WpajBWATaZD+baoz1V24xvhc5q0FoBRTAf9LZTWwBFMb+JrvZqCaBo5jfR0e7EARTV/CZJ258ogKKb3ySJD7EDcObPJq4fsQJw5rcmji+RA3DmBxPVn0gBOPPViOKTcgDO/Gio+pXK01BHe5QCcL0/Hiq+hQbgzE9GmH9uCBImMADX+/UQ5GPbAJz5emnnpxuChGm5s5Nm77/0MRifjH9+tQKnVeGMDuheAEvPgvMWwao+uGIlrFimT6sO/LtpVSkhuqjVvZ/xSTj2Fxz4bfbfzzkbbr8KHrgZFveISAzE+iHoyB+w4xO4YTO8thMaGZvZ5gRg6+Q7OQWvfghPv+5VjBR+f62vAD8f74MXP5BWMc2sAGzt/X7e+wy+/Vnu+jN9LlwFAJxswFufSqvwyM1d0LZH4J7r5v5+qga//wl7RmD7EBw+rvZ5n+/35oJqRa/OqOS+AuZVoa8XNl0PQ1vhoqVq5/0zAd//alSaEqcCsGH87+6CZzepHz/2tzktYTT9zn0F+Ll6NZQV39w8LhhAE+sCmD8POk9XO7aUgW/IWRfAiRqM/6d2bG+3WS0qWBfA3hHvNlOF1ecblaJEGeyYgMG7s3l5UO3YNSvlK2BimEZu1gHtmKp5T0H3jMCOITg0pnbeE7cZlaVMCWQrIOl+QBw2roNXHk/3mu2wbg4IY8NaeOlRaRXT5H4IUmXZQnhyI9x1rbSS2RSmApb0eONtXXAvoBWFCeCrH+GZN2HDAOw/KK1mmsIE0OSno3DvNtj1jbQSj8IFAN725FPb527gS5CbSbjdfsDJhvfo4dAYfPEDvL8bRg+Hf974JDz/LgwO6NcahdxXQLkECzrgkuXw4HoYfsHbG1DhywNeaJLkPgA/1QpsfUj9hayd+8zqCcO6AAAqZbhjndqxX4+a1RJGGeT/b5oJLliidtwvx8zqCKKjn5KVFQDqj6QnTngP9KSwNoCDR9WOq1Zk34ywMoB6HT7aq3bswm7ZrUnrAqjVYeAd9Qro6zUqJ5RTC7GOfkp53BlrNODfmQuxXTB6RP38Gy83py2I5o1PblbCz73t/eikXIJb1ur9zMgaZC8vy/03wfJFshoKG0BfL2y+W1qFLwAbF2StWHUuDG6BLsUXuHQz0+fczAE6KJXgzmtgy31wZqe0Go85AeT1biiI7i649Up4eL38tyat+5YkeD27WoHO+Z7Zi3u8Mf7iPlizAi670HtAl0XEA/juDWkFsrTsF0WZjNOmla8ZLczi0DYAVwV6aednYAW4EPQQ5KMbgoQJDcBVQTLC/FOqABdCPFR8c0OQMMoBuCqIhqpfkSrAhaBGFJ8iD0EuhGCi+hNrDnAhtCaOL7EnYRfCbOL6keguyIXgkcSHxLehRQ8hafu1rAOKGoKOdmtbiBUtBF3t1boSLkoIOttpzDDbNvbBTAcz9izItmow1Z5UTMpzNZjuSKk8Dc1rNaShO3Vj8lANaXYY0Z6ZpTCkqjQTQ4NkENLDYyYC8GMyEGnD/WRKTBBxQsma2a34H51wX5lVh7ujAAAAAElFTkSuQmCC"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f7b500'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Arial Black,Arial' font-weight='900' text-anchor='middle' fill='%231a1400'%3EB%3C/text%3E%3C/svg%3E"/>
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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"/>
+<link rel="apple-touch-icon" sizes="192x192" href="data:image/png;base64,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"/>
+<script id="hatch-space-target">
+    (() => {
+      const params = new URLSearchParams(location.hash.slice(1));
+      const root = document.documentElement;
+      if (params.get("hatch_target") === "tv") root.dataset.hatchTarget = "tv";
+      const widget = params.get("hatch_view") === "widget";
+      root.dataset.hatchView = widget ? "widget" : "app";
+      if (widget) {
+        root.dataset.hatchWidget = params.get("hatch_widget") || "default";
+        root.dataset.hatchInstance = params.get("hatch_instance") || "";
+        const sizes = ["small", "medium", "large", "watch", "watch_round"];
+        root.dataset.hatchSize = sizes.includes(params.get("hatch_size")) ? params.get("hatch_size") : "small";
+        const style = document.createElement("style");
+        style.textContent = 'html[data-hatch-view="widget"], html[data-hatch-view="widget"] body { background: transparent; }';
+        document.head.prepend(style);
+      }
+    })();
+  </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d1117; --bg2:#12181f; --card:#161e27; --card2:#1b2530; --line:#26313d;
+  --text:#eef2f5; --muted:#9fb0bd; --faint:#6d7f8d;
+  --gold:#f7b500; --gold-dark:#1a1400;
+  --green:#22c07a; --green-bg:rgba(34,192,122,.13);
+  --red:#f0524f; --red-bg:rgba(240,82,79,.13);
+  --blue:#3d8bfd; --amber:#f5a623;
+  --radius:14px;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){
+  :root{ --bg:#f2f4f6; --bg2:#e9edf0; --card:#ffffff; --card2:#f6f8f9; --line:#d7dee3;
+    --text:#131a20; --muted:#54636f; --faint:#8494a0; --green-bg:rgba(18,150,90,.10); --red-bg:rgba(210,50,48,.09);
+    color-scheme:light; }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"Manrope",system-ui,sans-serif;font-size:15px;line-height:1.5}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+button,select,input,textarea{font:inherit;min-height:44px}
+button{cursor:pointer}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px 48px}
+
+/* top strip */
+.topstrip{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 0 10px;border-bottom:1px solid var(--line)}
+.snapshot{font-size:12.5px;color:var(--muted)}
+.snapshot b{color:var(--text)}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:9px 14px;font-weight:700;font-size:13.5px;display:inline-flex;align-items:center;gap:8px}
+.btn:hover{border-color:var(--gold)}
+.btn.goldbtn{background:var(--gold);color:var(--gold-dark);border-color:var(--gold)}
+.btn.small{min-height:36px;padding:6px 10px;font-size:12.5px}
+
+/* ticker */
+.ticker{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none}
+.ticker::-webkit-scrollbar{display:none}
+.tick{flex:0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-width:132px;text-align:left;color:var(--text)}
+.tick .t-name{font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--muted);display:flex;align-items:center;gap:6px}
+.tick .t-price{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:15px;margin-top:2px}
+.tick .t-chg{font-size:12px;font-weight:700}
+.up{color:var(--green)} .down{color:var(--red)}
+
+/* tabs */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 18px}
+.tab{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.tab.active{background:var(--text);color:var(--bg);border-color:var(--text)}
+.b-logo{width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--gold-dark);font-weight:900;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:0 0 auto}
+.n-logo{width:22px;height:22px;border-radius:6px;background:var(--blue);color:#fff;font-weight:900;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+.au-logo{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#ffd34d,#d99a00);color:var(--gold-dark);font-weight:900;display:inline-flex;align-items:center;justify-content:center;font-size:10px}
+
+/* asset layout */
+.asset-head{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end;justify-content:space-between;margin-bottom:12px}
+.asset-title{display:flex;gap:12px;align-items:center}
+.asset-title .big-logo{width:46px;height:46px;font-size:22px;border-radius:50%}
+.asset-title .big-logo.rect{border-radius:12px}
+.asset-title h1{font-size:22px;margin:0;line-height:1.15}
+.asset-title .sub{color:var(--muted);font-size:13px}
+.price-now{font-family:"JetBrains Mono",monospace;font-size:30px;font-weight:700;line-height:1}
+.price-chg{font-weight:800;font-size:14px;margin-top:4px}
+.tf-group{display:flex;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px}
+.tf{border:0;background:transparent;color:var(--muted);border-radius:7px;padding:7px 16px;font-weight:800;min-height:36px}
+.tf.active{background:var(--gold);color:var(--gold-dark)}
+
+.grid{display:grid;grid-template-columns:1.65fr 1fr;gap:14px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.grid>.stack-signal{order:-1}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.card h2{font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:800}
+canvas.chart{width:100%;height:300px;display:block}
+@media(max-width:560px){canvas.chart{height:230px}}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px}
+.legend i{width:10px;height:10px;border-radius:2px;display:inline-block;margin-right:5px;vertical-align:-1px}
+
+/* signal */
+.sig-badge{display:inline-flex;align-items:center;gap:8px;font-weight:900;font-size:20px;padding:8px 16px;border-radius:10px}
+.sig-buy{background:var(--green-bg);color:var(--green)} .sig-sell{background:var(--red-bg);color:var(--red)} .sig-wait{background:var(--card2);color:var(--amber)}
+.grade{font-size:12px;font-weight:900;padding:4px 9px;border-radius:6px;background:var(--gold);color:var(--gold-dark);letter-spacing:.04em}
+.scorebar{height:10px;border-radius:5px;background:var(--card2);position:relative;margin:14px 0 6px;overflow:hidden}
+.scorebar .mid{position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--faint)}
+.scorebar .fill{position:absolute;top:0;bottom:0}
+.score-nums{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+/* gauge skor bulat */
+.gauge-wrap{position:relative;width:172px;height:172px;margin:10px auto 0}
+.gauge{width:172px;height:172px;transform:rotate(-90deg);display:block}
+.gauge-bg{fill:none;stroke:var(--card2);stroke-width:13}
+.gauge-arc{fill:none;stroke:var(--amber);stroke-width:13;stroke-linecap:round;stroke-dasharray:414.7;stroke-dashoffset:414.7;transition:stroke-dashoffset .5s ease,stroke .3s ease}
+.gauge-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none;padding:0 28px}
+.gauge-score{font-size:38px;font-weight:700;line-height:1}
+.gauge-label{font-size:10.5px;letter-spacing:.09em;color:var(--muted);font-weight:800;margin-top:5px}
+.gauge-dir{display:block;text-align:center;font-size:13.5px;font-weight:900;line-height:1.3;margin-top:7px}
+.gauge-counts{display:flex;gap:10px;justify-content:center;margin:10px 0 4px;flex-wrap:wrap}
+.gcount{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--muted)}
+.gcount .circ{width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;color:#fff;font-family:"JetBrains Mono",monospace}
+.gcount .circ.upc{background:var(--green)} .gcount .circ.dnc{background:var(--red)}
+.levels{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.level{background:var(--card2);border-radius:10px;padding:10px 12px}
+.level .l-name{font-size:11px;font-weight:800;letter-spacing:.05em;color:var(--muted)}
+.level .l-val{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:16.5px;margin-top:2px}
+.level.entry{border:1px solid var(--gold)}
+.factor-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.factor-list li{display:flex;gap:9px;font-size:13.5px;align-items:flex-start}
+.dot{width:9px;height:9px;border-radius:50%;margin-top:6px;flex:0 0 auto}
+.dot.g{background:var(--green)} .dot.r{background:var(--red)} .dot.n{background:var(--faint)}
+.filter-box{background:var(--red-bg);border-radius:10px;padding:10px 12px;font-size:13.5px;margin-top:12px}
+.filter-box.ok{background:var(--green-bg)}
+.ind-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.ind{background:var(--card2);border-radius:10px;padding:9px 11px}
+.ind .i-name{font-size:11px;color:var(--muted);font-weight:700}
+.ind .i-val{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:15px}
+.check-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:13.5px}
+.check-list li{display:flex;gap:9px}
+.check-list .ck{color:var(--green);font-weight:900}
+.check-list .cx{color:var(--faint);font-weight:900}
+.stack{display:grid;gap:14px}
+
+/* stocks */
+.stock-chips{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:8px 12px;font-weight:800;font-size:13px;min-height:40px}
+.chip small{display:block;font-family:"JetBrains Mono",monospace;font-weight:500;font-size:11px;color:var(--muted)}
+.chip.active{border-color:var(--gold);background:var(--card2);box-shadow:inset 0 0 0 1px var(--gold)}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.news-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:8px}
+.news-card h3{margin:0;font-size:16.5px;line-height:1.35}
+.news-card p{margin:0;color:var(--muted);font-size:13.5px}
+.bias{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:900;padding:4px 10px;border-radius:999px;width:fit-content}
+.bias.bull{background:var(--green-bg);color:var(--green)} .bias.bear{background:var(--red-bg);color:var(--red)} .bias.mix{background:var(--card2);color:var(--amber)}
+.news-meta{font-size:12px;color:var(--faint);display:flex;gap:8px;flex-wrap:wrap}
+.impact{font-weight:900}
+.impact.high{color:var(--red)} .impact.med{color:var(--amber)}
+.cal{display:grid;gap:10px}
+.cal-row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:center}
+@media(max-width:640px){.cal-row{grid-template-columns:1fr}}
+.cal-row .when{font-size:12.5px;color:var(--muted);font-weight:700}
+.cal-row .ev{font-weight:800}
+.cal-nums{display:flex;gap:14px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.cal-nums b{color:var(--text);font-family:"JetBrains Mono",monospace}
+
+/* journal */
+form.j-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}
+form.j-form label{font-size:12px;font-weight:700;color:var(--muted);display:grid;gap:5px}
+form.j-form input,form.j-form select{background:var(--card2);border:1px solid var(--line);border-radius:9px;color:var(--text);padding:9px 11px;width:100%}
+table.j-table{width:100%;border-collapse:collapse;font-size:13.5px}
+table.j-table th{text-align:left;color:var(--muted);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;padding:8px 6px;border-bottom:1px solid var(--line)}
+table.j-table td{padding:9px 6px;border-bottom:1px solid var(--line);font-family:"JetBrains Mono",monospace}
+@media(max-width:640px){
+  table.j-table thead{display:none}
+  table.j-table tr{display:block;background:var(--card2);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+  table.j-table td{display:flex;justify-content:space-between;border:0;padding:3px 0}
+  table.j-table td::before{content:attr(data-l);color:var(--muted);font-family:"Manrope",sans-serif;font-weight:700;font-size:12px}
+}
+.stat-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.stat{background:var(--card2);border-radius:10px;padding:10px 14px}
+.stat .s-n{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.05em}
+.stat .s-v{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:18px}
+.empty{color:var(--muted);font-size:14px;padding:18px;text-align:center;border:1px dashed var(--line);border-radius:12px}
+.note{font-size:12.5px;color:var(--muted)}
+.risk{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:12px 15px;font-size:13.5px;color:var(--muted);margin-top:16px}
+.section{display:none}.section.active{display:block}
+h2.sec-title{font-size:19px;margin:4px 0 14px}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);padding:11px 18px;border-radius:10px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+
+/* ===== SPLASH — logo B besar di tengah, tanpa tulisan ===== */
+#splash{position:fixed;inset:0;z-index:200;background:var(--bg);display:flex;align-items:center;justify-content:center;transition:opacity .45s ease,visibility .45s}
+#splash.hide{opacity:0;visibility:hidden;pointer-events:none}
+#splash .splash-coin{width:176px;height:176px;filter:drop-shadow(0 18px 44px rgba(247,181,0,.38))}
+@media(max-width:560px){#splash .splash-coin{width:148px;height:148px}}
+html[data-hatch-view="widget"] #splash{display:none}
+
+/* ===== APP HERO — B kuning besar jadi pusat tampilan ===== */
+.app-hero{text-align:center;padding:26px 12px 18px;border-bottom:1px solid var(--line)}
+.hero-coin{width:148px;height:148px;margin:0 auto;display:block;filter:drop-shadow(0 14px 34px rgba(247,181,0,.35))}
+@media(max-width:560px){.hero-coin{width:118px;height:118px}}
+@media(min-width:1100px){.hero-coin{width:168px;height:168px}}
+.app-hero h1{font-size:24px;line-height:1.2;margin:14px auto 6px;max-width:640px;font-weight:800;letter-spacing:-.01em}
+@media(max-width:560px){.app-hero h1{font-size:20px}}
+.app-hero .hero-sub{color:var(--muted);font-size:13.5px;max-width:620px;margin:0 auto;line-height:1.55}
+.app-hero .hero-sub b{color:var(--text)}
+.hero-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.btn.installbtn{background:var(--gold);color:var(--gold-dark);border-color:var(--gold);font-size:15px;padding:12px 22px;border-radius:12px;min-height:50px;box-shadow:0 8px 24px rgba(247,181,0,.28)}
+.btn.installbtn:hover{filter:brightness(1.06)}
+.hero-actions .btn{min-height:50px;padding:11px 16px;border-radius:12px}
+.install-status{font-size:12.5px;color:var(--muted);margin:12px auto 0;max-width:640px;line-height:1.6}
+.install-status b{color:var(--text)}
+body.is-standalone #installBtn{display:none}
+body.is-standalone .install-when-browser{display:none}
+.standalone-badge{display:none;background:var(--green-bg);color:var(--green);font-weight:800;font-size:12.5px;padding:6px 12px;border-radius:999px;width:fit-content;margin:12px auto 0}
+body.is-standalone .standalone-badge{display:block}
+html[data-hatch-target="tv"] .hero-coin{width:200px;height:200px}
+html[data-hatch-target="tv"] .app-hero h1{font-size:32px}
+
+/* widget */
+#widgetView{display:none}
+html[data-hatch-view="widget"] #appView{display:none}
+html[data-hatch-view="widget"] #widgetView{display:block}
+html[data-hatch-view="widget"] body{background:transparent}
+.widget-card{padding:9px 11px;font-family:"Manrope",sans-serif;background:#12181f;color:#eef2f5;border-radius:14px;border:1px solid #26313d}
+.widget-card .w-row{display:flex;justify-content:space-between;align-items:center;padding:4.5px 0;border-bottom:1px solid #26313d;font-size:12.5px;line-height:1.3}
+.widget-card .w-row:last-child{border:0}
+html[data-hatch-size="small"] .widget-card .w-row:nth-child(n+4){display:none}
+html[data-hatch-target="tv"] body{font-size:19px}
+html[data-hatch-target="tv"] .wrap{max-width:1500px}
+</style>
+</head>
+<body>
+
+<!-- SPLASH — cuma logo B kuning besar, tanpa tulisan -->
+<div id="splash" role="img" aria-label="Logo aplikasi huruf B kuning">
+  <svg class="splash-coin" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#f7b500"/><text x="100" y="138" font-size="112" font-family="Arial Black,Arial,sans-serif" font-weight="900" text-anchor="middle" fill="#1a1400">B</text></svg>
+</div>
+
+<!-- WIDGET -->
+<section id="widgetView"><div class="widget-card" id="widgetCard"></div></section>
+
+<!-- APP -->
+<div id="appView"><div class="wrap">
+
+  <header class="app-hero">
+    <svg class="hero-coin" viewBox="0 0 200 200" role="img" aria-label="Logo aplikasi huruf B kuning"><circle cx="100" cy="100" r="96" fill="#f7b500"/><text x="100" y="138" font-size="112" font-family="Arial Black,Arial,sans-serif" font-weight="900" text-anchor="middle" fill="#1a1400">B</text></svg>
+    <h1>Sinyal Trading Gold, BTC, Nasdaq &amp; Saham IDX</h1>
+    <p class="hero-sub">Snapshot harga: <b>Sabtu, 5 Des 2026 · 18:56 WITA</b> · Sumber: Yahoo Finance (GC=F, BTC-USD, ^NDX, BEI .JK). Install sebagai aplikasi supaya muncul di layar laptop &amp; HP-mu dengan ikon B kuning di atas — terbuka di jendela sendiri, tanpa bilah browser.</p>
+    <div class="standalone-badge">✓ Mode Aplikasi Aktif — kamu sedang membuka versi yang sudah ter-install</div>
+    <div class="hero-actions">
+      <button class="btn installbtn" id="installBtn" type="button">⬇ Install Aplikasi</button>
+      <button class="btn" id="refreshBtn" type="button">↻ Coba Refresh Live</button>
+      <a class="btn goldbtn" id="downloadBtn" href="#" download="sinyal-trading-gold-btc-nasdaq-saham-idx.html" style="text-decoration:none">⬇ Download File (.html)</a>
+      <a class="btn" id="openFileBtn" href="#" target="_blank" rel="noopener" style="text-decoration:none">↗ Buka File di Tab Baru</a>
+    </div>
+    <p class="install-status" id="installStatus"><span class="install-when-browser"><b>Cara install di laptop (Chrome / Edge):</b> ketuk <b>Install Aplikasi</b> di atas — kalau tombolnya tidak memunculkan jendela install, ketuk menu <b>⋮</b> di kanan atas browser → <b>Simpan dan bagikan → Install halaman sebagai aplikasi</b> (Edge: <b>… → Aplikasi → Install situs ini sebagai aplikasi</b>). Ikon <b>B kuning</b> akan muncul di desktop &amp; taskbar. Di HP Android: menu <b>⋮ → Tambahkan ke Layar Utama</b>. Di iPhone: <b>Bagikan → Tambah ke Layar Utama</b>.</span></p>
+  </header>
+  <div class="note" id="refreshNote" style="margin-top:8px">Status data: snapshot build 5 Des 2026. Tombol refresh mencoba mengambil data terbaru dari Yahoo Finance lewat proxy publik — kalau gagal (offline / proxy sibuk), snapshot tetap dipakai dan diberi label.</div>
+  <div class="ticker" id="ticker"></div>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-tab="gold" type="button"><span class="au-logo">Au</span> Emas</button>
+    <button class="tab" data-tab="btc" type="button"><span class="b-logo">B</span> Bitcoin</button>
+    <button class="tab" data-tab="nasdaq" type="button"><span class="n-logo">N</span> Nasdaq</button>
+    <button class="tab" data-tab="saham" type="button">🇮🇩 Saham IDX</button>
+    <button class="tab" data-tab="berita" type="button">📰 Berita</button>
+    <button class="tab" data-tab="jurnal" type="button">📓 Jurnal</button>
+  </nav>
+
+  <!-- ASSET SECTIONS (gold/btc/nasdaq share renderer) -->
+  <section class="section active" id="sec-asset">
+    <div class="asset-head">
+      <div class="asset-title" id="assetTitle"></div>
+      <div>
+        <div class="price-now mono" id="priceNow">—</div>
+        <div class="price-chg" id="priceChg">—</div>
+      </div>
+      <div class="tf-group" role="group" aria-label="Timeframe">
+        <button class="tf active" data-tf="M5" type="button">M5</button>
+        <button class="tf" data-tf="M15" type="button">M15</button>
+        <button class="tf" data-tf="H1" type="button">H1</button>
+      </div>
+    </div>
+
+    <div id="stockPicker" style="display:none">
+      <div class="stock-chips" id="stockChips"></div>
+    </div>
+
+    <div class="grid">
+      <div class="stack">
+        <div class="card">
+          <h2 id="chartTitle">Grafik Candle</h2>
+          <canvas class="chart" id="chart"></canvas>
+          <div class="legend">
+            <span><i style="background:var(--green)"></i>Candle naik</span>
+            <span><i style="background:var(--red)"></i>Candle turun</span>
+            <span><i style="background:#f7b500"></i>EMA 9</span>
+            <span><i style="background:#3d8bfd"></i>EMA 21</span>
+            <span><i style="background:#b07fe8"></i>EMA 50</span>
+            <span>— Entry · - - SL / TP</span>
+          </div>
+          <div class="note" id="chartNote" style="margin-top:8px"></div>
+        </div>
+        <div class="card">
+          <h2>Faktor Sinyal — Mesin Sinyal v2</h2>
+          <ul class="factor-list" id="factorList"></ul>
+          <div id="filterBox"></div>
+        </div>
+        <div class="card">
+          <h2>Checklist Sesi</h2>
+          <ul class="check-list" id="checkList"></ul>
+        </div>
+      </div>
+
+      <div class="stack stack-signal">
+        <div class="card">
+          <h2>Sinyal Saat Ini</h2>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <span class="sig-badge sig-wait" id="sigBadge">—</span>
+            <span class="grade" id="sigGrade">—</span>
+          </div>
+          <div class="gauge-wrap" role="img" aria-label="Gauge skor sinyal berbentuk lingkaran">
+            <svg class="gauge" viewBox="0 0 172 172" aria-hidden="true">
+              <circle class="gauge-bg" cx="86" cy="86" r="66"></circle>
+              <circle class="gauge-arc" id="gaugeArc" cx="86" cy="86" r="66"></circle>
+            </svg>
+            <div class="gauge-center">
+              <div class="gauge-score mono" id="gaugeScore">0</div>
+              <div class="gauge-label">SKOR SINYAL</div>
+            </div>
+          </div>
+          <div class="gauge-dir" id="gaugeDir">—</div>
+          <div class="gauge-counts">
+            <span class="gcount"><span class="circ upc" id="upCount">0</span> faktor naik</span>
+            <span class="gcount"><span class="circ dnc" id="dnCount">0</span> faktor turun</span>
+          </div>
+          <div class="scorebar"><div class="mid"></div><div class="fill" id="scoreFill"></div></div>
+          <div class="score-nums"><span>SELL −100</span><span id="scoreText">Skor 0</span><span>BUY +100</span></div>
+          <div class="levels">
+            <div class="level entry"><div class="l-name">ENTRY</div><div class="l-val" id="lvEntry">—</div></div>
+            <div class="level"><div class="l-name">STOP LOSS (struktural)</div><div class="l-val down" id="lvSL">—</div></div>
+            <div class="level"><div class="l-name">TAKE PROFIT 1 · 1,5R</div><div class="l-val up" id="lvTP1">—</div></div>
+            <div class="level"><div class="l-name">TAKE PROFIT 2 · 2R</div><div class="l-val up" id="lvTP2">—</div></div>
+          </div>
+          <p class="note" id="planText" style="margin-top:12px"></p>
+        </div>
+        <div class="card">
+          <h2>Indikator</h2>
+          <div class="ind-grid" id="indGrid"></div>
+        </div>
+        <div class="card">
+          <h2>Pivot Harian</h2>
+          <div class="ind-grid" id="pivotGrid"></div>
+        </div>
+        <div class="card">
+          <h2>Riwayat Sinyal (dari candle snapshot)</h2>
+          <div id="historyBox"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BERITA -->
+  <section class="section" id="sec-berita">
+    <h2 class="sec-title">Berita — arah dampaknya jelas</h2>
+    <p class="note" style="margin-bottom:14px">Label bias = arah tekanan berita ke harga aset terkait: <b style="color:var(--green)">Bullish = mendorong naik</b> · <b style="color:var(--red)">Bearish = menekan turun</b>. Berita 3–4 Des 2026, sumber tertera di tiap kartu.</p>
+    <div class="news-grid" id="newsGrid"></div>
+
+    <h2 class="sec-title" style="margin-top:26px">Kalender Ekonomi — yang menggerakkan Gold, BTC & Nasdaq</h2>
+    <p class="note" style="margin-bottom:12px">Jam dalam WITA (Waktu Indonesia Tengah). Actual terisi untuk rilis yang sudah keluar; sisanya jadwal resmi BLS / Federal Reserve / BEA / Census.</p>
+    <div class="cal" id="calList"></div>
+  </section>
+
+  <!-- JURNAL -->
+  <section class="section" id="sec-jurnal">
+    <h2 class="sec-title">Jurnal Trading</h2>
+    <p class="note" style="margin-bottom:12px">Catatan di halaman ini hidup selama tab ini terbuka (versi static tidak punya server penyimpanan). Pakai <b>Export CSV</b> untuk menyimpan jurnalmu sebagai file — file itu yang kamu simpan & buka lagi kapan pun.</p>
+    <div class="stat-row" id="jStats"></div>
+    <div class="card">
+      <h2>Tambah Catatan Trade</h2>
+      <form class="j-form" id="jForm">
+        <label>Aset
+          <select id="jAsset"><option>Gold</option><option>BTC</option><option>Nasdaq</option><option>BBCA</option><option>BBRI</option><option>BMRI</option><option>TLKM</option><option>GOTO</option><option>ASII</option><option>UNVR</option><option>AMRT</option><option>ICBP</option><option>KLBF</option></select></label>
+        <label>Arah
+          <select id="jDir"><option>BUY</option><option>SELL</option></select></label>
+        <label>Entry <input id="jEntry" type="number" step="any" required placeholder="0"></label>
+        <label>Exit <input id="jExit" type="number" step="any" placeholder="kosong = masih open"></label>
+        <label>Hasil
+          <select id="jResult"><option value="OPEN">Masih Open</option><option value="TP">TP Kena</option><option value="SL">Kena SL</option><option value="BE">Breakeven</option><option value="MANUAL">Tutup Manual</option></select></label>
+        <label>Catatan <input id="jNote" type="text" placeholder="mis. entry setelah spike sweep"></label>
+        <label>&nbsp;<button class="btn goldbtn" type="submit">+ Tambah ke Jurnal</button></label>
+      </form>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+        <button class="btn small" id="exportCsv" type="button">⬇ Export CSV</button>
+        <button class="btn small" id="clearJournal" type="button">Bersihkan Jurnal Sesi Ini</button>
+      </div>
+      <div id="jTableWrap"></div>
+    </div>
+  </section>
+
+  <div id="dlPanel" style="margin-top:16px;background:var(--card);border:1px solid var(--gold);border-radius:12px;padding:13px 15px">
+    <b>📥 Cara install &amp; download — pilih salah satu cara ini:</b>
+    <ol class="note" style="margin:8px 0 0;padding-left:18px;line-height:1.8">
+      <li><b style="color:var(--text)">Cara Install (yang utama):</b> ketuk tombol <b style="color:var(--text)">“⬇ Install Aplikasi”</b> di bawah logo B besar di bagian paling atas halaman ini. Aplikasi akan terpasang dengan ikon B kuning di desktop / layar utama.</li>
+      <li><b style="color:var(--text)">Cara Download file:</b> ketuk tombol <b style="color:var(--text)">“⬇ Download File (.html)”</b> di bagian atas, di samping tombol Install. Link-nya sudah disiapkan otomatis sejak halaman ini dibuka — tinggal ketuk, file langsung turun.</li>
+      <li><b style="color:var(--text)">Cara 2 (kalau dibuka di dalam aplikasi &amp; Cara 1 tidak turun):</b> ketuk <b style="color:var(--text)">“↗ Buka File di Tab Baru”</b> — file-nya terbuka sebagai halaman penuh di tab baru, lalu di tab baru itu ketuk tombol Download lagi, atau tekan <b style="color:var(--text)">Ctrl+S → Simpan</b>.</li>
+      <li><b style="color:var(--text)">Cara 3 (di laptop / Chrome):</b> tekan <b style="color:var(--text)">Ctrl+S</b> langsung di halaman ini, pilih “Simpan” — halaman tersimpan sebagai file .html utuh.</li>
+      <li>Sudah ter-download? Cek folder <b style="color:var(--text)">Downloads</b> (di Chrome tekan <b style="color:var(--text)">Ctrl+J</b>). File <b style="color:var(--text)">sinyal-trading-gold-btc-nasdaq-saham-idx.html</b> tinggal diklik dua kali untuk dibuka — tanpa install apa pun.</li>
+    </ol>
+    <p class="note" id="dlStatus" style="margin:8px 0 0">Menyiapkan link download…</p>
+  </div>
+
+  <div class="risk"><b style="color:var(--text)">Jujur soal risiko:</b> tidak ada indikator yang menjamin cuan. Mesin Sinyal v2 di halaman ini memang lebih selektif — sinyal buruk ditahan jadi TUNGGU, SL ditaruh struktural di balik swing + minimal 1,5× ATR biar tidak gampang kesapu spike (seperti BTC yang spike naik dulu baru turun). Tetap pakai SL, jangan all-in, dan ambil yang grade A / A+ saja kalau mau paling selektif. Besok Minggu hanya BTC yang jalan 24/7 — Emas, Nasdaq & saham IDX tutup akhir pekan, buka lagi Senin.</div>
+
+  <footer>
+    Versi static dari “Sinyal Trading Gold, BTC, Nasdaq & Saham IDX”. Harga & candle: snapshot Yahoo Finance 5 Des 2026 18:56 WITA (Gold GC=F sebagai proksi XAU/USD). Berita: Geo TV, Anadolu Agency, Ajaib / Kontan, Maybank Sekuritas — tautan sumber ada di tiap kartu berita. Kalender: jadwal BLS, Federal Reserve, BEA & Census. Ini alat bantu analisis, bukan rekomendasi beli/jual dan bukan nasihat keuangan.
+  </footer>
+</div></div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+const MARKET = {"GOLD":{"price":3783.3,"prev":3770.9,"high":3821.8,"low":3653.6,"chgPct":0.33,"candles":[[1796385600,3679.2,3681.9,3678.7,3680.7,320],[1796385900,3680.9,3681.4,3677.1,3677.8,316],[1796386200,3677.7,3678.5,3673.6,3673.6,506],[1796386500,3673.8,3675.9,3671.4,3672.9,555],[1796386800,3672.9,3673.8,3669.5,3669.5,468],[1796387100,3669.1,3670.1,3666.8,3669.2,483],[1796387400,3669.2,3672.6,3667.8,3672.2,419],[1796387700,3672.0,3673.6,3669.9,3672.0,385],[1796388000,3671.9,3674.0,3671.6,3672.3,320],[1796388300,3672.4,3674.6,3670.4,3674.2,294],[1796388600,3674.1,3676.7,3673.2,3676.2,273],[1796388900,3675.9,3676.1,3671.4,3672.1,566],[1796389200,3672.0,3674.0,3661.6,3663.9,1412],[1796389500,3663.8,3666.3,3656.7,3658.6,1069],[1796389800,3658.6,3660.5,3654.1,3656.2,1070],[1796390100,3655.9,3662.5,3655.4,3662.1,855],[1796390400,3661.8,3663.5,3656.6,3662.6,845],[1796390700,3661.9,3663.3,3657.4,3662.0,818],[1796391000,3662.0,3730.5,3661.6,3728.7,12040],[1796391300,3727.9,3734.2,3713.5,3727.8,4843],[1796391600,3727.9,3737.3,3722.1,3733.7,2853],[1796391900,3734.1,3735.6,3722.5,3729.1,2473],[1796392200,3729.6,3738.6,3724.8,3732.9,1967],[1796392500,3732.2,3739.5,3727.1,3732.9,2084],[1796392800,3733.5,3740.6,3730.1,3736.1,2218],[1796393100,3736.8,3753.0,3735.1,3752.6,3404],[1796393400,3752.1,3755.7,3748.9,3749.3,1484],[1796393700,3749.6,3750.1,3734.9,3736.8,1619],[1796394000,3736.5,3737.3,3730.5,3733.3,1096],[1796394300,3732.4,3744.0,3732.4,3740.3,1340],[1796394600,3740.6,3753.3,3739.8,3748.1,2021],[1796394900,3748.8,3753.3,3745.0,3753.0,1349],[1796395200,3752.3,3760.0,3749.5,3751.3,2026],[1796395500,3751.5,3753.1,3746.0,3747.6,1409],[1796395800,3747.6,3759.4,3747.3,3756.8,2657],[1796396100,3756.7,3759.2,3749.4,3749.9,849],[1796396400,3750.2,3751.7,3743.2,3745.3,2392],[1796396700,3745.3,3751.5,3741.3,3744.1,1852],[1796397000,3744.8,3753.0,3744.0,3746.6,885],[1796397300,3746.1,3752.4,3744.1,3747.2,848],[1796397600,3748.0,3750.0,3736.2,3736.7,1113],[1796397900,3737.1,3742.2,3736.5,3742.1,654],[1796398200,3742.1,3755.9,3741.2,3751.2,1987],[1796398500,3751.1,3757.7,3749.6,3753.3,1054],[1796398800,3753.2,3756.4,3751.0,3754.6,612],[1796399100,3754.6,3764.6,3753.9,3763.3,1152],[1796399400,3763.5,3766.4,3759.9,3760.2,1855],[1796399700,3760.7,3763.5,3756.9,3756.9,886],[1796400000,3757.1,3771.0,3756.9,3767.5,1209],[1796400300,3767.7,3779.5,3767.6,3778.0,2921],[1796400600,3777.9,3780.9,3774.3,3779.4,2111],[1796400900,3779.6,3784.5,3779.0,3780.3,1446],[1796401200,3780.2,3784.7,3778.5,3781.1,1312],[1796401500,3781.1,3782.1,3775.6,3777.0,674],[1796401800,3776.8,3779.4,3772.7,3774.0,1042],[1796402100,3774.0,3776.5,3773.7,3774.7,478],[1796402400,3774.6,3776.9,3773.7,3774.5,640],[1796402700,3774.0,3790.5,3773.9,3790.1,1505],[1796403000,3790.4,3794.0,3785.3,3790.6,1279],[1796403300,3790.6,3792.3,3787.8,3790.7,890],[1796403600,3791.0,3793.8,3789.6,3790.2,682],[1796403900,3790.6,3793.3,3788.6,3791.2,632],[1796404200,3791.0,3791.0,3786.7,3787.5,639],[1796404500,3787.9,3793.3,3786.9,3791.7,870],[1796404800,3791.9,3797.5,3791.9,3796.7,574],[1796405100,3796.5,3796.8,3791.1,3793.0,413],[1796405400,3792.9,3794.2,3790.8,3791.9,429],[1796405700,3791.8,3792.3,3784.3,3784.6,464],[1796406000,3784.8,3790.6,3784.2,3788.4,422],[1796406300,3788.3,3789.0,3786.4,3788.4,179],[1796406600,3789.1,3789.9,3786.0,3786.3,322],[1796406900,3786.2,3788.7,3785.5,3787.5,250],[1796407200,3787.7,3789.0,3781.6,3783.9,1149],[1796407500,3784.0,3786.4,3782.1,3786.4,525],[1796407800,3786.1,3786.1,3782.6,3783.4,318],[1796408100,3783.3,3783.6,3781.3,3781.9,405],[1796408400,3782.1,3782.6,3779.0,3780.6,601],[1796408700,3781.2,3784.7,3780.5,3782.7,1242],[1796409000,3782.7,3787.6,3782.0,3784.4,988],[1796409300,3784.7,3786.0,3783.0,3784.4,163],[1796409600,3784.5,3786.5,3781.3,3781.7,118],[1796409900,3782.0,3791.1,3782.0,3790.2,573],[1796410200,3790.0,3793.1,3788.8,3790.5,516],[1796410500,3790.1,3793.2,3790.1,3791.3,274],[1796410800,3791.6,3796.2,3790.5,3795.3,372],[1796411100,3795.7,3808.0,3794.3,3806.7,1891],[1796411400,3807.4,3811.5,3805.7,3808.4,1279],[1796411700,3808.6,3810.7,3806.8,3810.0,542],[1796412000,3810.1,3813.9,3810.0,3813.0,523],[1796412300,3812.9,3814.0,3807.1,3807.7,770],[1796412600,3808.1,3809.5,3800.8,3801.9,553],[1796412900,3802.5,3806.9,3801.7,3806.2,229],[1796413200,3805.9,3808.7,3805.0,3808.0,244],[1796413500,3808.0,3809.1,3804.7,3805.0,337],[1796413800,3804.6,3810.4,3804.0,3809.1,200],[1796414100,3809.4,3809.7,3804.5,3808.9,522],[1796414400,3809.5,3813.1,3806.1,3811.5,714],[1796414700,3812.0,3813.6,3807.5,3812.6,379],[1796415000,3811.7,3812.0,3808.3,3810.0,355],[1796415300,3809.7,3812.0,3807.7,3810.5,610],[1796415600,3811.1,3813.0,3807.0,3808.0,670],[1796415900,3807.8,3809.8,3805.3,3805.5,305],[1796416200,3804.6,3808.9,3803.2,3807.3,558],[1796416500,3807.6,3813.1,3807.0,3811.9,376],[1796416800,3813.2,3813.2,3808.1,3808.5,310],[1796417100,3808.9,3812.4,3807.0,3811.8,212],[1796417400,3811.5,3812.3,3808.0,3808.5,315],[1796417700,3808.6,3814.8,3808.4,3811.2,609],[1796418000,3811.1,3811.9,3807.6,3807.8,279],[1796418300,3808.0,3810.7,3805.5,3805.6,417],[1796418600,3806.1,3810.2,3805.8,3808.8,131],[1796418900,3808.9,3810.1,3807.8,3809.2,87],[1796419200,3809.5,3810.4,3809.1,3810.1,124],[1796419500,3809.8,3811.8,3808.3,3808.7,134],[1796419800,3809.1,3813.5,3809.1,3813.3,124],[1796420100,3813.4,3818.7,3813.4,3815.0,392],[1796420400,3814.9,3817.7,3814.3,3814.7,134],[1796420700,3814.4,3819.3,3813.7,3815.7,628],[1796421000,3815.8,3820.9,3815.7,3820.4,427],[1796421300,3819.3,3821.8,3783.3,3783.3,440]]},"BTC":{"price":43636.4,"prev":45419.41,"high":45419.41,"low":42604.61,"chgPct":-3.93,"candles":[[1796432700,43886.6,44584.4,43834.41,44477.8,348971008],[1796433000,44519.8,44697.02,44375.53,44458.85,882180096],[1796433300,44424.57,44692.12,44334.55,44560.53,0],[1796433600,44541.66,44642.95,44229.16,44271.07,774635520],[1796433900,44266.25,44385.28,43933.79,44050.66,0],[1796434200,44046.26,44094.85,43814.59,44066.51,415490048],[1796434500,44045.1,44243.86,43893.33,43907.11,1082802176],[1796434800,43876.46,43876.46,43365.23,43669.44,0],[1796435100,43677.92,43870.75,43445.41,43850.82,1058250752],[1796435400,43809.38,43810.75,43282.82,43316.68,269074432],[1796435700,43218.67,43401.41,43013.26,43280.87,0],[1796436000,43293.47,43443.1,43112.8,43408.43,1074642944],[1796436300,43426.2,43890.35,43426.2,43890.35,0],[1796436600,43839.35,44774.65,43767.73,44683.1,1676984320],[1796436900,44736.15,44904.91,44242.52,44552.84,0],[1796437200,44475.37,44475.37,43966.23,44094.88,3495903232],[1796437500,44082.37,44271.46,43879.08,44080.58,0],[1796437800,44017.48,44017.48,43761.6,43850.31,0],[1796438100,43837.33,44011.83,43596.98,43596.98,1309655040],[1796438400,43615.98,43716.89,43235.91,43415.59,0],[1796438700,43408.71,43846.38,43397.2,43798.98,4001873920],[1796439000,43827.44,43827.44,43553.86,43719.99,872792064],[1796439300,43690.64,44083.64,43690.64,43949.77,121061376],[1796439600,43900.63,44201.35,43900.63,44024.98,0],[1796439900,44037.69,44037.69,43572.69,43813.91,3436322816],[1796440200,43708.79,44133.42,43674.0,44026.09,526147584],[1796440500,44028.82,44131.6,43798.82,44073.19,0],[1796440800,44061.51,44448.96,44046.95,44267.75,635887616],[1796441100,44238.65,44483.3,44182.45,44340.9,0],[1796441400,44338.95,44476.33,44157.29,44206.91,264044544],[1796441700,44213.97,44249.77,44055.67,44084.33,3175211008],[1796442000,44102.43,44194.45,43899.15,44070.99,905371648],[1796442300,44077.77,44367.51,44077.77,44228.92,0],[1796442600,44235.85,44242.93,43936.92,44130.66,0],[1796442900,44131.6,44190.17,44018.78,44062.99,0],[1796443200,44045.83,44192.91,43941.58,44192.91,32718848],[1796443500,44200.96,44463.52,44126.8,44460.79,0],[1796443800,44607.17,44726.25,44471.39,44661.62,215244800],[1796444100,44648.99,44678.83,44308.93,44334.29,0],[1796444400,44322.39,44424.97,44254.59,44385.66,123355136],[1796444700,44397.23,44830.34,44397.23,44799.07,0],[1796445000,44771.83,44794.01,44519.1,44647.56,861110272],[1796445300,44656.93,44727.94,44540.17,44651.83,988151808],[1796445600,44621.36,44645.36,44485.29,44537.77,0],[1796445900,44552.98,44554.81,44273.95,44273.95,29310976],[1796446200,44285.89,44444.23,44267.31,44397.51,770744320],[1796446500,44386.19,44517.39,44300.27,44494.42,524369920],[1796446800,44486.08,44812.78,44449.84,44740.31,0],[1796447100,44697.75,44974.14,44634.54,44828.52,0],[1796447400,44813.56,44820.0,44606.4,44691.79,0],[1796447700,44655.53,44830.82,44637.21,44830.82,5023727616],[1796448000,44808.16,45092.88,44761.22,45038.06,0],[1796448300,45003.08,45169.69,44973.76,44988.14,482508800],[1796448600,44954.92,44984.28,44794.49,44894.13,94625792],[1796448900,44863.21,44914.35,44825.0,44859.89,278528],[1796449200,44868.03,44868.03,44401.45,44401.45,0],[1796449500,44414.47,44533.89,44414.47,44529.52,211468288],[1796449800,44520.58,44520.58,44139.24,44206.14,393445376],[1796450100,44221.28,44353.26,44140.73,44230.25,0],[1796450400,44215.75,44443.67,44168.51,44404.94,891346944],[1796450700,44404.69,44727.58,44390.94,44727.58,130801664],[1796451000,44690.82,44690.82,44544.72,44667.39,811008],[1796451300,44658.83,44851.83,44612.39,44643.06,1223557120],[1796451600,44616.36,44917.28,44570.96,44879.23,0],[1796451900,44899.03,44953.51,44682.6,44744.57,1156505600],[1796452200,44726.81,44807.16,44605.66,44651.79,0],[1796452500,44611.58,44662.03,44489.93,44489.93,0],[1796452800,44524.88,44654.53,44524.88,44552.62,423411712],[1796453100,44543.83,44967.0,44517.76,44804.57,0],[1796453400,44803.46,45095.28,44777.79,45023.47,0],[1796453700,45017.77,45017.77,44844.75,44875.64,341041152],[1796454000,44863.46,44897.95,44750.93,44801.65,0],[1796454300,44819.53,44931.33,44710.11,44782.43,424837120],[1796454600,44805.65,44815.53,44755.06,44797.88,0],[1796454900,44799.7,45001.44,44797.44,44965.23,0],[1796455200,44996.79,45020.86,44838.91,44838.91,0],[1796455500,44850.91,45014.0,44808.81,45014.0,39788544],[1796455800,45065.52,45206.32,45034.34,45058.21,0],[1796456100,45021.46,45054.91,44785.87,44785.87,3751165952],[1796456400,44795.61,44846.52,44751.0,44841.12,0],[1796456700,44838.94,44955.29,44649.11,44675.48,153952256],[1796457000,44695.0,44843.99,44632.75,44652.42,0],[1796457300,44676.25,44813.49,44645.12,44766.5,0],[1796457600,44748.43,44752.83,44571.69,44663.39,0],[1796457900,44656.35,44749.96,44577.1,44698.21,136093696],[1796458200,44694.5,44896.15,44654.33,44890.62,0],[1796458500,44862.42,44963.27,44852.31,44957.98,76529664],[1796458800,44971.43,44982.32,44764.58,44788.89,510697472],[1796459100,44792.18,44979.64,44765.98,44979.64,0],[1796459400,44996.21,44999.82,44924.05,44934.13,0],[1796459700,44945.1,45163.69,44945.1,45133.85,0],[1796460000,45131.91,45174.34,45118.29,45157.2,614047744],[1796460300,45161.64,45335.82,45115.36,45115.36,0],[1796460600,45123.07,45197.22,45006.36,45151.74,0],[1796460900,45180.2,45207.81,45095.56,45124.99,447299584],[1796461200,45115.71,45136.08,44999.35,45023.15,0],[1796461500,45027.16,45084.41,44954.49,45045.23,0],[1796461800,45037.48,45048.23,44945.31,44969.93,709836800],[1796462100,44962.49,44981.53,44578.62,44718.41,86712320],[1796462400,44710.11,44715.5,44335.76,44442.55,0],[1796462700,44481.8,44647.62,44441.54,44514.47,903831552],[1796463000,44521.09,44521.09,44376.75,44399.05,4124884992],[1796463300,44385.81,44543.69,44359.92,44447.94,452853760],[1796463600,44417.39,44592.72,44417.39,44471.02,24494080],[1796463900,44471.03,44473.77,44387.7,44472.18,624230400],[1796464200,44508.71,44515.89,44413.88,44417.54,90054656],[1796464500,44433.46,44439.87,44194.43,44298.25,506642432],[1796464800,44293.35,44682.0,44293.35,44664.25,1301012480],[1796465100,44651.57,44748.13,44597.88,44691.06,349708288],[1796465400,44692.65,44835.02,44625.63,44697.73,670826496],[1796465700,44671.98,44828.37,44625.22,44641.8,169451520],[1796466000,44635.73,44645.06,44518.32,44546.64,153706496],[1796466300,44538.48,44544.86,43641.03,43641.03,0],[1796466600,43623.21,43623.21,42032.86,42508.51,4648288256],[1796466900,42698.54,44712.0,42698.54,44693.52,0],[1796467200,44800.0,44800.0,44290.73,44334.09,7516381184],[1796467500,44339.92,44636.86,43790.48,43790.48,1129553920],[1796467800,43750.41,44268.61,42891.51,43637.72,3802234880],[1796468100,43579.21,43627.89,43463.69,43555.42,0],[1796468185,43636.4,43636.4,43636.4,43636.4,0]]},"NASDAQ":{"price":26895.387,"prev":27611.0,"high":27274.092,"low":26791.535,"chgPct":-2.59,"candles":[[1796319300,27688.69,27696.11,27673.91,27681.71,11126988],[1796319600,27675.86,27705.77,27669.48,27705.77,8150847],[1796319900,27708.01,27728.29,27694.77,27728.29,11085410],[1796320200,27732.32,27746.01,27709.87,27713.97,12243662],[1796320500,27715.43,27727.47,27678.19,27678.87,9426464],[1796320800,27680.5,27694.16,27670.56,27694.16,11082934],[1796321100,27697.23,27697.99,27640.12,27646.97,10683875],[1796321400,27647.78,27669.44,27638.27,27654.74,12650225],[1796321700,27654.28,27656.57,27586.51,27591.01,13377241],[1796322000,27585.19,27624.12,27569.19,27618.82,11615586],[1796322300,27619.97,27633.23,27593.2,27596.29,9875448],[1796322600,27600.56,27617.95,27584.18,27587.31,10569190],[1796322900,27585.49,27585.49,27550.51,27564.52,11947472],[1796323200,27565.56,27579.95,27526.39,27553.98,10865521],[1796323500,27552.9,27588.08,27535.54,27588.08,10456529],[1796323800,27585.29,27586.63,27554.03,27581.27,9735987],[1796324100,27577.2,27592.05,27543.11,27543.11,10295843],[1796324400,27553.38,27579.3,27545.7,27568.37,11639168],[1796324700,27570.65,27592.98,27567.26,27567.26,9729687],[1796325000,27569.83,27576.46,27548.23,27553.0,9695000],[1796325300,27555.21,27593.05,27553.95,27593.03,8378000],[1796325600,27589.79,27597.87,27578.49,27597.87,6822000],[1796325900,27596.34,27596.34,27531.7,27531.7,8979000],[1796326200,27536.02,27551.2,27536.02,27543.65,9993000],[1796326500,27543.12,27564.79,27530.98,27559.39,9529000],[1796326800,27559.04,27569.38,27550.27,27561.65,9311000],[1796327100,27560.44,27563.53,27504.9,27516.74,10114000],[1796327400,27519.5,27557.02,27519.5,27549.2,9453000],[1796327700,27549.52,27566.99,27528.99,27530.16,13391000],[1796328000,27538.02,27571.17,27534.5,27570.21,9107000],[1796328300,27568.92,27590.56,27557.29,27590.56,9522000],[1796328600,27595.0,27635.3,27593.51,27620.53,16365000],[1796328900,27621.09,27623.75,27603.94,27615.58,12953000],[1796329200,27614.77,27625.49,27603.51,27621.23,12676000],[1796329500,27621.64,27625.0,27595.4,27597.5,11570000],[1796329800,27599.48,27626.86,27599.48,27604.16,13809000],[1796330100,27603.78,27615.37,27601.12,27604.04,14156000],[1796330400,27608.05,27612.67,27577.27,27578.77,14229000],[1796330700,27583.39,27586.53,27543.98,27543.98,19159000],[1796331000,27541.85,27568.54,27537.63,27550.06,26377000],[1796331300,27566.15,27621.5,27563.03,27621.5,38156000],[1796394600,27129.19,27267.09,27119.38,27253.8,0],[1796394900,27239.26,27254.71,27130.61,27130.83,38437386],[1796395200,27140.11,27211.48,27131.62,27147.31,32591747],[1796395500,27140.47,27140.47,26976.53,26980.36,31924929],[1796395800,26981.46,27113.67,26964.54,27066.3,29564709],[1796396100,27079.09,27158.52,27042.16,27047.7,25981078],[1796396400,27052.23,27052.23,26973.0,26973.61,28584204],[1796396700,26961.92,26963.45,26857.43,26873.27,31329496],[1796397000,26894.56,26958.67,26888.35,26921.84,23346372],[1796397300,26914.21,27000.92,26883.89,26956.97,22350357],[1796397600,26972.21,26972.21,26883.57,26886.25,22359484],[1796397900,26887.37,26912.81,26871.31,26912.54,18948571],[1796398200,26905.88,26946.58,26879.08,26893.67,19952889],[1796398500,26892.85,26962.85,26892.85,26941.4,16357536],[1796398800,26926.16,26996.35,26909.54,26976.75,18216571],[1796399100,26967.1,26973.04,26896.37,26910.55,16598562],[1796399400,26908.61,26976.26,26908.61,26972.87,14927207],[1796399700,26968.02,26997.69,26915.72,26917.74,15152461],[1796400000,26910.93,26953.79,26899.12,26925.84,14982018],[1796400300,26922.25,26969.45,26914.09,26959.25,13560252],[1796400600,26955.71,26986.14,26950.6,26983.28,14437314],[1796400900,26996.12,27023.3,26974.74,27013.92,15728135],[1796401200,27009.59,27042.04,26997.62,27025.27,15484041],[1796401500,27019.39,27053.88,27005.49,27047.78,15880328],[1796401800,27041.28,27054.54,26981.33,27010.85,12780767],[1796402100,27015.07,27084.81,27013.64,27073.97,14536531],[1796402400,27067.33,27080.22,27010.79,27016.12,12086948],[1796402700,27018.58,27057.81,27013.27,27053.62,10900456],[1796403000,27050.92,27079.62,27043.45,27078.61,11678409],[1796403300,27079.07,27135.3,27079.07,27094.25,18275386],[1796403600,27092.24,27103.09,27077.16,27077.76,13352810],[1796403900,27077.54,27094.19,27030.1,27039.7,10846333],[1796404200,27043.9,27066.54,27033.59,27046.59,10625081],[1796404500,27050.66,27055.57,27012.6,27026.79,11143151],[1796404800,27026.16,27058.97,27009.47,27039.92,9710434],[1796405100,27039.22,27049.31,27022.94,27028.8,8929651],[1796405400,27026.64,27026.64,26992.26,27001.6,10114742],[1796405700,26995.13,26995.13,26931.37,26931.37,10220820],[1796406000,26923.49,26965.21,26905.73,26952.51,11885927],[1796406300,26950.46,26959.67,26934.05,26940.36,8269046],[1796406600,26947.12,26976.94,26947.12,26956.26,8499335],[1796406900,26954.3,26956.86,26919.86,26919.86,9874640],[1796407200,26920.71,26935.83,26886.05,26902.46,9858606],[1796407500,26905.54,26906.6,26854.79,26871.76,13216444],[1796407800,26877.79,26901.92,26875.23,26900.08,7789226],[1796408100,26897.13,26924.92,26894.95,26895.37,8334809],[1796408400,26898.51,26959.89,26886.97,26950.01,10715708],[1796408700,26945.84,26954.57,26934.48,26942.93,9311112],[1796409000,26936.22,26994.21,26936.22,26951.01,11454408],[1796409300,26947.33,26966.43,26931.66,26965.78,9946574],[1796409600,26966.71,26975.01,26940.17,26941.37,7772969],[1796409900,26941.73,26971.03,26941.73,26965.7,10356520],[1796410200,26963.69,26972.84,26937.82,26947.39,8318255],[1796410500,26940.86,26948.45,26925.66,26935.35,10007472],[1796410800,26932.44,26949.22,26924.66,26947.98,9977154],[1796411100,26944.32,26981.72,26938.01,26970.39,8783456],[1796411400,26974.06,27017.49,26970.05,27016.52,11053244],[1796411700,27014.56,27014.56,26988.36,27002.92,10952372],[1796412000,27004.65,27012.56,26982.58,26990.38,9751000],[1796412300,26988.74,27002.08,26982.39,26998.0,9411000],[1796412600,26991.62,27023.37,26980.53,27009.87,10304000],[1796412900,27009.89,27026.72,26993.83,27026.72,9516000],[1796413200,27029.13,27031.22,26994.29,26994.89,11398000],[1796413500,26992.81,27005.15,26978.0,26978.0,9625000],[1796413800,26966.29,26997.41,26950.73,26973.12,11943000],[1796414100,26971.28,26981.4,26926.31,26926.31,12750000],[1796414400,26930.59,26937.11,26856.18,26876.6,15317000],[1796414700,26871.13,26892.59,26829.57,26890.01,16943000],[1796415000,26885.44,26915.6,26870.38,26887.0,11761000],[1796415300,26895.55,26907.49,26864.42,26900.02,13489000],[1796415600,26907.23,26909.62,26810.12,26828.78,18414000],[1796415900,26814.16,26837.52,26791.62,26817.59,17356000],[1796416200,26818.21,26866.49,26818.21,26862.03,19704000],[1796416500,26859.39,26890.5,26852.7,26883.52,17952000],[1796416800,26884.95,26891.42,26844.33,26873.43,19729000],[1796417100,26870.35,26901.33,26862.88,26901.33,21259000],[1796417400,26916.65,26929.69,26895.04,26898.51,33199000],[1796417700,26898.36,26934.13,26891.28,26895.92,44057000],[1796418000,26895.39,26895.39,26895.39,26895.39,0]]},"BBCA":{"price":6100.0,"prev":5950.0,"high":6100.0,"low":5950.0,"chgPct":2.52,"candles":[[1796263800,6100.0,6125.0,6075.0,6100.0,7796700],[1796264100,6100.0,6125.0,6100.0,6100.0,894900],[1796264400,6125.0,6150.0,6100.0,6150.0,9093800],[1796264700,6150.0,6175.0,6125.0,6125.0,2070900],[1796265000,6150.0,6150.0,6125.0,6125.0,1167400],[1796265300,6125.0,6150.0,6075.0,6075.0,7783100],[1796265600,6100.0,6100.0,6075.0,6075.0,4470400],[1796265900,6075.0,6100.0,6075.0,6075.0,1886700],[1796266200,6075.0,6100.0,6050.0,6050.0,2769300],[1796266500,6050.0,6075.0,6050.0,6050.0,1184900],[1796266800,6050.0,6100.0,6050.0,6100.0,4312500],[1796267100,6100.0,6125.0,6075.0,6075.0,2094800],[1796267400,6075.0,6075.0,6050.0,6075.0,1763100],[1796267700,6050.0,6075.0,6050.0,6050.0,823300],[1796268000,6050.0,6075.0,6050.0,6050.0,481500],[1796268300,6050.0,6075.0,6050.0,6075.0,534400],[1796268600,6050.0,6075.0,6050.0,6075.0,413500],[1796268900,6075.0,6075.0,6050.0,6050.0,511100],[1796269200,6050.0,6075.0,6050.0,6050.0,3545800],[1796269500,6050.0,6050.0,6025.0,6025.0,1740000],[1796269800,6050.0,6075.0,6025.0,6050.0,2779800],[1796270100,6050.0,6075.0,6025.0,6050.0,1994400],[1796270400,6025.0,6050.0,6025.0,6050.0,403200],[1796270700,6025.0,6050.0,6025.0,6025.0,689200],[1796271000,6025.0,6050.0,6025.0,6050.0,1020300],[1796271300,6025.0,6050.0,6025.0,6050.0,8388100],[1796271600,6025.0,6050.0,6025.0,6025.0,1633200],[1796271900,6050.0,6050.0,6025.0,6025.0,582200],[1796272200,6025.0,6050.0,6025.0,6025.0,1272800],[1796272500,6050.0,6050.0,6025.0,6025.0,3388400],[1796272800,6025.0,6050.0,6000.0,6025.0,3760800],[1796273100,6025.0,6025.0,6000.0,6000.0,1536800],[1796273400,6000.0,6025.0,6000.0,6000.0,2419200],[1796273700,6000.0,6025.0,6000.0,6025.0,3594800],[1796279400,6000.0,6025.0,5975.0,5975.0,11019300],[1796279700,6000.0,6000.0,5925.0,5950.0,7988900],[1796280000,5925.0,6000.0,5925.0,5975.0,9637100],[1796280300,5975.0,6025.0,5975.0,6025.0,6507200],[1796280600,6025.0,6025.0,6000.0,6000.0,424200],[1796280900,6000.0,6025.0,6000.0,6000.0,1727300],[1796281200,6000.0,6025.0,6000.0,6000.0,3743500],[1796281500,6000.0,6025.0,6000.0,6025.0,842800],[1796281800,6000.0,6025.0,6000.0,6000.0,2157800],[1796282100,6000.0,6025.0,6000.0,6000.0,1206800],[1796282400,6000.0,6025.0,6000.0,6025.0,8239800],[1796282700,6025.0,6075.0,6025.0,6075.0,8199800],[1796283000,6100.0,6100.0,6025.0,6050.0,9237500],[1796283300,6050.0,6050.0,6000.0,6000.0,523500],[1796283600,6025.0,6050.0,6000.0,6025.0,3181500],[1796283900,6025.0,6025.0,6000.0,6000.0,467400],[1796284200,6000.0,6025.0,6000.0,6000.0,1642400],[1796284500,6000.0,6025.0,6000.0,6000.0,1557000],[1796284800,6000.0,6025.0,6000.0,6000.0,1021200],[1796285100,6025.0,6025.0,6000.0,6000.0,2789300],[1796285400,6000.0,6025.0,5975.0,5975.0,3876100],[1796285700,5975.0,6000.0,5975.0,5975.0,1234200],[1796286000,5975.0,6000.0,5975.0,5975.0,2930800],[1796286300,5975.0,6000.0,5975.0,5975.0,3011900],[1796286600,6000.0,6000.0,5975.0,6000.0,1293500],[1796286900,5975.0,6000.0,5975.0,5975.0,5484700],[1796287200,6000.0,6000.0,5975.0,5975.0,4263900],[1796287500,5975.0,6000.0,5950.0,5950.0,7515100],[1796288400,5950.0,5950.0,5950.0,5950.0,18661200],[1796288700,5950.0,5950.0,5950.0,5950.0,15000],[1796289000,5950.0,5950.0,5950.0,5950.0,276200],[1796349600,5950.0,6025.0,5950.0,6000.0,0],[1796349900,6000.0,6025.0,5975.0,6000.0,2345000],[1796350200,6000.0,6025.0,5975.0,6000.0,1527200],[1796350500,5975.0,6000.0,5975.0,5975.0,354100],[1796350800,5975.0,6000.0,5975.0,6000.0,339700],[1796351100,6000.0,6000.0,5975.0,6000.0,293600],[1796351400,6000.0,6025.0,5975.0,6025.0,3952800],[1796351700,6025.0,6050.0,6000.0,6050.0,3569700],[1796352000,6025.0,6050.0,6025.0,6025.0,1985200],[1796352300,6050.0,6050.0,6025.0,6050.0,170900],[1796352600,6025.0,6075.0,6025.0,6075.0,7062400],[1796352900,6050.0,6100.0,6050.0,6075.0,6665700],[1796353200,6075.0,6100.0,6075.0,6075.0,5778300],[1796353500,6100.0,6100.0,6075.0,6075.0,1102000],[1796353800,6075.0,6100.0,6025.0,6050.0,3317900],[1796354100,6050.0,6075.0,6025.0,6025.0,1850100],[1796354400,6050.0,6075.0,6025.0,6050.0,2052600],[1796354700,6050.0,6075.0,6050.0,6075.0,479500],[1796355000,6050.0,6075.0,6050.0,6050.0,514100],[1796355300,6050.0,6075.0,6050.0,6050.0,1353100],[1796355600,6050.0,6075.0,6050.0,6075.0,422900],[1796355900,6050.0,6075.0,6050.0,6050.0,295300],[1796356200,6050.0,6075.0,6050.0,6075.0,254100],[1796356500,6050.0,6075.0,6050.0,6050.0,278200],[1796356800,6050.0,6075.0,6050.0,6075.0,368000],[1796357100,6050.0,6075.0,6050.0,6075.0,437300],[1796357400,6050.0,6075.0,6050.0,6050.0,1944700],[1796357700,6075.0,6075.0,6050.0,6050.0,1137300],[1796358000,6075.0,6075.0,6050.0,6050.0,266900],[1796358300,6050.0,6075.0,6050.0,6075.0,3935900],[1796367600,6050.0,6100.0,6050.0,6100.0,6916200],[1796367900,6100.0,6100.0,6075.0,6075.0,1098200],[1796368200,6075.0,6100.0,6075.0,6075.0,710000],[1796368500,6075.0,6100.0,6075.0,6075.0,384600],[1796368800,6100.0,6100.0,6075.0,6075.0,2978500],[1796369100,6075.0,6100.0,6075.0,6075.0,1176000],[1796369400,6075.0,6100.0,6075.0,6075.0,2838100],[1796369700,6075.0,6100.0,6075.0,6075.0,1181200],[1796370000,6075.0,6100.0,6050.0,6050.0,7599600],[1796370300,6050.0,6075.0,6050.0,6050.0,699700],[1796370600,6050.0,6075.0,6050.0,6050.0,369800],[1796370900,6075.0,6075.0,6050.0,6075.0,571600],[1796371200,6050.0,6075.0,6025.0,6025.0,3376600],[1796371500,6025.0,6050.0,6025.0,6025.0,712000],[1796371800,6050.0,6050.0,6025.0,6050.0,904600],[1796372100,6025.0,6050.0,6025.0,6025.0,1214600],[1796372400,6025.0,6050.0,6025.0,6025.0,1327300],[1796372700,6050.0,6050.0,6025.0,6050.0,1537800],[1796373000,6025.0,6050.0,6025.0,6050.0,5444600],[1796373300,6050.0,6075.0,6025.0,6075.0,4532000],[1796373600,6050.0,6075.0,6050.0,6075.0,1171100],[1796373900,6050.0,6100.0,6050.0,6050.0,7388700],[1796374800,6100.0,6100.0,6100.0,6100.0,23459700],[1796375100,6100.0,6100.0,6100.0,6100.0,581800],[1796375400,6100.0,6100.0,6100.0,6100.0,13900]]},"BBRI":{"price":3100.0,"prev":3070.0,"high":3100.0,"low":3050.0,"chgPct":0.98,"candles":[[1796263800,3090.0,3100.0,3090.0,3090.0,446700],[1796264100,3100.0,3100.0,3090.0,3100.0,2885700],[1796264400,3100.0,3110.0,3100.0,3110.0,356300],[1796264700,3100.0,3110.0,3090.0,3100.0,3088200],[1796265000,3100.0,3110.0,3100.0,3100.0,1234700],[1796265300,3100.0,3110.0,3100.0,3100.0,4753200],[1796265600,3100.0,3110.0,3090.0,3100.0,3856000],[1796265900,3100.0,3100.0,3090.0,3100.0,708700],[1796266200,3100.0,3110.0,3090.0,3100.0,1507600],[1796266500,3100.0,3100.0,3090.0,3100.0,612400],[1796266800,3100.0,3100.0,3090.0,3090.0,993400],[1796267100,3090.0,3100.0,3090.0,3090.0,143900],[1796267400,3100.0,3100.0,3090.0,3100.0,513200],[1796267700,3090.0,3100.0,3090.0,3100.0,511500],[1796268000,3090.0,3100.0,3090.0,3100.0,718600],[1796268300,3100.0,3100.0,3090.0,3090.0,1154400],[1796268600,3100.0,3100.0,3090.0,3100.0,709100],[1796268900,3100.0,3100.0,3090.0,3090.0,233100],[1796269200,3090.0,3100.0,3090.0,3100.0,651800],[1796269500,3090.0,3100.0,3090.0,3090.0,1421300],[1796269800,3090.0,3100.0,3080.0,3090.0,5064600],[1796270100,3090.0,3090.0,3070.0,3080.0,9468600],[1796270400,3080.0,3090.0,3070.0,3090.0,3422300],[1796270700,3090.0,3090.0,3080.0,3090.0,118000],[1796271000,3080.0,3090.0,3080.0,3090.0,500700],[1796271300,3080.0,3100.0,3080.0,3090.0,2142400],[1796271600,3090.0,3090.0,3070.0,3080.0,5474600],[1796271900,3080.0,3090.0,3070.0,3080.0,1730100],[1796272200,3080.0,3090.0,3070.0,3080.0,1099200],[1796272500,3080.0,3080.0,3070.0,3080.0,287300],[1796272800,3080.0,3080.0,3070.0,3080.0,223200],[1796273100,3070.0,3080.0,3070.0,3080.0,812900],[1796273400,3080.0,3080.0,3070.0,3080.0,780100],[1796273700,3080.0,3080.0,3070.0,3070.0,783900],[1796279400,3070.0,3080.0,3060.0,3070.0,7114700],[1796279700,3070.0,3070.0,3060.0,3070.0,571800],[1796280000,3060.0,3070.0,3060.0,3070.0,1896200],[1796280300,3060.0,3080.0,3060.0,3070.0,3293200],[1796280600,3070.0,3080.0,3070.0,3080.0,1020000],[1796280900,3080.0,3080.0,3070.0,3080.0,222100],[1796281200,3080.0,3080.0,3070.0,3070.0,2418200],[1796281500,3070.0,3080.0,3070.0,3070.0,211400],[1796281800,3080.0,3080.0,3070.0,3070.0,766100],[1796282100,3070.0,3080.0,3070.0,3070.0,2564100],[1796282400,3080.0,3080.0,3070.0,3070.0,767200],[1796282700,3070.0,3080.0,3070.0,3080.0,593600],[1796283000,3080.0,3080.0,3070.0,3080.0,331800],[1796283300,3070.0,3080.0,3050.0,3050.0,22716800],[1796283600,3060.0,3070.0,3060.0,3070.0,538400],[1796283900,3070.0,3070.0,3050.0,3060.0,1597100],[1796284200,3060.0,3060.0,3040.0,3050.0,6107200],[1796284500,3050.0,3050.0,3040.0,3050.0,1359000],[1796284800,3040.0,3060.0,3040.0,3060.0,3377500],[1796285100,3060.0,3060.0,3050.0,3060.0,435300],[1796285400,3060.0,3060.0,3030.0,3050.0,10760400],[1796285700,3050.0,3050.0,3040.0,3040.0,634000],[1796286000,3050.0,3050.0,3040.0,3050.0,3123800],[1796286300,3050.0,3050.0,3040.0,3050.0,1077200],[1796286600,3050.0,3050.0,3040.0,3050.0,1286200],[1796286900,3050.0,3050.0,3030.0,3040.0,6489600],[1796287200,3030.0,3050.0,3030.0,3050.0,9778400],[1796287500,3050.0,3050.0,3040.0,3040.0,3744400],[1796288400,3070.0,3070.0,3070.0,3070.0,22024000],[1796288700,3070.0,3070.0,3070.0,3070.0,20200],[1796289000,3070.0,3070.0,3070.0,3070.0,596500],[1796349600,3080.0,3080.0,3060.0,3070.0,0],[1796349900,3060.0,3070.0,3060.0,3070.0,810700],[1796350200,3060.0,3070.0,3060.0,3070.0,1093600],[1796350500,3060.0,3070.0,3060.0,3060.0,761900],[1796350800,3070.0,3070.0,3060.0,3070.0,600400],[1796351100,3070.0,3070.0,3060.0,3060.0,726100],[1796351400,3070.0,3070.0,3060.0,3070.0,1515800],[1796351700,3060.0,3090.0,3060.0,3090.0,8111600],[1796352000,3090.0,3090.0,3080.0,3090.0,1166800],[1796352300,3080.0,3090.0,3080.0,3090.0,1147400],[1796352600,3080.0,3100.0,3080.0,3090.0,4699900],[1796352900,3090.0,3100.0,3090.0,3090.0,4699400],[1796353200,3100.0,3100.0,3080.0,3080.0,8443600],[1796353500,3080.0,3090.0,3070.0,3090.0,931500],[1796353800,3080.0,3090.0,3080.0,3080.0,1010500],[1796354100,3080.0,3090.0,3060.0,3070.0,4575000],[1796354400,3060.0,3080.0,3060.0,3070.0,581800],[1796354700,3070.0,3080.0,3060.0,3060.0,6297400],[1796355000,3060.0,3070.0,3050.0,3060.0,8751700],[1796355300,3070.0,3070.0,3050.0,3060.0,494500],[1796355600,3050.0,3060.0,3050.0,3060.0,127200],[1796355900,3060.0,3060.0,3050.0,3060.0,628300],[1796356200,3060.0,3070.0,3050.0,3070.0,641600],[1796356500,3070.0,3070.0,3060.0,3070.0,264200],[1796356800,3060.0,3070.0,3060.0,3060.0,508200],[1796357100,3070.0,3070.0,3060.0,3070.0,655900],[1796357400,3060.0,3070.0,3060.0,3060.0,579900],[1796357700,3070.0,3070.0,3060.0,3060.0,482100],[1796358000,3060.0,3070.0,3060.0,3070.0,1128800],[1796358300,3070.0,3080.0,3070.0,3080.0,1865900],[1796367600,3070.0,3080.0,3070.0,3070.0,2915200],[1796367900,3080.0,3080.0,3070.0,3070.0,705800],[1796368200,3080.0,3080.0,3070.0,3070.0,640900],[1796368500,3080.0,3080.0,3070.0,3070.0,889800],[1796368800,3070.0,3080.0,3070.0,3080.0,2167800],[1796369100,3070.0,3090.0,3070.0,3090.0,2181400],[1796369400,3080.0,3090.0,3080.0,3080.0,699100],[1796369700,3080.0,3090.0,3080.0,3090.0,249500],[1796370000,3080.0,3090.0,3080.0,3090.0,786100],[1796370300,3080.0,3090.0,3080.0,3090.0,754300],[1796370600,3080.0,3090.0,3080.0,3080.0,963900],[1796370900,3090.0,3090.0,3080.0,3090.0,1071300],[1796371200,3080.0,3090.0,3080.0,3080.0,401800],[1796371500,3090.0,3090.0,3080.0,3090.0,917200],[1796371800,3090.0,3090.0,3080.0,3090.0,1397500],[1796372100,3090.0,3090.0,3080.0,3090.0,1880900],[1796372400,3080.0,3090.0,3080.0,3080.0,1348800],[1796372700,3080.0,3090.0,3080.0,3080.0,1410300],[1796373000,3080.0,3090.0,3070.0,3070.0,4692900],[1796373300,3080.0,3080.0,3070.0,3080.0,702100],[1796373600,3080.0,3080.0,3070.0,3080.0,1603400],[1796373900,3070.0,3090.0,3070.0,3080.0,4381600],[1796374800,3100.0,3100.0,3100.0,3100.0,29808800],[1796375100,3100.0,3100.0,3100.0,3100.0,415100],[1796375400,3100.0,3100.0,3100.0,3100.0,769000]]},"BMRI":{"price":4000.0,"prev":4000.0,"high":4010.0,"low":3970.0,"chgPct":0.0,"candles":[[1796263800,4040.0,4040.0,4030.0,4040.0,621500],[1796264100,4040.0,4040.0,4030.0,4040.0,1452700],[1796264400,4040.0,4050.0,4030.0,4050.0,2101900],[1796264700,4050.0,4050.0,4040.0,4050.0,370900],[1796265000,4050.0,4050.0,4040.0,4040.0,1079700],[1796265300,4050.0,4070.0,4040.0,4060.0,2983400],[1796265600,4070.0,4070.0,4050.0,4050.0,971600],[1796265900,4050.0,4060.0,4050.0,4050.0,573800],[1796266200,4050.0,4060.0,4040.0,4050.0,955400],[1796266500,4040.0,4060.0,4040.0,4040.0,2558100],[1796266800,4040.0,4050.0,4030.0,4030.0,1358500],[1796267100,4040.0,4050.0,4030.0,4040.0,1884200],[1796267400,4040.0,4050.0,4030.0,4040.0,1044100],[1796267700,4030.0,4040.0,4030.0,4030.0,430800],[1796268000,4030.0,4040.0,4030.0,4040.0,231300],[1796268300,4030.0,4040.0,4030.0,4030.0,380100],[1796268600,4030.0,4040.0,4030.0,4040.0,271200],[1796268900,4040.0,4040.0,4030.0,4040.0,667300],[1796269200,4030.0,4040.0,4030.0,4030.0,313800],[1796269500,4040.0,4040.0,4030.0,4030.0,1316100],[1796269800,4030.0,4040.0,4020.0,4040.0,3165500],[1796270100,4030.0,4040.0,4020.0,4030.0,887000],[1796270400,4020.0,4040.0,4020.0,4030.0,856200],[1796270700,4030.0,4040.0,4030.0,4040.0,184000],[1796271000,4040.0,4040.0,4030.0,4040.0,185100],[1796271300,4030.0,4040.0,4030.0,4040.0,185700],[1796271600,4030.0,4040.0,4030.0,4040.0,3077700],[1796271900,4030.0,4040.0,4020.0,4030.0,887200],[1796272200,4030.0,4030.0,4020.0,4030.0,456000],[1796272500,4030.0,4030.0,4020.0,4030.0,81300],[1796272800,4020.0,4040.0,4020.0,4030.0,1056100],[1796273100,4030.0,4040.0,4030.0,4030.0,629300],[1796273400,4030.0,4040.0,4020.0,4030.0,1330600],[1796273700,4040.0,4040.0,4030.0,4040.0,279700],[1796279400,4040.0,4040.0,4010.0,4020.0,7564400],[1796279700,4020.0,4020.0,3990.0,3990.0,15951000],[1796280000,3990.0,4000.0,3990.0,4000.0,680800],[1796280300,3990.0,4000.0,3990.0,4000.0,1755600],[1796280600,4000.0,4000.0,3990.0,4000.0,2480700],[1796280900,3990.0,4000.0,3990.0,4000.0,343700],[1796281200,4000.0,4000.0,3990.0,4000.0,1501500],[1796281500,4000.0,4000.0,3990.0,4000.0,798300],[1796281800,4000.0,4000.0,3990.0,4000.0,852300],[1796282100,4000.0,4000.0,3990.0,4000.0,1750200],[1796282400,4000.0,4010.0,3990.0,4010.0,396100],[1796282700,4000.0,4010.0,4000.0,4000.0,207700],[1796283000,4010.0,4010.0,4000.0,4000.0,560400],[1796283300,4010.0,4010.0,4000.0,4010.0,219600],[1796283600,4010.0,4010.0,4000.0,4010.0,426900],[1796283900,4010.0,4010.0,3990.0,3990.0,3337100],[1796284200,4000.0,4000.0,3980.0,3990.0,4838100],[1796284500,3990.0,3990.0,3980.0,3980.0,799900],[1796284800,3990.0,3990.0,3980.0,3990.0,424100],[1796285100,3990.0,4000.0,3980.0,4000.0,1358700],[1796285400,4000.0,4000.0,3990.0,3990.0,1010800],[1796285700,3990.0,4000.0,3990.0,4000.0,222500],[1796286000,3990.0,4000.0,3980.0,3990.0,1109600],[1796286300,3980.0,3990.0,3980.0,3980.0,336200],[1796286600,3990.0,3990.0,3980.0,3980.0,456400],[1796286900,3980.0,4000.0,3980.0,3990.0,2002300],[1796287200,3990.0,4010.0,3990.0,4010.0,5948100],[1796287500,4000.0,4010.0,3990.0,4000.0,6103400],[1796288400,4000.0,4000.0,4000.0,4000.0,9546000],[1796288700,4000.0,4000.0,4000.0,4000.0,85400],[1796289000,4000.0,4000.0,4000.0,4000.0,35300],[1796349600,4010.0,4010.0,4000.0,4010.0,0],[1796349900,4010.0,4010.0,3990.0,3990.0,1120800],[1796350200,3990.0,4000.0,3990.0,4000.0,490700],[1796350500,4000.0,4000.0,3980.0,3990.0,1365800],[1796350800,3990.0,3990.0,3980.0,3990.0,352900],[1796351100,3980.0,3990.0,3980.0,3980.0,796700],[1796351400,3990.0,3990.0,3980.0,3990.0,569700],[1796351700,3990.0,4000.0,3980.0,4000.0,2932100],[1796352000,3990.0,4010.0,3990.0,3990.0,2761700],[1796352300,3990.0,4000.0,3990.0,4000.0,179500],[1796352600,3990.0,4010.0,3990.0,4000.0,1932100],[1796352900,4010.0,4010.0,4000.0,4010.0,218800],[1796353200,4010.0,4010.0,4000.0,4000.0,308800],[1796353500,4000.0,4010.0,4000.0,4000.0,129800],[1796353800,4000.0,4010.0,3990.0,3990.0,2239700],[1796354100,3990.0,4000.0,3990.0,4000.0,340200],[1796354400,3990.0,4000.0,3990.0,3990.0,1222000],[1796354700,3990.0,4000.0,3980.0,3980.0,478900],[1796355000,3980.0,3990.0,3980.0,3990.0,161700],[1796355300,3990.0,3990.0,3980.0,3990.0,320400],[1796355600,3990.0,3990.0,3980.0,3990.0,524200],[1796355900,3990.0,3990.0,3980.0,3980.0,275000],[1796356200,3990.0,3990.0,3980.0,3980.0,699000],[1796356500,3990.0,4000.0,3980.0,3990.0,815200],[1796356800,3990.0,4000.0,3990.0,3990.0,78600],[1796357100,3990.0,4000.0,3990.0,3990.0,272200],[1796357400,4000.0,4000.0,3990.0,3990.0,154800],[1796357700,3990.0,4000.0,3990.0,3990.0,142200],[1796358000,3990.0,4000.0,3990.0,3990.0,390700],[1796358300,3990.0,4000.0,3990.0,3990.0,179000],[1796367600,4000.0,4000.0,3980.0,3980.0,2183400],[1796367900,3990.0,3990.0,3980.0,3990.0,2807100],[1796368200,3990.0,3990.0,3980.0,3980.0,837500],[1796368500,3980.0,3990.0,3980.0,3980.0,286800],[1796368800,3980.0,4000.0,3980.0,3990.0,3669400],[1796369100,3990.0,4000.0,3990.0,4000.0,180000],[1796369400,4000.0,4000.0,3980.0,3990.0,1627700],[1796369700,3990.0,3990.0,3980.0,3980.0,589200],[1796370000,3980.0,4000.0,3980.0,4000.0,1519400],[1796370300,4000.0,4000.0,3990.0,3990.0,388500],[1796370600,3990.0,4000.0,3990.0,3990.0,701100],[1796370900,3990.0,4000.0,3990.0,3990.0,365700],[1796371200,3990.0,4000.0,3990.0,3990.0,865800],[1796371500,3990.0,4000.0,3980.0,3980.0,937300],[1796371800,3990.0,3990.0,3980.0,3980.0,235000],[1796372100,3980.0,3990.0,3980.0,3990.0,452600],[1796372400,3990.0,3990.0,3970.0,3970.0,5541400],[1796372700,3980.0,3980.0,3970.0,3970.0,504300],[1796373000,3980.0,3980.0,3970.0,3970.0,879000],[1796373300,3970.0,3980.0,3970.0,3970.0,1210300],[1796373600,3980.0,3980.0,3970.0,3980.0,1305200],[1796373900,3980.0,3990.0,3970.0,3990.0,2776800],[1796374800,4000.0,4000.0,4000.0,4000.0,19958200],[1796375100,4000.0,4000.0,4000.0,4000.0,313800],[1796375400,4000.0,4000.0,4000.0,4000.0,36500]]},"TLKM":{"price":2120.0,"prev":2080.0,"high":2120.0,"low":2080.0,"chgPct":1.92,"candles":[[1796263800,2070.0,2080.0,2060.0,2080.0,3270700],[1796264100,2080.0,2090.0,2070.0,2090.0,2894500],[1796264400,2090.0,2090.0,2080.0,2090.0,1000700],[1796264700,2090.0,2090.0,2080.0,2090.0,1955300],[1796265000,2090.0,2100.0,2080.0,2100.0,1997900],[1796265300,2100.0,2110.0,2090.0,2100.0,5209700],[1796265600,2100.0,2100.0,2090.0,2100.0,363100],[1796265900,2100.0,2100.0,2090.0,2100.0,1204700],[1796266200,2100.0,2100.0,2080.0,2090.0,4442100],[1796266500,2090.0,2100.0,2080.0,2090.0,1516800],[1796266800,2090.0,2100.0,2090.0,2090.0,983400],[1796267100,2090.0,2100.0,2090.0,2090.0,370700],[1796267400,2100.0,2100.0,2090.0,2090.0,701200],[1796267700,2090.0,2090.0,2080.0,2080.0,1939900],[1796268000,2090.0,2090.0,2080.0,2080.0,567100],[1796268300,2090.0,2090.0,2080.0,2090.0,1252200],[1796268600,2090.0,2090.0,2080.0,2090.0,1295100],[1796268900,2090.0,2100.0,2080.0,2090.0,898800],[1796269200,2100.0,2100.0,2080.0,2080.0,2567300],[1796269500,2090.0,2090.0,2080.0,2080.0,724200],[1796269800,2080.0,2090.0,2080.0,2080.0,431900],[1796270100,2080.0,2090.0,2080.0,2090.0,588800],[1796270400,2090.0,2090.0,2080.0,2090.0,877200],[1796270700,2090.0,2100.0,2080.0,2090.0,2192600],[1796271000,2090.0,2100.0,2080.0,2090.0,3942700],[1796271300,2100.0,2100.0,2090.0,2100.0,394100],[1796271600,2100.0,2100.0,2090.0,2100.0,198400],[1796271900,2090.0,2100.0,2090.0,2090.0,489300],[1796272200,2090.0,2100.0,2090.0,2090.0,208600],[1796272500,2090.0,2100.0,2090.0,2090.0,431800],[1796272800,2090.0,2100.0,2090.0,2090.0,512400],[1796273100,2100.0,2100.0,2090.0,2090.0,876100],[1796273400,2090.0,2100.0,2090.0,2090.0,634400],[1796273700,2090.0,2100.0,2090.0,2090.0,565100],[1796279400,2090.0,2100.0,2090.0,2090.0,3547200],[1796279700,2090.0,2100.0,2080.0,2080.0,2510500],[1796280000,2080.0,2090.0,2080.0,2080.0,1848100],[1796280300,2080.0,2090.0,2080.0,2080.0,574500],[1796280600,2090.0,2090.0,2080.0,2090.0,463500],[1796280900,2080.0,2100.0,2080.0,2090.0,4876800],[1796281200,2080.0,2100.0,2080.0,2100.0,1940500],[1796281500,2100.0,2100.0,2080.0,2080.0,1714500],[1796281800,2090.0,2090.0,2080.0,2080.0,748900],[1796282100,2090.0,2090.0,2080.0,2090.0,613800],[1796282400,2090.0,2100.0,2080.0,2100.0,1539200],[1796282700,2100.0,2100.0,2090.0,2090.0,670800],[1796283000,2090.0,2100.0,2090.0,2090.0,669300],[1796283300,2090.0,2100.0,2080.0,2080.0,3903400],[1796283600,2080.0,2090.0,2080.0,2090.0,1327400],[1796283900,2080.0,2090.0,2080.0,2090.0,2319500],[1796284200,2090.0,2090.0,2080.0,2090.0,2125800],[1796284500,2080.0,2090.0,2080.0,2080.0,1548000],[1796284800,2080.0,2090.0,2070.0,2080.0,5291400],[1796285100,2080.0,2090.0,2080.0,2090.0,746700],[1796285400,2090.0,2090.0,2080.0,2090.0,2494900],[1796285700,2080.0,2090.0,2080.0,2090.0,1252500],[1796286000,2090.0,2090.0,2080.0,2090.0,2183300],[1796286300,2090.0,2090.0,2080.0,2090.0,2068200],[1796286600,2090.0,2100.0,2080.0,2090.0,5171500],[1796286900,2090.0,2100.0,2090.0,2090.0,1248300],[1796287200,2090.0,2100.0,2080.0,2090.0,3763900],[1796287500,2080.0,2090.0,2080.0,2090.0,2036300],[1796288400,2080.0,2080.0,2080.0,2080.0,12475300],[1796288700,2080.0,2080.0,2080.0,2080.0,151300],[1796289000,2080.0,2080.0,2080.0,2080.0,222300],[1796349600,2080.0,2120.0,2080.0,2100.0,0],[1796349900,2110.0,2110.0,2090.0,2110.0,5962200],[1796350200,2100.0,2120.0,2100.0,2120.0,4562700],[1796350500,2120.0,2120.0,2100.0,2100.0,1714700],[1796350800,2100.0,2110.0,2100.0,2110.0,363900],[1796351100,2110.0,2110.0,2100.0,2110.0,290200],[1796351400,2110.0,2110.0,2100.0,2110.0,331200],[1796351700,2100.0,2110.0,2100.0,2110.0,831200],[1796352000,2110.0,2110.0,2100.0,2110.0,220900],[1796352300,2110.0,2110.0,2100.0,2110.0,160800],[1796352600,2110.0,2110.0,2100.0,2110.0,678600],[1796352900,2110.0,2110.0,2100.0,2110.0,446700],[1796353200,2110.0,2110.0,2100.0,2110.0,287300],[1796353500,2110.0,2110.0,2100.0,2110.0,169200],[1796353800,2110.0,2110.0,2100.0,2110.0,249300],[1796354100,2100.0,2110.0,2090.0,2090.0,5285600],[1796354400,2090.0,2110.0,2080.0,2100.0,3791900],[1796354700,2100.0,2110.0,2100.0,2100.0,257500],[1796355000,2100.0,2110.0,2100.0,2100.0,456100],[1796355300,2100.0,2110.0,2100.0,2100.0,231900],[1796355600,2100.0,2110.0,2100.0,2100.0,569600],[1796355900,2100.0,2110.0,2100.0,2110.0,283000],[1796356200,2100.0,2110.0,2100.0,2100.0,116900],[1796356500,2100.0,2110.0,2100.0,2100.0,291500],[1796356800,2100.0,2110.0,2100.0,2100.0,171300],[1796357100,2100.0,2110.0,2100.0,2110.0,118700],[1796357400,2110.0,2110.0,2100.0,2110.0,85900],[1796357700,2110.0,2110.0,2100.0,2110.0,149600],[1796358000,2110.0,2110.0,2100.0,2100.0,63500],[1796358300,2100.0,2110.0,2100.0,2110.0,74200],[1796367600,2100.0,2110.0,2100.0,2100.0,4029300],[1796367900,2100.0,2110.0,2100.0,2100.0,2848800],[1796368200,2110.0,2110.0,2100.0,2110.0,3804800],[1796368500,2100.0,2110.0,2100.0,2110.0,121900],[1796368800,2110.0,2110.0,2100.0,2110.0,151500],[1796369100,2100.0,2110.0,2100.0,2100.0,6936700],[1796369400,2100.0,2110.0,2100.0,2110.0,40700],[1796369700,2100.0,2110.0,2100.0,2100.0,126700],[1796370000,2100.0,2110.0,2100.0,2100.0,148800],[1796370300,2100.0,2110.0,2100.0,2110.0,867900],[1796370600,2100.0,2110.0,2090.0,2100.0,12356800],[1796370900,2100.0,2100.0,2090.0,2100.0,187300],[1796371200,2100.0,2100.0,2090.0,2090.0,229300],[1796371500,2090.0,2100.0,2090.0,2100.0,1597000],[1796371800,2100.0,2100.0,2090.0,2100.0,748900],[1796372100,2100.0,2110.0,2090.0,2110.0,631400],[1796372400,2110.0,2110.0,2100.0,2110.0,307700],[1796372700,2110.0,2110.0,2100.0,2110.0,308600],[1796373000,2110.0,2110.0,2100.0,2100.0,1899500],[1796373300,2100.0,2110.0,2100.0,2110.0,883100],[1796373600,2100.0,2110.0,2100.0,2110.0,3501500],[1796373900,2110.0,2110.0,2100.0,2110.0,6420600],[1796374800,2120.0,2120.0,2120.0,2120.0,18420800],[1796375100,2120.0,2120.0,2120.0,2120.0,55100],[1796375400,2120.0,2120.0,2120.0,2120.0,10500]]},"GOTO":{"price":27.0,"prev":27.0,"high":27.0,"low":26.0,"chgPct":0.0,"candles":[[1796263800,26.0,26.0,25.0,26.0,4782800],[1796264100,26.0,26.0,25.0,26.0,6861900],[1796264400,26.0,26.0,25.0,26.0,14330000],[1796264700,26.0,26.0,25.0,26.0,5221700],[1796265000,26.0,27.0,25.0,26.0,1095607500],[1796265300,26.0,27.0,26.0,27.0,2317700],[1796265600,26.0,27.0,26.0,27.0,2789100],[1796265900,26.0,27.0,26.0,26.0,3026900],[1796266200,27.0,27.0,26.0,27.0,1429400],[1796266500,26.0,27.0,26.0,26.0,12776100],[1796266800,27.0,27.0,26.0,26.0,1318000],[1796267100,27.0,27.0,26.0,27.0,582500],[1796267400,27.0,27.0,26.0,26.0,242500],[1796267700,26.0,27.0,26.0,26.0,14190300],[1796268000,26.0,27.0,26.0,26.0,5488600],[1796268300,27.0,27.0,26.0,26.0,12193200],[1796268600,27.0,27.0,26.0,26.0,134945300],[1796268900,27.0,27.0,26.0,26.0,3135400],[1796269200,27.0,27.0,26.0,26.0,1260800],[1796269500,27.0,27.0,26.0,27.0,1364700],[1796269800,27.0,27.0,26.0,26.0,672900],[1796270100,27.0,27.0,26.0,27.0,3387800],[1796270400,26.0,27.0,26.0,26.0,887600],[1796270700,27.0,27.0,26.0,26.0,731000],[1796271000,26.0,27.0,26.0,26.0,516300],[1796271300,26.0,27.0,26.0,26.0,557900],[1796271600,27.0,27.0,26.0,26.0,6047600],[1796271900,27.0,27.0,26.0,26.0,1078600],[1796272200,26.0,27.0,26.0,27.0,394300],[1796272500,27.0,27.0,26.0,27.0,1131300],[1796272800,26.0,27.0,26.0,26.0,81400],[1796273100,27.0,27.0,26.0,26.0,1522800],[1796273400,27.0,27.0,26.0,26.0,264100],[1796273700,26.0,27.0,26.0,27.0,176800],[1796279400,27.0,27.0,26.0,26.0,6939900],[1796279700,26.0,27.0,26.0,26.0,3677400],[1796280000,26.0,27.0,26.0,27.0,361200],[1796280300,27.0,27.0,26.0,26.0,2111900],[1796280600,27.0,27.0,26.0,26.0,2747800],[1796280900,26.0,27.0,26.0,27.0,1182300],[1796281200,27.0,27.0,26.0,27.0,173300],[1796281500,26.0,27.0,26.0,26.0,11238400],[1796281800,26.0,27.0,26.0,27.0,649500],[1796282100,27.0,27.0,26.0,26.0,1211100],[1796282400,26.0,27.0,26.0,27.0,3240300],[1796282700,26.0,27.0,26.0,27.0,509900],[1796283000,26.0,27.0,26.0,26.0,376700],[1796283300,27.0,27.0,26.0,26.0,13736000],[1796283600,26.0,27.0,26.0,26.0,1694000],[1796283900,26.0,27.0,26.0,27.0,1028500],[1796284200,27.0,27.0,26.0,27.0,2877000],[1796284500,26.0,27.0,26.0,26.0,2855400],[1796284800,26.0,27.0,26.0,26.0,741400],[1796285100,26.0,27.0,26.0,26.0,400000],[1796285400,26.0,27.0,26.0,27.0,808400],[1796285700,26.0,27.0,26.0,26.0,562500],[1796286000,27.0,27.0,26.0,26.0,651500],[1796286300,26.0,27.0,26.0,27.0,307100],[1796286600,26.0,27.0,26.0,26.0,3705700],[1796286900,26.0,27.0,26.0,26.0,9129400],[1796287200,27.0,27.0,26.0,27.0,1540100],[1796287500,27.0,27.0,26.0,27.0,9194900],[1796288400,27.0,27.0,27.0,27.0,503315400],[1796288700,27.0,27.0,27.0,27.0,31300],[1796289000,27.0,27.0,27.0,27.0,10300],[1796349600,27.0,27.0,26.0,27.0,0],[1796349900,26.0,27.0,26.0,26.0,35989100],[1796350200,26.0,27.0,26.0,27.0,16484900],[1796350500,27.0,27.0,26.0,27.0,3034200],[1796350800,27.0,27.0,26.0,27.0,161536700],[1796351100,26.0,27.0,26.0,27.0,51516800],[1796351400,26.0,27.0,26.0,27.0,5766500],[1796351700,26.0,27.0,26.0,27.0,1305900],[1796352000,26.0,27.0,26.0,26.0,5066300],[1796352300,26.0,27.0,26.0,27.0,1102200],[1796352600,26.0,27.0,26.0,26.0,3095500],[1796352900,27.0,27.0,26.0,27.0,1926500],[1796353200,27.0,27.0,26.0,27.0,10226200],[1796353500,27.0,27.0,26.0,27.0,2778100],[1796353800,26.0,27.0,26.0,27.0,2083200],[1796354100,27.0,27.0,26.0,26.0,1676800],[1796354400,27.0,27.0,26.0,27.0,2226400],[1796354700,27.0,27.0,26.0,27.0,40387700],[1796355000,27.0,27.0,26.0,27.0,21921400],[1796355300,26.0,27.0,26.0,27.0,26902600],[1796355600,26.0,27.0,26.0,27.0,34169300],[1796355900,26.0,27.0,26.0,27.0,100437100],[1796356200,26.0,27.0,26.0,27.0,75832100],[1796356500,27.0,27.0,26.0,27.0,110844400],[1796356800,26.0,27.0,26.0,27.0,69560100],[1796357100,26.0,27.0,26.0,27.0,90501600],[1796357400,26.0,27.0,26.0,27.0,103700100],[1796357700,26.0,27.0,26.0,27.0,193875400],[1796358000,26.0,27.0,26.0,27.0,179106000],[1796358300,27.0,27.0,26.0,27.0,12252400],[1796367600,27.0,27.0,26.0,26.0,19137600],[1796367900,26.0,27.0,26.0,26.0,88131700],[1796368200,26.0,27.0,26.0,27.0,15466600],[1796368500,27.0,27.0,26.0,27.0,12322600],[1796368800,26.0,27.0,26.0,26.0,27325800],[1796369100,27.0,27.0,26.0,26.0,17733700],[1796369400,27.0,27.0,26.0,27.0,28929100],[1796369700,27.0,27.0,26.0,26.0,47139000],[1796370000,26.0,27.0,26.0,26.0,127059700],[1796370300,26.0,27.0,26.0,27.0,40085500],[1796370600,26.0,27.0,26.0,27.0,37686000],[1796370900,26.0,27.0,26.0,26.0,37583500],[1796371200,26.0,27.0,26.0,26.0,126693500],[1796371500,27.0,27.0,26.0,26.0,9659300],[1796371800,26.0,27.0,26.0,27.0,24585700],[1796372100,26.0,27.0,26.0,27.0,124433100],[1796372400,27.0,27.0,26.0,27.0,40344500],[1796372700,27.0,27.0,26.0,27.0,122010900],[1796373000,27.0,27.0,26.0,27.0,179687100],[1796373300,27.0,27.0,26.0,27.0,18792900],[1796373600,26.0,27.0,26.0,27.0,18490800],[1796373900,27.0,27.0,26.0,27.0,115236300],[1796374800,27.0,27.0,27.0,27.0,236268300],[1796375100,27.0,27.0,27.0,27.0,18400],[1796375400,27.0,27.0,27.0,27.0,17300]]},"ASII":{"price":5700.0,"prev":5575.0,"high":5700.0,"low":5600.0,"chgPct":2.24,"candles":[[1796263800,5700.0,5700.0,5675.0,5700.0,226000],[1796264100,5700.0,5700.0,5675.0,5700.0,779900],[1796264400,5700.0,5700.0,5675.0,5675.0,1122400],[1796264700,5700.0,5700.0,5675.0,5675.0,125000],[1796265000,5700.0,5700.0,5675.0,5700.0,475800],[1796265300,5700.0,5700.0,5675.0,5675.0,356100],[1796265600,5675.0,5700.0,5675.0,5700.0,61000],[1796265900,5700.0,5700.0,5675.0,5675.0,46800],[1796266200,5700.0,5700.0,5675.0,5675.0,194200],[1796266500,5675.0,5700.0,5675.0,5675.0,434800],[1796266800,5675.0,5700.0,5675.0,5700.0,244900],[1796267100,5675.0,5700.0,5675.0,5675.0,539900],[1796267400,5675.0,5700.0,5675.0,5675.0,452100],[1796267700,5675.0,5700.0,5675.0,5675.0,142100],[1796268000,5675.0,5700.0,5675.0,5675.0,270400],[1796268300,5675.0,5700.0,5650.0,5675.0,3715400],[1796268600,5650.0,5675.0,5650.0,5650.0,375500],[1796268900,5650.0,5675.0,5650.0,5675.0,444600],[1796269200,5650.0,5675.0,5650.0,5650.0,1152500],[1796269500,5650.0,5675.0,5650.0,5650.0,367100],[1796269800,5650.0,5675.0,5650.0,5675.0,359800],[1796270100,5650.0,5675.0,5625.0,5625.0,369200],[1796270400,5625.0,5650.0,5625.0,5625.0,142200],[1796270700,5650.0,5650.0,5625.0,5625.0,295100],[1796271000,5625.0,5650.0,5625.0,5625.0,244300],[1796271300,5625.0,5650.0,5625.0,5625.0,283600],[1796271600,5650.0,5650.0,5625.0,5625.0,235700],[1796271900,5625.0,5650.0,5625.0,5625.0,417900],[1796272200,5625.0,5650.0,5625.0,5625.0,274300],[1796272500,5625.0,5650.0,5625.0,5625.0,228600],[1796272800,5625.0,5650.0,5625.0,5625.0,349400],[1796273100,5625.0,5650.0,5625.0,5625.0,195100],[1796273400,5625.0,5650.0,5600.0,5600.0,1223100],[1796273700,5600.0,5625.0,5600.0,5600.0,376100],[1796279400,5600.0,5625.0,5575.0,5575.0,3177600],[1796279700,5575.0,5600.0,5575.0,5575.0,1590200],[1796280000,5575.0,5625.0,5575.0,5600.0,1751900],[1796280300,5600.0,5650.0,5600.0,5650.0,387000],[1796280600,5650.0,5650.0,5625.0,5650.0,455800],[1796280900,5625.0,5625.0,5600.0,5600.0,230800],[1796281200,5600.0,5625.0,5600.0,5600.0,435800],[1796281500,5600.0,5625.0,5600.0,5625.0,188800],[1796281800,5600.0,5625.0,5600.0,5600.0,176500],[1796282100,5600.0,5625.0,5600.0,5600.0,182700],[1796282400,5600.0,5625.0,5600.0,5600.0,284200],[1796282700,5600.0,5625.0,5600.0,5600.0,382000],[1796283000,5600.0,5625.0,5600.0,5625.0,323900],[1796283300,5625.0,5625.0,5600.0,5600.0,194700],[1796283600,5600.0,5625.0,5600.0,5600.0,171200],[1796283900,5600.0,5625.0,5600.0,5600.0,218300],[1796284200,5600.0,5625.0,5600.0,5625.0,200900],[1796284500,5600.0,5625.0,5600.0,5625.0,407100],[1796284800,5600.0,5625.0,5600.0,5600.0,560500],[1796285100,5600.0,5625.0,5600.0,5600.0,313200],[1796285400,5625.0,5625.0,5600.0,5625.0,550200],[1796285700,5600.0,5625.0,5600.0,5600.0,1697300],[1796286000,5600.0,5625.0,5600.0,5600.0,489700],[1796286300,5600.0,5625.0,5600.0,5600.0,384100],[1796286600,5600.0,5625.0,5600.0,5625.0,538200],[1796286900,5600.0,5625.0,5600.0,5600.0,1902800],[1796287200,5625.0,5625.0,5600.0,5600.0,1407800],[1796287500,5600.0,5625.0,5600.0,5625.0,1873400],[1796288400,5575.0,5575.0,5575.0,5575.0,4988800],[1796288700,5575.0,5575.0,5575.0,5575.0,2800],[1796289000,5575.0,5575.0,5575.0,5575.0,32100],[1796349600,5625.0,5675.0,5600.0,5675.0,0],[1796349900,5650.0,5675.0,5650.0,5675.0,193500],[1796350200,5675.0,5675.0,5650.0,5675.0,87700],[1796350500,5650.0,5675.0,5650.0,5650.0,217600],[1796350800,5650.0,5675.0,5650.0,5675.0,298500],[1796351100,5675.0,5675.0,5650.0,5650.0,138000],[1796351400,5675.0,5675.0,5625.0,5625.0,1692400],[1796351700,5625.0,5650.0,5625.0,5625.0,74900],[1796352000,5625.0,5675.0,5625.0,5650.0,665600],[1796352300,5650.0,5675.0,5650.0,5675.0,134700],[1796352600,5675.0,5675.0,5650.0,5650.0,211700],[1796352900,5650.0,5675.0,5625.0,5625.0,120500],[1796353200,5625.0,5650.0,5625.0,5625.0,143600],[1796353500,5650.0,5650.0,5625.0,5650.0,43000],[1796353800,5650.0,5675.0,5625.0,5650.0,213800],[1796354100,5675.0,5675.0,5650.0,5650.0,193600],[1796354400,5650.0,5675.0,5650.0,5650.0,279800],[1796354700,5650.0,5675.0,5650.0,5650.0,91600],[1796355000,5675.0,5675.0,5650.0,5650.0,53400],[1796355300,5650.0,5675.0,5650.0,5650.0,101000],[1796355600,5650.0,5675.0,5650.0,5650.0,81500],[1796355900,5650.0,5675.0,5650.0,5650.0,59400],[1796356200,5650.0,5675.0,5650.0,5650.0,310800],[1796356500,5650.0,5675.0,5650.0,5650.0,170700],[1796356800,5650.0,5675.0,5650.0,5650.0,128800],[1796357100,5675.0,5675.0,5650.0,5650.0,45100],[1796357400,5675.0,5675.0,5650.0,5650.0,121700],[1796357700,5675.0,5675.0,5650.0,5650.0,895100],[1796358000,5650.0,5675.0,5650.0,5650.0,32900],[1796358300,5650.0,5675.0,5650.0,5650.0,224900],[1796367600,5650.0,5675.0,5650.0,5650.0,648900],[1796367900,5650.0,5675.0,5650.0,5650.0,238900],[1796368200,5650.0,5675.0,5625.0,5650.0,1411100],[1796368500,5650.0,5675.0,5650.0,5675.0,15100],[1796368800,5675.0,5675.0,5650.0,5650.0,39300],[1796369100,5675.0,5675.0,5650.0,5675.0,64000],[1796369400,5675.0,5675.0,5650.0,5650.0,639200],[1796369700,5650.0,5675.0,5650.0,5650.0,90200],[1796370000,5650.0,5675.0,5650.0,5650.0,298500],[1796370300,5650.0,5675.0,5650.0,5675.0,138700],[1796370600,5675.0,5675.0,5650.0,5675.0,118500],[1796370900,5675.0,5675.0,5650.0,5675.0,114600],[1796371200,5650.0,5675.0,5650.0,5675.0,123800],[1796371500,5650.0,5675.0,5650.0,5650.0,709100],[1796371800,5675.0,5675.0,5650.0,5650.0,165400],[1796372100,5650.0,5675.0,5650.0,5650.0,772800],[1796372400,5650.0,5675.0,5650.0,5650.0,267800],[1796372700,5675.0,5675.0,5650.0,5650.0,704500],[1796373000,5650.0,5675.0,5650.0,5650.0,614000],[1796373300,5650.0,5675.0,5650.0,5675.0,597400],[1796373600,5650.0,5675.0,5625.0,5675.0,955600],[1796373900,5675.0,5675.0,5625.0,5650.0,3168900],[1796374800,5700.0,5700.0,5700.0,5700.0,7026000],[1796375100,5700.0,5700.0,5700.0,5700.0,2100],[1796375400,5700.0,5700.0,5700.0,5700.0,56700]]},"UNVR":{"price":1665.0,"prev":1650.0,"high":1680.0,"low":1655.0,"chgPct":0.91,"candles":[[1796263800,1645.0,1660.0,1640.0,1655.0,579200],[1796264100,1650.0,1660.0,1650.0,1660.0,181300],[1796264400,1660.0,1665.0,1655.0,1660.0,304500],[1796264700,1660.0,1670.0,1660.0,1660.0,96000],[1796265000,1670.0,1670.0,1660.0,1665.0,103000],[1796265300,1665.0,1670.0,1665.0,1665.0,44500],[1796265600,1665.0,1665.0,1655.0,1655.0,354500],[1796265900,1655.0,1665.0,1655.0,1665.0,98700],[1796266200,1665.0,1670.0,1660.0,1665.0,175700],[1796266500,1665.0,1680.0,1665.0,1670.0,1014000],[1796266800,1670.0,1670.0,1665.0,1670.0,129400],[1796267100,1670.0,1670.0,1665.0,1665.0,113700],[1796267400,1670.0,1670.0,1665.0,1665.0,147400],[1796267700,1665.0,1670.0,1660.0,1665.0,318700],[1796268000,1665.0,1665.0,1665.0,1665.0,32200],[1796268300,1665.0,1670.0,1665.0,1665.0,59600],[1796268600,1670.0,1670.0,1665.0,1670.0,19200],[1796268900,1665.0,1670.0,1665.0,1665.0,33300],[1796269200,1665.0,1670.0,1660.0,1665.0,538400],[1796269500,1665.0,1665.0,1660.0,1665.0,59100],[1796269800,1665.0,1670.0,1660.0,1660.0,105700],[1796270100,1660.0,1665.0,1660.0,1665.0,398200],[1796270400,1665.0,1665.0,1660.0,1665.0,4300],[1796270700,1670.0,1670.0,1660.0,1665.0,234700],[1796271000,1665.0,1665.0,1660.0,1660.0,4700],[1796271300,1660.0,1665.0,1660.0,1660.0,11700],[1796271600,1665.0,1665.0,1660.0,1665.0,36200],[1796271900,1660.0,1665.0,1660.0,1660.0,38200],[1796272200,1665.0,1665.0,1660.0,1660.0,7000],[1796272500,1665.0,1665.0,1660.0,1665.0,47300],[1796272800,1660.0,1665.0,1660.0,1660.0,32200],[1796273100,1665.0,1665.0,1665.0,1665.0,282400],[1796273400,1665.0,1665.0,1660.0,1665.0,269500],[1796273700,1665.0,1665.0,1660.0,1665.0,9600],[1796279400,1665.0,1665.0,1660.0,1660.0,320200],[1796279700,1660.0,1660.0,1660.0,1660.0,462700],[1796280000,1660.0,1660.0,1660.0,1660.0,54900],[1796280300,1665.0,1665.0,1660.0,1660.0,87600],[1796280600,1660.0,1665.0,1660.0,1660.0,30800],[1796280900,1660.0,1665.0,1660.0,1660.0,28100],[1796281200,1660.0,1665.0,1660.0,1660.0,107300],[1796281500,1660.0,1665.0,1660.0,1660.0,144200],[1796281800,1660.0,1660.0,1655.0,1660.0,326400],[1796282100,1660.0,1665.0,1655.0,1655.0,31300],[1796282400,1665.0,1665.0,1655.0,1655.0,7900],[1796282700,1655.0,1665.0,1655.0,1660.0,17300],[1796283000,1655.0,1660.0,1655.0,1655.0,24400],[1796283300,1660.0,1660.0,1655.0,1660.0,14700],[1796283600,1655.0,1660.0,1655.0,1655.0,279200],[1796283900,1655.0,1660.0,1655.0,1655.0,41300],[1796284200,1655.0,1655.0,1650.0,1650.0,740100],[1796284500,1650.0,1660.0,1650.0,1650.0,432500],[1796284800,1650.0,1655.0,1650.0,1650.0,125900],[1796285100,1655.0,1655.0,1650.0,1655.0,95300],[1796285400,1655.0,1655.0,1650.0,1650.0,534400],[1796285700,1650.0,1655.0,1650.0,1650.0,316800],[1796286000,1655.0,1655.0,1650.0,1650.0,202500],[1796286300,1650.0,1655.0,1645.0,1645.0,236100],[1796286600,1650.0,1655.0,1645.0,1645.0,310800],[1796286900,1650.0,1650.0,1645.0,1645.0,191000],[1796287200,1650.0,1650.0,1645.0,1645.0,331000],[1796287500,1650.0,1655.0,1645.0,1650.0,379700],[1796288400,1650.0,1650.0,1650.0,1650.0,617900],[1796288700,1650.0,1650.0,1650.0,1650.0,0],[1796289000,1650.0,1650.0,1650.0,1650.0,13700],[1796349600,1675.0,1680.0,1670.0,1680.0,0],[1796349900,1680.0,1680.0,1670.0,1675.0,439500],[1796350200,1675.0,1675.0,1665.0,1665.0,1145100],[1796350500,1670.0,1670.0,1660.0,1660.0,148400],[1796350800,1660.0,1665.0,1660.0,1660.0,67500],[1796351100,1660.0,1665.0,1660.0,1660.0,47100],[1796351400,1660.0,1665.0,1660.0,1660.0,64700],[1796351700,1660.0,1665.0,1660.0,1660.0,39400],[1796352000,1660.0,1665.0,1660.0,1665.0,71800],[1796352300,1660.0,1665.0,1660.0,1660.0,30000],[1796352600,1665.0,1665.0,1660.0,1665.0,104700],[1796352900,1665.0,1665.0,1660.0,1660.0,57600],[1796353200,1660.0,1665.0,1660.0,1665.0,32500],[1796353500,1660.0,1665.0,1660.0,1660.0,20000],[1796353800,1660.0,1665.0,1660.0,1665.0,69200],[1796354100,1665.0,1665.0,1660.0,1660.0,56600],[1796354400,1660.0,1665.0,1660.0,1660.0,186200],[1796354700,1665.0,1665.0,1660.0,1660.0,159800],[1796355000,1660.0,1665.0,1660.0,1665.0,135500],[1796355300,1660.0,1665.0,1660.0,1665.0,98100],[1796355600,1660.0,1665.0,1660.0,1665.0,66700],[1796355900,1660.0,1665.0,1660.0,1660.0,746600],[1796356200,1660.0,1665.0,1660.0,1660.0,45300],[1796356500,1660.0,1665.0,1660.0,1665.0,74000],[1796356800,1660.0,1665.0,1660.0,1665.0,775200],[1796357100,1670.0,1670.0,1665.0,1670.0,19900],[1796357400,1670.0,1670.0,1665.0,1665.0,142300],[1796357700,1665.0,1665.0,1660.0,1665.0,10900],[1796358000,1665.0,1665.0,1660.0,1660.0,50200],[1796358300,1665.0,1665.0,1660.0,1660.0,50400],[1796367600,1660.0,1665.0,1660.0,1660.0,186400],[1796367900,1660.0,1665.0,1660.0,1660.0,27200],[1796368200,1660.0,1665.0,1660.0,1660.0,75000],[1796368500,1665.0,1665.0,1660.0,1665.0,72800],[1796368800,1660.0,1665.0,1660.0,1660.0,88100],[1796369100,1660.0,1665.0,1660.0,1660.0,162400],[1796369400,1660.0,1665.0,1660.0,1665.0,72700],[1796369700,1665.0,1665.0,1660.0,1660.0,73100],[1796370000,1660.0,1665.0,1660.0,1660.0,28900],[1796370300,1660.0,1665.0,1660.0,1660.0,345100],[1796370600,1660.0,1665.0,1660.0,1660.0,49000],[1796370900,1660.0,1665.0,1660.0,1660.0,96400],[1796371200,1660.0,1665.0,1660.0,1660.0,466700],[1796371500,1660.0,1665.0,1655.0,1655.0,480900],[1796371800,1655.0,1665.0,1655.0,1660.0,556100],[1796372100,1660.0,1660.0,1655.0,1655.0,285300],[1796372400,1660.0,1665.0,1655.0,1655.0,267600],[1796372700,1660.0,1660.0,1655.0,1655.0,20100],[1796373000,1660.0,1660.0,1655.0,1660.0,38400],[1796373300,1660.0,1660.0,1655.0,1660.0,70900],[1796373600,1655.0,1660.0,1655.0,1660.0,381400],[1796373900,1655.0,1665.0,1655.0,1665.0,88400],[1796374800,1665.0,1665.0,1665.0,1665.0,973300],[1796375100,1665.0,1665.0,1665.0,1665.0,400],[1796375400,1665.0,1665.0,1665.0,1665.0,1800]]},"AMRT":{"price":1060.0,"prev":1055.0,"high":1070.0,"low":1045.0,"chgPct":0.47,"candles":[[1796263500,1060.0,1065.0,1060.0,1065.0,136500],[1796263800,1065.0,1070.0,1065.0,1070.0,179400],[1796264100,1070.0,1070.0,1070.0,1070.0,19000],[1796264400,1065.0,1070.0,1060.0,1060.0,344100],[1796264700,1070.0,1070.0,1060.0,1065.0,839300],[1796265000,1065.0,1070.0,1065.0,1065.0,84000],[1796265300,1065.0,1070.0,1065.0,1070.0,47500],[1796265600,1065.0,1065.0,1060.0,1060.0,329100],[1796265900,1060.0,1065.0,1060.0,1065.0,14500],[1796266200,1065.0,1065.0,1060.0,1065.0,221500],[1796266500,1065.0,1065.0,1060.0,1065.0,440000],[1796266800,1065.0,1075.0,1065.0,1075.0,1074600],[1796267100,1070.0,1075.0,1070.0,1070.0,119600],[1796267400,1070.0,1075.0,1070.0,1070.0,210700],[1796267700,1075.0,1075.0,1070.0,1075.0,49600],[1796268000,1075.0,1075.0,1070.0,1070.0,180200],[1796268300,1070.0,1075.0,1070.0,1070.0,196800],[1796268600,1070.0,1070.0,1065.0,1070.0,456000],[1796268900,1070.0,1075.0,1070.0,1075.0,95900],[1796269200,1070.0,1075.0,1070.0,1070.0,101900],[1796269500,1070.0,1075.0,1070.0,1070.0,46700],[1796269800,1070.0,1075.0,1070.0,1070.0,76500],[1796270100,1070.0,1070.0,1065.0,1065.0,1255300],[1796270400,1065.0,1070.0,1065.0,1065.0,69400],[1796270700,1070.0,1075.0,1065.0,1070.0,708300],[1796271000,1070.0,1075.0,1070.0,1070.0,8100],[1796271300,1075.0,1075.0,1070.0,1070.0,42500],[1796271600,1070.0,1070.0,1070.0,1070.0,0],[1796271900,1070.0,1075.0,1070.0,1075.0,23900],[1796272200,1070.0,1075.0,1070.0,1070.0,16300],[1796272500,1075.0,1075.0,1070.0,1070.0,37200],[1796272800,1070.0,1075.0,1070.0,1075.0,26000],[1796273100,1070.0,1075.0,1070.0,1070.0,27700],[1796273400,1070.0,1070.0,1070.0,1070.0,19300],[1796273700,1070.0,1070.0,1070.0,1070.0,82800],[1796279400,1075.0,1075.0,1070.0,1075.0,299100],[1796279700,1075.0,1075.0,1070.0,1070.0,370900],[1796280000,1070.0,1075.0,1070.0,1075.0,103900],[1796280300,1075.0,1075.0,1070.0,1075.0,15100],[1796280600,1070.0,1075.0,1070.0,1075.0,133000],[1796280900,1075.0,1075.0,1070.0,1070.0,191800],[1796281200,1075.0,1075.0,1070.0,1070.0,189500],[1796281500,1070.0,1075.0,1070.0,1070.0,115700],[1796281800,1070.0,1075.0,1065.0,1065.0,611600],[1796282100,1065.0,1065.0,1065.0,1065.0,1600],[1796282400,1070.0,1070.0,1065.0,1070.0,40100],[1796282700,1070.0,1070.0,1065.0,1065.0,91600],[1796283000,1065.0,1070.0,1065.0,1065.0,89200],[1796283300,1070.0,1070.0,1065.0,1065.0,94800],[1796283600,1070.0,1070.0,1065.0,1065.0,39800],[1796283900,1070.0,1070.0,1065.0,1065.0,489600],[1796284200,1065.0,1070.0,1065.0,1065.0,165700],[1796284500,1065.0,1070.0,1065.0,1070.0,185500],[1796284800,1070.0,1070.0,1065.0,1065.0,98500],[1796285100,1065.0,1070.0,1065.0,1065.0,59400],[1796285400,1065.0,1070.0,1065.0,1070.0,297500],[1796285700,1065.0,1070.0,1065.0,1070.0,157800],[1796286000,1065.0,1070.0,1060.0,1060.0,2297800],[1796286300,1065.0,1065.0,1060.0,1060.0,148200],[1796286600,1065.0,1065.0,1060.0,1060.0,457400],[1796286900,1060.0,1065.0,1055.0,1055.0,1041200],[1796287200,1055.0,1065.0,1055.0,1060.0,485300],[1796287500,1060.0,1065.0,1060.0,1060.0,248900],[1796288400,1055.0,1055.0,1055.0,1055.0,1061600],[1796288700,1055.0,1055.0,1055.0,1055.0,20100],[1796289000,1055.0,1055.0,1055.0,1055.0,127700],[1796349600,1055.0,1070.0,1055.0,1060.0,0],[1796349900,1060.0,1065.0,1055.0,1060.0,267400],[1796350200,1060.0,1065.0,1055.0,1065.0,138800],[1796350500,1060.0,1065.0,1060.0,1065.0,47200],[1796350800,1065.0,1065.0,1055.0,1055.0,130700],[1796351100,1055.0,1060.0,1050.0,1055.0,483700],[1796351400,1050.0,1055.0,1050.0,1050.0,83600],[1796351700,1055.0,1060.0,1050.0,1060.0,244700],[1796352000,1060.0,1060.0,1055.0,1055.0,151600],[1796352300,1055.0,1055.0,1045.0,1050.0,346700],[1796352600,1045.0,1050.0,1045.0,1045.0,171000],[1796352900,1045.0,1050.0,1045.0,1050.0,156600],[1796353200,1045.0,1055.0,1045.0,1055.0,456800],[1796353500,1055.0,1055.0,1050.0,1055.0,211400],[1796353800,1050.0,1055.0,1050.0,1055.0,174700],[1796354100,1055.0,1055.0,1050.0,1050.0,90800],[1796354400,1050.0,1055.0,1050.0,1050.0,91500],[1796354700,1050.0,1055.0,1050.0,1055.0,204000],[1796355000,1055.0,1055.0,1050.0,1055.0,209800],[1796355300,1055.0,1055.0,1050.0,1055.0,103800],[1796355600,1055.0,1055.0,1050.0,1055.0,23400],[1796355900,1055.0,1055.0,1050.0,1055.0,122100],[1796356200,1055.0,1055.0,1050.0,1055.0,26300],[1796356500,1050.0,1055.0,1050.0,1050.0,47700],[1796356800,1050.0,1055.0,1050.0,1050.0,57400],[1796357100,1050.0,1050.0,1050.0,1050.0,58700],[1796357400,1050.0,1055.0,1050.0,1050.0,155900],[1796357700,1050.0,1055.0,1050.0,1050.0,358400],[1796358000,1050.0,1055.0,1050.0,1050.0,64400],[1796358300,1050.0,1050.0,1050.0,1050.0,101700],[1796367600,1050.0,1055.0,1045.0,1045.0,361500],[1796367900,1045.0,1050.0,1045.0,1045.0,394300],[1796368200,1045.0,1050.0,1045.0,1045.0,106200],[1796368500,1050.0,1050.0,1045.0,1050.0,191500],[1796368800,1045.0,1050.0,1045.0,1045.0,102300],[1796369100,1045.0,1050.0,1045.0,1045.0,220700],[1796369400,1050.0,1055.0,1045.0,1055.0,442800],[1796369700,1055.0,1055.0,1050.0,1055.0,69500],[1796370000,1050.0,1055.0,1050.0,1050.0,222900],[1796370300,1055.0,1055.0,1050.0,1050.0,172000],[1796370600,1050.0,1055.0,1050.0,1050.0,85500],[1796370900,1050.0,1055.0,1050.0,1050.0,141100],[1796371200,1050.0,1055.0,1050.0,1050.0,152300],[1796371500,1050.0,1055.0,1050.0,1055.0,101100],[1796371800,1050.0,1055.0,1050.0,1050.0,188100],[1796372100,1050.0,1055.0,1045.0,1055.0,1047900],[1796372400,1055.0,1055.0,1050.0,1050.0,87400],[1796372700,1050.0,1055.0,1050.0,1050.0,495900],[1796373000,1055.0,1055.0,1050.0,1055.0,148700],[1796373300,1050.0,1055.0,1050.0,1055.0,131200],[1796373600,1050.0,1055.0,1050.0,1050.0,290200],[1796373900,1050.0,1055.0,1050.0,1050.0,401700],[1796374800,1060.0,1060.0,1060.0,1060.0,1032800],[1796375400,1060.0,1060.0,1060.0,1060.0,29500]]},"ICBP":{"price":7225.0,"prev":7225.0,"high":7250.0,"low":7175.0,"chgPct":0.0,"candles":[[1796263500,7200.0,7225.0,7150.0,7225.0,38100],[1796263800,7225.0,7225.0,7225.0,7225.0,33200],[1796264100,7225.0,7225.0,7200.0,7225.0,49300],[1796264400,7225.0,7250.0,7200.0,7225.0,47600],[1796264700,7225.0,7225.0,7225.0,7225.0,12700],[1796265000,7225.0,7250.0,7200.0,7200.0,26100],[1796265300,7225.0,7250.0,7200.0,7200.0,21700],[1796265600,7225.0,7225.0,7175.0,7225.0,64900],[1796265900,7200.0,7225.0,7200.0,7200.0,7200],[1796266200,7175.0,7200.0,7175.0,7200.0,7400],[1796266500,7200.0,7200.0,7175.0,7200.0,23100],[1796266800,7200.0,7200.0,7200.0,7200.0,28300],[1796267100,7200.0,7225.0,7175.0,7225.0,15100],[1796267400,7225.0,7225.0,7175.0,7175.0,83400],[1796267700,7200.0,7200.0,7200.0,7200.0,7900],[1796268000,7200.0,7200.0,7200.0,7200.0,12300],[1796268300,7175.0,7200.0,7175.0,7200.0,7800],[1796268600,7175.0,7200.0,7175.0,7175.0,98800],[1796268900,7150.0,7175.0,7150.0,7150.0,18600],[1796269200,7175.0,7200.0,7175.0,7200.0,331900],[1796269500,7200.0,7225.0,7200.0,7225.0,121100],[1796269800,7225.0,7225.0,7175.0,7175.0,80900],[1796270100,7175.0,7175.0,7150.0,7175.0,0],[1796270400,7150.0,7175.0,7150.0,7175.0,46600],[1796270700,7175.0,7200.0,7175.0,7200.0,2700],[1796271000,7200.0,7200.0,7200.0,7200.0,19300],[1796271300,7200.0,7200.0,7200.0,7200.0,21700],[1796271600,7200.0,7225.0,7175.0,7225.0,111000],[1796271900,7225.0,7225.0,7200.0,7225.0,10700],[1796272200,7225.0,7225.0,7225.0,7225.0,13600],[1796272500,7225.0,7225.0,7225.0,7225.0,7600],[1796272800,7225.0,7250.0,7225.0,7225.0,94500],[1796273100,7250.0,7250.0,7225.0,7250.0,10700],[1796273400,7250.0,7250.0,7225.0,7250.0,6700],[1796273700,7250.0,7250.0,7225.0,7250.0,9400],[1796279400,7225.0,7250.0,7225.0,7250.0,11700],[1796279700,7250.0,7250.0,7225.0,7250.0,416300],[1796280000,7250.0,7250.0,7200.0,7225.0,70800],[1796280300,7225.0,7225.0,7200.0,7225.0,7700],[1796280600,7225.0,7225.0,7200.0,7225.0,1600],[1796280900,7225.0,7225.0,7200.0,7225.0,2600],[1796281200,7225.0,7250.0,7200.0,7250.0,80200],[1796281500,7250.0,7250.0,7225.0,7250.0,8400],[1796281800,7250.0,7250.0,7225.0,7250.0,26600],[1796282100,7250.0,7250.0,7225.0,7225.0,25700],[1796282400,7225.0,7250.0,7225.0,7225.0,63000],[1796282700,7250.0,7250.0,7225.0,7225.0,55800],[1796283000,7250.0,7250.0,7200.0,7200.0,66500],[1796283300,7200.0,7225.0,7200.0,7225.0,61000],[1796283600,7225.0,7250.0,7225.0,7250.0,27000],[1796283900,7225.0,7250.0,7225.0,7225.0,183100],[1796284200,7225.0,7225.0,7200.0,7225.0,23100],[1796284500,7225.0,7225.0,7200.0,7200.0,4200],[1796284800,7200.0,7225.0,7200.0,7225.0,30200],[1796285100,7225.0,7225.0,7200.0,7225.0,39700],[1796285400,7200.0,7225.0,7200.0,7200.0,19400],[1796285700,7225.0,7225.0,7200.0,7225.0,48600],[1796286000,7200.0,7225.0,7200.0,7225.0,43100],[1796286300,7225.0,7225.0,7200.0,7225.0,21600],[1796286600,7225.0,7225.0,7200.0,7200.0,74300],[1796286900,7200.0,7225.0,7200.0,7225.0,52900],[1796287200,7200.0,7225.0,7200.0,7225.0,160400],[1796287500,7225.0,7225.0,7175.0,7200.0,453400],[1796288400,7225.0,7225.0,7225.0,7225.0,213800],[1796288700,7225.0,7225.0,7225.0,7225.0,12300],[1796289000,7225.0,7225.0,7225.0,7225.0,14200],[1796349600,7250.0,7250.0,7175.0,7250.0,0],[1796349900,7225.0,7250.0,7225.0,7250.0,7200],[1796350200,7225.0,7250.0,7225.0,7225.0,4500],[1796350500,7225.0,7225.0,7225.0,7225.0,7000],[1796350800,7225.0,7250.0,7225.0,7225.0,21700],[1796351100,7225.0,7225.0,7200.0,7200.0,51500],[1796351400,7200.0,7225.0,7200.0,7200.0,8200],[1796351700,7200.0,7200.0,7200.0,7200.0,13900],[1796352000,7200.0,7250.0,7200.0,7225.0,318700],[1796352300,7225.0,7225.0,7200.0,7225.0,158800],[1796352600,7225.0,7225.0,7200.0,7200.0,3100],[1796352900,7200.0,7225.0,7200.0,7225.0,7600],[1796353200,7225.0,7225.0,7200.0,7200.0,13700],[1796353500,7200.0,7225.0,7200.0,7200.0,23200],[1796353800,7225.0,7225.0,7200.0,7200.0,13100],[1796354100,7200.0,7225.0,7200.0,7200.0,26000],[1796354400,7225.0,7225.0,7200.0,7200.0,4600],[1796354700,7200.0,7200.0,7200.0,7200.0,15000],[1796355000,7200.0,7225.0,7175.0,7200.0,305000],[1796355300,7200.0,7225.0,7200.0,7200.0,8000],[1796355600,7200.0,7200.0,7200.0,7200.0,6200],[1796355900,7200.0,7225.0,7200.0,7200.0,5700],[1796356200,7200.0,7225.0,7200.0,7200.0,9100],[1796356500,7200.0,7225.0,7200.0,7200.0,7700],[1796356800,7200.0,7225.0,7200.0,7200.0,29000],[1796357100,7200.0,7200.0,7200.0,7200.0,24800],[1796357400,7200.0,7200.0,7200.0,7200.0,6000],[1796357700,7200.0,7200.0,7200.0,7200.0,21600],[1796358000,7200.0,7200.0,7200.0,7200.0,5400],[1796358300,7200.0,7200.0,7200.0,7200.0,8800],[1796367600,7225.0,7225.0,7200.0,7225.0,82600],[1796367900,7225.0,7225.0,7200.0,7200.0,44500],[1796368200,7200.0,7225.0,7200.0,7200.0,33700],[1796368500,7200.0,7225.0,7200.0,7225.0,24300],[1796368800,7200.0,7225.0,7200.0,7225.0,25500],[1796369100,7200.0,7225.0,7200.0,7225.0,19200],[1796369400,7200.0,7225.0,7200.0,7200.0,40700],[1796369700,7200.0,7225.0,7200.0,7200.0,27100],[1796370000,7200.0,7225.0,7200.0,7200.0,33800],[1796370300,7200.0,7225.0,7175.0,7175.0,77100],[1796370600,7200.0,7200.0,7175.0,7175.0,17400],[1796370900,7175.0,7200.0,7175.0,7175.0,13300],[1796371200,7175.0,7200.0,7175.0,7200.0,14500],[1796371500,7175.0,7200.0,7175.0,7175.0,17600],[1796371800,7175.0,7200.0,7175.0,7200.0,17100],[1796372100,7175.0,7200.0,7175.0,7175.0,41200],[1796372400,7175.0,7200.0,7175.0,7200.0,25600],[1796372700,7175.0,7200.0,7175.0,7175.0,40500],[1796373000,7175.0,7225.0,7175.0,7225.0,137500],[1796373300,7200.0,7225.0,7200.0,7200.0,293300],[1796373600,7200.0,7225.0,7200.0,7200.0,20100],[1796373900,7225.0,7225.0,7200.0,7225.0,46900],[1796374800,7225.0,7225.0,7225.0,7225.0,125900],[1796375400,7225.0,7225.0,7225.0,7225.0,1000]]},"KLBF":{"price":775.0,"prev":795.0,"high":795.0,"low":765.0,"chgPct":-2.52,"candles":[[1796263800,785.0,790.0,785.0,790.0,104200],[1796264100,790.0,795.0,785.0,795.0,483200],[1796264400,795.0,800.0,790.0,800.0,460500],[1796264700,795.0,800.0,795.0,795.0,296600],[1796265000,800.0,800.0,795.0,800.0,312200],[1796265300,800.0,800.0,795.0,800.0,396100],[1796265600,795.0,800.0,795.0,800.0,54000],[1796265900,800.0,800.0,795.0,795.0,18800],[1796266200,795.0,800.0,790.0,790.0,953300],[1796266500,790.0,795.0,790.0,790.0,34200],[1796266800,790.0,795.0,790.0,790.0,19500],[1796267100,795.0,795.0,790.0,795.0,222500],[1796267400,790.0,795.0,785.0,790.0,1282600],[1796267700,785.0,790.0,785.0,785.0,22100],[1796268000,790.0,790.0,785.0,785.0,224700],[1796268300,790.0,790.0,785.0,790.0,465700],[1796268600,790.0,795.0,790.0,795.0,7500],[1796268900,795.0,795.0,790.0,795.0,10500],[1796269200,795.0,795.0,790.0,795.0,16500],[1796269500,790.0,795.0,790.0,790.0,146900],[1796269800,795.0,800.0,795.0,800.0,1202600],[1796270100,795.0,795.0,795.0,795.0,557400],[1796270400,790.0,790.0,790.0,790.0,30300],[1796270700,790.0,795.0,790.0,795.0,12800],[1796271000,790.0,790.0,790.0,790.0,1000],[1796271300,790.0,795.0,790.0,795.0,95800],[1796271600,795.0,795.0,795.0,795.0,10800],[1796271900,790.0,795.0,790.0,795.0,20000],[1796272200,790.0,795.0,790.0,795.0,194700],[1796272500,795.0,795.0,790.0,795.0,16700],[1796272800,795.0,800.0,795.0,800.0,1598000],[1796273100,795.0,800.0,795.0,795.0,104000],[1796273400,800.0,800.0,795.0,800.0,60800],[1796273700,800.0,800.0,795.0,795.0,45700],[1796279400,800.0,800.0,795.0,795.0,78900],[1796279700,800.0,800.0,795.0,800.0,41700],[1796280000,795.0,800.0,795.0,795.0,208200],[1796280300,795.0,800.0,795.0,800.0,80000],[1796280600,795.0,800.0,795.0,795.0,62100],[1796280900,800.0,800.0,795.0,800.0,69600],[1796281200,800.0,800.0,795.0,800.0,226200],[1796281500,800.0,800.0,795.0,800.0,115200],[1796281800,795.0,800.0,795.0,800.0,215700],[1796282100,795.0,800.0,795.0,795.0,305500],[1796282400,795.0,800.0,795.0,795.0,166200],[1796282700,795.0,800.0,795.0,800.0,39700],[1796283000,795.0,800.0,795.0,800.0,215400],[1796283300,795.0,800.0,795.0,800.0,191600],[1796283600,800.0,800.0,795.0,800.0,232500],[1796283900,800.0,800.0,790.0,790.0,4152700],[1796284200,790.0,795.0,790.0,795.0,1250400],[1796284500,795.0,795.0,790.0,795.0,102900],[1796284800,795.0,800.0,795.0,795.0,406300],[1796285100,795.0,800.0,790.0,790.0,674600],[1796285400,790.0,795.0,790.0,790.0,129200],[1796285700,795.0,795.0,790.0,795.0,158700],[1796286000,795.0,795.0,790.0,790.0,190100],[1796286300,795.0,795.0,790.0,790.0,654200],[1796286600,795.0,795.0,790.0,790.0,784100],[1796286900,790.0,795.0,790.0,795.0,882000],[1796287200,795.0,795.0,790.0,790.0,432000],[1796287500,790.0,795.0,790.0,795.0,1652400],[1796288400,795.0,795.0,795.0,795.0,851800],[1796288700,795.0,795.0,795.0,795.0,0],[1796289000,795.0,795.0,795.0,795.0,13200],[1796349600,795.0,795.0,785.0,795.0,0],[1796349900,795.0,795.0,790.0,795.0,37700],[1796350200,790.0,790.0,785.0,785.0,255000],[1796350500,790.0,790.0,785.0,785.0,26400],[1796350800,785.0,790.0,785.0,790.0,221100],[1796351100,790.0,790.0,785.0,790.0,178600],[1796351400,785.0,790.0,785.0,790.0,197900],[1796351700,790.0,790.0,785.0,785.0,240400],[1796352000,790.0,790.0,785.0,790.0,14100],[1796352300,790.0,790.0,785.0,785.0,121600],[1796352600,790.0,790.0,780.0,785.0,903100],[1796352900,785.0,785.0,780.0,785.0,99800],[1796353200,780.0,785.0,780.0,780.0,527800],[1796353500,785.0,785.0,780.0,780.0,320600],[1796353800,785.0,785.0,780.0,780.0,108900],[1796354100,780.0,785.0,775.0,780.0,755500],[1796354400,780.0,780.0,775.0,775.0,113900],[1796354700,780.0,780.0,775.0,780.0,216400],[1796355000,780.0,780.0,775.0,780.0,70500],[1796355300,780.0,780.0,775.0,775.0,167800],[1796355600,775.0,780.0,775.0,780.0,67600],[1796355900,780.0,780.0,770.0,775.0,1112900],[1796356200,775.0,780.0,770.0,775.0,875800],[1796356500,775.0,780.0,775.0,775.0,347900],[1796356800,770.0,775.0,770.0,770.0,330600],[1796357100,775.0,775.0,770.0,775.0,74700],[1796357400,775.0,780.0,770.0,780.0,117500],[1796357700,780.0,780.0,775.0,780.0,141800],[1796358000,775.0,780.0,775.0,775.0,271500],[1796358300,775.0,780.0,775.0,775.0,691700],[1796367600,775.0,780.0,770.0,780.0,586500],[1796367900,775.0,780.0,770.0,770.0,424200],[1796368200,770.0,775.0,770.0,775.0,116900],[1796368500,770.0,775.0,770.0,770.0,329700],[1796368800,770.0,780.0,770.0,775.0,1973800],[1796369100,775.0,775.0,775.0,775.0,133300],[1796369400,775.0,780.0,775.0,775.0,101400],[1796369700,775.0,780.0,770.0,770.0,823500],[1796370000,770.0,775.0,770.0,770.0,137200],[1796370300,770.0,775.0,770.0,770.0,658700],[1796370600,775.0,775.0,770.0,775.0,428500],[1796370900,775.0,775.0,770.0,770.0,193300],[1796371200,775.0,775.0,770.0,770.0,123500],[1796371500,770.0,775.0,770.0,770.0,172100],[1796371800,770.0,775.0,770.0,770.0,610100],[1796372100,775.0,775.0,770.0,770.0,2172800],[1796372400,765.0,770.0,765.0,765.0,1288000],[1796372700,770.0,775.0,770.0,770.0,41200],[1796373000,770.0,770.0,765.0,770.0,603100],[1796373300,765.0,770.0,765.0,770.0,450900],[1796373600,770.0,775.0,765.0,770.0,1283900],[1796373900,770.0,775.0,770.0,770.0,618500],[1796374800,775.0,775.0,775.0,775.0,1386100],[1796375100,775.0,775.0,775.0,775.0,0],[1796375400,775.0,775.0,775.0,775.0,1500]]}};
+const SNAPSHOT_LABEL = "Snapshot 5 Des 2026 · 18:56 WITA";
+
+/* ---------- helpers ---------- */
+const $ = s => document.querySelector(s);
+function fmt(n, dec){
+  if(n==null || isNaN(n)) return "—";
+  if(dec===undefined) dec = Math.abs(n)>=1000?1:(Math.abs(n)>=10?2:2);
+  return n.toLocaleString("id-ID",{minimumFractionDigits:dec, maximumFractionDigits:dec});
+}
+function fmtPrice(asset, n){
+  if(asset && asset.currency==="IDR") return "Rp"+Math.round(n).toLocaleString("id-ID");
+  return "$"+fmt(n, asset && asset.id==="NASDAQ"?1:2);
+}
+function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),3200); }
+
+/* ---------- asset defs ---------- */
+const IDX_NAMES={BBCA:"Bank Central Asia",BBRI:"Bank Rakyat Indonesia",BMRI:"Bank Mandiri",TLKM:"Telkom Indonesia",GOTO:"GoTo Gojek Tokopedia",ASII:"Astra International",UNVR:"Unilever Indonesia",AMRT:"Sumber Alfaria Trijaya",ICBP:"Indofood CBP",KLBF:"Kalbe Farma"};
+const ASSETS={
+  GOLD:{id:"GOLD",name:"Emas — XAU/USD",short:"GOLD",currency:"USD",logo:'<span class="au-logo big-logo rect">Au</span>',session:"gold"},
+  BTC:{id:"BTC",name:"Bitcoin — BTC/USD",short:"B",currency:"USD",logo:'<span class="b-logo big-logo">B</span>',session:"btc"},
+  NASDAQ:{id:"NASDAQ",name:"Nasdaq 100 — US100",short:"NASDAQ",currency:"USD",logo:'<span class="n-logo big-logo rect">N</span>',session:"nasdaq"},
+};
+Object.keys(IDX_NAMES).forEach(k=>{ ASSETS[k]={id:k,name:k+" — "+IDX_NAMES[k],short:k,currency:"IDR",logo:'<span class="au-logo big-logo rect" style="background:var(--card2);color:var(--text);border:1px solid var(--line)">'+k.slice(0,2)+'</span>',session:"idx"}; });
+
+let state={tab:"gold", asset:"GOLD", tf:"M5", stock:"BBCA"};
+let journal=[];
+
+/* ---------- indicators ---------- */
+function emaArr(vals,p){ const k=2/(p+1); const out=[]; let e=vals[0]; vals.forEach((v,i)=>{ e=i===0?v:v*k+e*(1-k); out.push(e); }); return out; }
+function sma(vals,p,i){ if(i<p-1) return null; let s=0; for(let j=i-p+1;j<=i;j++) s+=vals[j]; return s/p; }
+function rsiArr(closes,p){ p=p||14; const out=new Array(closes.length).fill(50); let g=0,l=0;
+  for(let i=1;i<closes.length;i++){ const d=closes[i]-closes[i-1]; const up=Math.max(d,0), dn=Math.max(-d,0);
+    if(i<=p){ g+=up/p; l+=dn/p; if(i===p) out[i]= l===0?100:100-100/(1+g/l); }
+    else { g=(g*(p-1)+up)/p; l=(l*(p-1)+dn)/p; out[i]= l===0?100:100-100/(1+g/l); } }
+  return out; }
+function atrArr(c,p){ p=p||14; const out=new Array(c.length).fill(0); let a=0;
+  for(let i=0;i<c.length;i++){ const tr=i===0?c[i][2]-c[i][3]:Math.max(c[i][2]-c[i][3], Math.abs(c[i][2]-c[i-1][4]), Math.abs(c[i][3]-c[i-1][4]));
+    a=i===0?tr:(i<p? (a*(i)+tr)/(i+1) : (a*(p-1)+tr)/p); out[i]=a; } return out; }
+function aggregate(candles, n){ if(n===1) return candles.slice(); const out=[];
+  for(let i=0;i+candles.length%candles.length;i++){} // noop guard
+  for(let i=0;i<candles.length;i+=n){ const g=candles.slice(i,i+n); if(g.length<Math.min(2,n)) continue;
+    out.push([g[0][0], g[0][1], Math.max(...g.map(x=>x[2])), Math.min(...g.map(x=>x[3])), g[g.length-1][4], g.reduce((s,x)=>s+x[5],0)]); }
+  return out; }
+const TF_N={M5:1,M15:3,H1:12};
+
+/* ---------- signal engine v2 ---------- */
+function computeSignal(assetId, tf){
+  const raw = MARKET[assetId].candles;
+  const c = aggregate(raw, TF_N[tf]);
+  const closes=c.map(x=>x[4]), highs=c.map(x=>x[2]), lows=c.map(x=>x[3]), vols=c.map(x=>x[5]);
+  const i=c.length-1, price=closes[i];
+  const e9=emaArr(closes,9), e21=emaArr(closes,21), e50=emaArr(closes,50);
+  const rsi=rsiArr(closes), atr=atrArr(c);
+  const ema12=emaArr(closes,12), ema26=emaArr(closes,26);
+  const macd=closes.map((_,j)=>ema12[j]-ema26[j]); const macdSig=emaArr(macd,9);
+  // ADX approx
+  let adx=0; { let pdm=0,mdm=0,tr=0; const p=14;
+    for(let j=Math.max(1,i-p);j<=i;j++){ const up=highs[j]-highs[j-1], dn=lows[j-1]-lows[j];
+      pdm+= (up>dn&&up>0)?up:0; mdm+= (dn>up&&dn>0)?dn:0; tr+=Math.max(highs[j]-lows[j],Math.abs(highs[j]-closes[j-1]),Math.abs(lows[j]-closes[j-1])); }
+    if(tr>0){ const diP=100*pdm/tr, diM=100*mdm/tr; adx=(diP+diM)===0?0:100*Math.abs(diP-diM)/(diP+diM); } }
+  const volSMA = sma(vols,20,i) || vols[i] || 1;
+  const volRatio = volSMA? vols[i]/volSMA : 1;
+  // higher TF trend: aggregate x4 from current tf base
+  const htf = aggregate(raw, TF_N[tf]*4); const hCloses=htf.map(x=>x[4]); const hE=emaArr(hCloses,21);
+  const htfTrend = hCloses[hCloses.length-1] > hE[hE.length-1] ? "Bullish":"Bearish";
+  // swings
+  let swingHigh=-Infinity, swingLow=Infinity;
+  for(let j=Math.max(0,i-10);j<i;j++){ swingHigh=Math.max(swingHigh,highs[j]); swingLow=Math.min(swingLow,lows[j]); }
+  // RSI divergence (simple, last 14)
+  let divBull=false, divBear=false;
+  { let loI=i, hiI=i; for(let j=i-14;j<=i;j++){ if(j>=0){ if(lows[j]<lows[loI]) loI=j; if(highs[j]>highs[hiI]) hiI=j; } }
+    const prevLo=Math.min(...lows.slice(Math.max(0,i-28),Math.max(1,i-14))); const prevHi=Math.max(...highs.slice(Math.max(0,i-28),Math.max(1,i-14)));
+    if(lows[loI]<=prevLo && rsi[loI]>Math.min(...rsi.slice(Math.max(0,i-28),Math.max(1,i-14)))) divBull=true;
+    if(highs[hiI]>=prevHi && rsi[hiI]<Math.max(...rsi.slice(Math.max(0,i-28),Math.max(1,i-14)))) divBear=true; }
+  // candle pattern
+  const o=c[i][1], h=c[i][2], l=c[i][3], cl=c[i][4], body=Math.abs(cl-o), range=(h-l)||1e-9;
+  const engulfBull = i>0 && cl>o && c[i-1][4]<c[i-1][1] && cl>=c[i-1][1] && o<=c[i-1][4];
+  const engulfBear = i>0 && cl<o && c[i-1][4]>c[i-1][1] && cl<=c[i-1][1] && o>=c[i-1][4];
+  const pinBull = (Math.min(o,cl)-l) > body*2 && body/range>0.1;
+  const pinBear = (h-Math.max(o,cl)) > body*2 && body/range>0.1;
+
+  const factors=[]; let score=0;
+  function add(dir, pts, label){ factors.push({dir, label}); score+= dir==="up"?pts:(dir==="down"?-pts:0); }
+  add(price>e21[i]?"up":"down", 14, "Harga "+(price>e21[i]?"di atas":"di bawah")+" EMA21 — tren jangka pendek "+(price>e21[i]?"naik":"turun"));
+  add(e9[i]>e21[i]?"up":"down", 12, "EMA9 "+(e9[i]>e21[i]?"di atas":"di bawah")+" EMA21 — momentum "+(e9[i]>e21[i]?"bullish":"bearish"));
+  add(e50[i]<e50[Math.max(0,i-3)]?"down":(e50[i]>e50[Math.max(0,i-3)]?"up":"flat"), 8, "Kemiringan EMA50 "+(e50[i]>=e50[Math.max(0,i-3)]?"naik":"turun"));
+  add(rsi[i]>55?"up":(rsi[i]<45?"down":"flat"), 10, "RSI "+fmt(rsi[i],1)+(rsi[i]>55?" — momentum beli kuat":rsi[i]<45?" — momentum jual kuat":" — netral"));
+  add(macd[i]>macdSig[i]?"up":"down", 10, "MACD "+(macd[i]>macdSig[i]?"di atas":"di bawah")+" garis sinyal");
+  add(htfTrend==="Bullish"?"up":"down", 14, "Tren timeframe besar ("+tf+" ×4): "+htfTrend);
+  add(adx>=25?(price>e21[i]?"up":"down"):"flat", adx>=25?10:0, "ADX "+fmt(adx,1)+(adx>=25?" — tren kuat, arah mengikuti harga vs EMA21":adx>=18?" — tren sedang":" — di bawah 18, market cenderung sideways"));
+  add(volRatio>=1.15?(cl>=o?"up":"down"):"flat", volRatio>=1.15?8:0, "Volume "+fmt(volRatio,2)+"× rata-rata 20 — "+(volRatio>=1.15?"ada konfirmasi partisipasi":"belum ada lonjakan volume"));
+  if(divBull) add("up",10,"Divergensi bullish RSI — harga low baru, RSI tidak ikut low baru");
+  if(divBear) add("down",10,"Divergensi bearish RSI — harga high baru, RSI tidak ikut high baru");
+  if(engulfBull) add("up",8,"Pola candle: bullish engulfing di candle terakhir");
+  if(engulfBear) add("down",8,"Pola candle: bearish engulfing di candle terakhir");
+  if(pinBull && !engulfBull) add("up",6,"Pola candle: pin bar bullish (penolakan harga bawah)");
+  if(pinBear && !engulfBear) add("down",6,"Pola candle: pin bar bearish (penolakan harga atas)");
+  score=Math.max(-100,Math.min(100,score));
+
+  // direction & filters
+  let dir = score>=35?"BUY":(score<=-35?"SELL":"TUNGGU");
+  const filters=[];
+  if(adx<18) filters.push("Market sideways (ADX "+fmt(adx,1)+" < 18) — sinyal arah mudah palsu, ditahan.");
+  if(dir==="BUY" && htfTrend==="Bearish") filters.push("Melawan tren timeframe besar (Bearish) — BUY ditahan.");
+  if(dir==="SELL" && htfTrend==="Bullish") filters.push("Melawan tren timeframe besar (Bullish) — SELL ditahan.");
+  const ext = Math.abs(price-e21[i])/(atr[i]||1);
+  if(ext>2.2) filters.push("Harga overextended — "+fmt(ext,1)+"× ATR dari EMA21, rawan snapback. Ditahan dulu.");
+  // structural SL
+  let sl, tp1, tp2, risk=0;
+  if(dir==="BUY"){ sl=Math.min(swingLow - 0.25*atr[i], price-1.5*atr[i]); risk=price-sl; }
+  else if(dir==="SELL"){ sl=Math.max(swingHigh + 0.25*atr[i], price+1.5*atr[i]); risk=sl-price; }
+  const maxRisk = 3.2*atr[i];
+  if(dir!=="TUNGGU" && risk>maxRisk) filters.push("SL struktural terlalu jauh ("+fmt(risk/(atr[i]||1),1)+"× ATR > 3,2× ATR) — risiko tidak sebanding, sinyal ditahan jadi TUNGGU.");
+  let finalDir = dir;
+  if(dir!=="TUNGGU" && filters.length) finalDir="TUNGGU";
+  if(finalDir!=="TUNGGU"){ tp1 = dir==="BUY"? price+1.5*risk : price-1.5*risk; tp2 = dir==="BUY"? price+2*risk : price-2*risk; }
+  const upCount=factors.filter(f=>f.dir==="up").length, dnCount=factors.filter(f=>f.dir==="down").length;
+  const conf=Math.min(92, Math.round(38+Math.abs(score)*0.55));
+  let grade="B"; if(finalDir!=="TUNGGU"){ grade = Math.abs(score)>=75 && filters.length===0 ? "A+" : (Math.abs(score)>=55?"A":"B"); }
+  // pivots from last day candles (last 78 M5 ~ trading day approx: use previous 1/5 of series aggregated daily-ish)
+  const dayC = raw.slice(-78); const dH=Math.max(...dayC.map(x=>x[2])), dL=Math.min(...dayC.map(x=>x[3])), dC=dayC[dayC.length-1][4];
+  const P=(dH+dL+dC)/3;
+  const pivots={P, R1:2*P-dL, S1:2*P-dH, R2:P+(dH-dL), S2:P-(dH-dL)};
+  // history: scan backwards for prior signal flips, evaluate vs later candles (simplified, honest from snapshot)
+  const history=[];
+  for(let j=c.length-30;j<c.length-4 && history.length<5;j++){
+    const sLocal = (closes[j]>e21[j]?1:-1) * (rsi[j]>50?1:0.6);
+    // only record strong points
+    if(Math.abs(closes[j]-e21[j])/(atr[j]||1) > 0.4){
+      const d = closes[j]>e21[j]?"BUY":"SELL"; const slH = d==="BUY"? closes[j]-1.5*atr[j] : closes[j]+1.5*atr[j]; const tpH = d==="BUY"? closes[j]+1.5*1.5*atr[j] : closes[j]-1.5*1.5*atr[j];
+      let res="Masih Open";
+      for(let k=j+1;k<c.length;k++){ if(d==="BUY"){ if(lows[k]<=slH){res="Kena SL";break;} if(highs[k]>=tpH){res="TP1 Kena";break;} } else { if(highs[k]>=slH){res="Kena SL";break;} if(lows[k]<=tpH){res="TP1 Kena";break;} } }
+      const dt=new Date(c[j][0]*1000);
+      history.unshift({time:dt, dir:d, entry:closes[j], sl:slH, tp:tpH, res});
+    }
+  }
+  return {candles:c, price, score, dir:finalDir, rawDir:dir, grade, conf, upCount, dnCount, factors, filters,
+    entry:price, sl: finalDir!=="TUNGGU"?sl:null, tp1: finalDir!=="TUNGGU"?tp1:null, tp2: finalDir!=="TUNGGU"?tp2:null, risk,
+    rsi:rsi[i], adx, atr:atr[i], macd:macd[i]-macdSig[i], ema9:e9[i], ema21:e21[i], ema50:e50[i], volRatio, htfTrend, pivots, history,
+    dayHigh:MARKET[assetId].high, dayLow:MARKET[assetId].low, chgPct:MARKET[assetId].chgPct, prev:MARKET[assetId].prev};
+}
+
+/* ---------- chart ---------- */
+function drawChart(sig, asset){
+  const cv=$("#chart"); const dpr=window.devicePixelRatio||1;
+  const W=cv.clientWidth, H=cv.clientHeight; cv.width=W*dpr; cv.height=H*dpr;
+  const ctx=cv.getContext("2d"); ctx.scale(dpr,dpr);
+  const c=sig.candles.slice(-56); if(!c.length) return;
+  const closesAll=sig.candles.map(x=>x[4]); const e9=emaArr(closesAll,9).slice(-56), e21=emaArr(closesAll,21).slice(-56), e50=emaArr(closesAll,50).slice(-56);
+  let hi=-Infinity, lo=Infinity; c.forEach(x=>{hi=Math.max(hi,x[2]); lo=Math.min(lo,x[3]);});
+  [sig.sl,sig.tp1,sig.tp2].forEach(v=>{ if(v){hi=Math.max(hi,v); lo=Math.min(lo,v);} });
+  const pad=(hi-lo)*0.08||1; hi+=pad; lo-=pad;
+  const X=i=> 34 + (i+0.5)*((W-70)/c.length); const Y=v=> 8 + (hi-v)/((hi-lo)||1)*(H-30);
+  const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+  ctx.strokeStyle= dark?"#26313d":"#d7dee3"; ctx.fillStyle= dark?"#6d7f8d":"#8494a0"; ctx.font="10px JetBrains Mono, monospace"; ctx.lineWidth=1;
+  for(let g=0;g<=4;g++){ const v=lo+(hi-lo)*g/4, y=Y(v); ctx.beginPath(); ctx.moveTo(34,y); ctx.lineTo(W-4,y); ctx.stroke(); ctx.fillText(fmt(v, asset.currency==="IDR"?0:(Math.abs(v)>=1000?0:2)), 2, y+3); }
+  const bw=Math.max(3,(W-70)/c.length*0.62);
+  c.forEach((x,i)=>{ const up=x[4]>=x[1]; ctx.strokeStyle= up?"#22c07a":"#f0524f"; ctx.fillStyle=ctx.strokeStyle;
+    ctx.beginPath(); ctx.moveTo(X(i),Y(x[2])); ctx.lineTo(X(i),Y(x[3])); ctx.stroke();
+    const y1=Y(Math.max(x[1],x[4])), y2=Y(Math.min(x[1],x[4])); ctx.fillRect(X(i)-bw/2, y1, bw, Math.max(1.5,y2-y1)); });
+  function line(arr,color){ ctx.strokeStyle=color; ctx.lineWidth=1.4; ctx.beginPath(); arr.forEach((v,i)=>{ const x=X(i),y=Y(v); i===0?ctx.moveTo(x,y):ctx.lineTo(x,y); }); ctx.stroke(); ctx.lineWidth=1; }
+  line(e9,"#f7b500"); line(e21,"#3d8bfd"); line(e50,"#b07fe8");
+  function hline(v,color,label,dash){ if(!v) return; ctx.strokeStyle=color; ctx.setLineDash(dash||[]); ctx.beginPath(); ctx.moveTo(34,Y(v)); ctx.lineTo(W-4,Y(v)); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle=color; ctx.font="bold 10px Manrope, sans-serif"; ctx.fillText(label+" "+fmtPrice(asset,v), W-150, Y(v)-4); }
+  if(sig.dir!=="TUNGGU"){ hline(sig.entry,"#f7b500","ENTRY"); hline(sig.sl,"#f0524f","SL",[5,4]); hline(sig.tp1,"#22c07a","TP1",[5,4]); hline(sig.tp2,"#22c07a","TP2",[2,3]); }
+}
+
+/* ---------- render asset ---------- */
+function renderAsset(){
+  const assetId = state.tab==="saham" ? state.stock : state.asset;
+  const asset = ASSETS[assetId];
+  const sig = computeSignal(assetId, state.tf);
+  $("#assetTitle").innerHTML = asset.logo + '<div><h1>'+asset.name+'</h1><div class="sub">'+SNAPSHOT_LABEL+' · Timeframe '+state.tf+' · '+(asset.currency==="IDR"?"Bursa Efek Indonesia (BEI)":"Harga spot / futures proksi")+'</div></div>';
+  $("#priceNow").textContent = fmtPrice(asset, sig.price);
+  const chgEl=$("#priceChg"); const chg=sig.chgPct;
+  chgEl.textContent=(chg>=0?"▲ +":"▼ ")+fmt(chg,2)+"% hari ini · H "+fmtPrice(asset,sig.dayHigh)+" · L "+fmtPrice(asset,sig.dayLow);
+  chgEl.className="price-chg "+(chg>=0?"up":"down");
+  $("#chartTitle").textContent="Grafik Candle — "+asset.short+" · "+state.tf;
+  $("#chartNote").textContent = state.tf==="M5" ? "Candle M5 asli dari snapshot (140 candle terakhir ditampilkan 56)." : "Candle "+state.tf+" diagregasi dari candle M5 snapshot — jumlah candle lebih sedikit, itu batas data sumbernya.";
+  drawChart(sig, asset);
+  // signal card
+  const badge=$("#sigBadge");
+  if(sig.dir==="BUY"){ badge.className="sig-badge sig-buy"; badge.textContent="▲ BUY — arah candle naik"; }
+  else if(sig.dir==="SELL"){ badge.className="sig-badge sig-sell"; badge.textContent="▼ SELL — arah candle turun"; }
+  else { badge.className="sig-badge sig-wait"; badge.textContent="⏸ TUNGGU — jangan entry dulu"; }
+  $("#sigGrade").textContent = sig.dir==="TUNGGU" ? "DITAHAN" : "GRADE "+sig.grade;
+  $("#sigGrade").style.background = sig.dir==="TUNGGU" ? "var(--card2)" : "var(--gold)";
+  $("#sigGrade").style.color = sig.dir==="TUNGGU" ? "var(--amber)" : "var(--gold-dark)";
+  const fill=$("#scoreFill"); const pct=Math.abs(sig.score)/2;
+  fill.style.width=pct+"%"; fill.style.left= sig.score>=0? "50%":"calc(50% - "+pct+"%)"; fill.style.background= sig.score>=0?"var(--green)":"var(--red)";
+  $("#scoreText").textContent="Skor "+(sig.score>0?"+":"")+sig.score+" · Keyakinan "+sig.conf+"% · "+sig.upCount+" faktor naik / "+sig.dnCount+" faktor turun";
+  // gauge bulat skor
+  const gaugeColor = sig.dir==="BUY" ? "var(--green)" : sig.dir==="SELL" ? "var(--red)" : "var(--amber)";
+  const arc=$("#gaugeArc"); const CIRC=414.7;
+  arc.style.strokeDashoffset=(CIRC*(1-Math.abs(sig.score)/100)).toFixed(1);
+  arc.style.stroke=gaugeColor;
+  const gs=$("#gaugeScore"); gs.textContent=(sig.score>0?"+":"")+sig.score; gs.style.color=gaugeColor;
+  const gd=$("#gaugeDir"); gd.style.color=gaugeColor;
+  gd.textContent = sig.dir==="BUY" ? "▲ Cenderung NAIK" : sig.dir==="SELL" ? "▼ Cenderung TURUN" : "⏸ Belum Jelas — Tunggu";
+  $("#upCount").textContent=sig.upCount; $("#dnCount").textContent=sig.dnCount;
+  $("#lvEntry").textContent=fmtPrice(asset,sig.entry);
+  $("#lvSL").textContent= sig.sl? fmtPrice(asset,sig.sl):"—";
+  $("#lvTP1").textContent= sig.tp1? fmtPrice(asset,sig.tp1):"—";
+  $("#lvTP2").textContent= sig.tp2? fmtPrice(asset,sig.tp2):"—";
+  $("#planText").innerHTML = sig.dir==="TUNGGU"
+    ? "Mesin v2 menahan sinyal ini. Alasan tertulis ada di kotak filter di bawah faktor sinyal — tunggu sampai filter bersih, jangan dipaksa entry."
+    : "Rencana kelola posisi: tutup 50% di TP1, lalu geser SL ke titik impas (BEP). Risiko per trade: "+fmtPrice(asset, Math.abs(sig.risk))+" ("+fmt(sig.risk/(sig.atr||1),1)+"× ATR) — SL struktural di balik swing "+(sig.dir==="BUY"?"low":"high")+" terakhir + buffer, minimal 1,5× ATR, biar tidak gampang kesapu spike / sweep.";
+  // factors
+  $("#factorList").innerHTML = sig.factors.map(f=>'<li><span class="dot '+(f.dir==="up"?"g":f.dir==="down"?"r":"n")+'"></span><span>'+f.label+'</span></li>').join("");
+  $("#filterBox").innerHTML = sig.filters.length
+    ? '<div class="filter-box"><b>⛔ Filter kualitas aktif ('+sig.filters.length+'):</b><br>'+sig.filters.join("<br>")+'</div>'
+    : '<div class="filter-box ok"><b>✅ Semua filter kualitas lolos</b> — tidak sideways, searah tren besar, tidak overextended, dan risiko SL masih wajar.</div>';
+  // indicators
+  const inds=[["RSI (14)",fmt(sig.rsi,1)],["ADX",fmt(sig.adx,1)],["ATR (14)",fmt(sig.atr, asset.currency==="IDR"?0:2)],["MACD hist.",fmt(sig.macd, asset.currency==="IDR"?1:2)],["EMA 9",fmtPrice(asset,sig.ema9)],["EMA 21",fmtPrice(asset,sig.ema21)],["EMA 50",fmtPrice(asset,sig.ema50)],["Volume",fmt(sig.volRatio,2)+"×"], ["Tren HTF",sig.htfTrend]];
+  $("#indGrid").innerHTML=inds.map(x=>'<div class="ind"><div class="i-name">'+x[0]+'</div><div class="i-val">'+x[1]+'</div></div>').join("");
+  const pv=sig.pivots;
+  $("#pivotGrid").innerHTML=[["R2",pv.R2],["R1",pv.R1],["Pivot",pv.P],["S1",pv.S1],["S2",pv.S2]].map(x=>'<div class="ind"><div class="i-name">'+x[0]+'</div><div class="i-val">'+fmtPrice(asset,x[1])+'</div></div>').join("");
+  // checklist
+  const checks = {
+    gold:[["Sesi London / New York — likuiditas Gold paling aktif", true],["Tidak ada rilis high-impact USD dalam 30 menit ke depan (cek tab Berita)", false],["SL struktural terpasang sebelum entry", sig.dir!=="TUNGGU"],["Hindari entry tepat di R1 / S1 pivot tanpa konfirmasi candle", true]],
+    btc:[["BTC jalan 24/7 — termasuk Minggu saat aset lain tutup", true],["Waspada spike sweep: tunggu candle konfirmasi tutup, jangan kejar spike", true],["Cek funding & sentimen risk-off global di tab Berita", false],["SL struktural terpasang sebelum entry", sig.dir!=="TUNGGU"]],
+    nasdaq:[["Sesi bursa AS 21:30–04:00 WITA — di luar itu spread melebar", false],["Saham AI & cybersecurity sedang jadi penggerak utama Nasdaq", true],["FOMC 9 Des & CPI 10 Des — volatilitas besar, kecilkan lot", false],["SL struktural terpasang sebelum entry", sig.dir!=="TUNGGU"]],
+    idx:[["Jam BEI 09:00–15:30 WIB (10:00–16:30 WITA), Senin–Jumat", false],["Perhatikan arus asing: BBCA diborong lalu dilepas Rp634 M dalam 2 hari", true],["Rupiah Rp18.433/USD — pelemahan rupiah menekan IHSG", true],["SL struktural terpasang sebelum entry", sig.dir!=="TUNGGU"]]
+  };
+  $("#checkList").innerHTML=(checks[asset.session]||checks.gold).map(x=>'<li><span class="'+(x[1]?"ck":"cx")+'">'+(x[1]?"✓":"○")+'</span><span>'+x[0]+'</span></li>').join("");
+  // history
+  const wins=sig.history.filter(h=>h.res==="TP1 Kena").length, losses=sig.history.filter(h=>h.res==="Kena SL").length, closed=wins+losses;
+  const wr= closed? Math.round(wins/closed*100):null;
+  $("#historyBox").innerHTML = (closed? '<p class="note" style="margin-bottom:10px">Dari '+closed+' sinyal terakhir yang sudah selesai di data snapshot: <b style="color:var(--text)">'+wins+' TP1 kena · '+losses+' kena SL · Winrate '+wr+'%</b> — ditampilkan apa adanya.</p>':"")
+    + (sig.history.length? sig.history.map(h=>'<div style="display:flex;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px;flex-wrap:wrap"><span><b class="'+(h.dir==="BUY"?"up":"down")+'">'+h.dir+'</b> · '+h.time.toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+'</span><span class="mono">'+fmtPrice(asset,h.entry)+'</span><span style="font-weight:800;color:'+(h.res==="TP1 Kena"?"var(--green)":h.res==="Kena SL"?"var(--red)":"var(--muted)")+'">'+h.res+'</span></div>').join("") : '<div class="empty">Belum ada riwayat yang cukup di jendela data ini.</div>');
+  renderTicker(); renderWidget();
+}
+
+/* ---------- ticker ---------- */
+function renderTicker(){
+  const order=["GOLD","BTC","NASDAQ","BBCA","BBRI","BMRI","TLKM","GOTO","ASII","UNVR","AMRT","ICBP","KLBF"];
+  $("#ticker").innerHTML=order.map(k=>{ const m=MARKET[k]; const a=ASSETS[k]; const up=m.chgPct>=0;
+    return '<button class="tick" data-tick="'+k+'" type="button"><span class="t-name">'+(k==="BTC"?'<span class="b-logo" style="width:16px;height:16px;font-size:10px">B</span>':"")+a.short+'</span><span class="t-price">'+fmtPrice(a,m.price)+'</span><br><span class="t-chg '+(up?"up":"down")+'">'+(up?"▲ +":"▼ ")+fmt(m.chgPct,2)+'%</span></button>'; }).join("");
+  document.querySelectorAll("[data-tick]").forEach(b=>b.addEventListener("click",()=>{
+    const k=b.dataset.tick;
+    if(["GOLD","BTC","NASDAQ"].includes(k)){ state.tab = k==="GOLD"?"gold":k==="BTC"?"btc":"nasdaq"; state.asset=k; }
+    else { state.tab="saham"; state.stock=k; }
+    syncTabs(); renderAsset();
+  }));
+}
+
+/* ---------- stocks picker ---------- */
+function renderStockChips(){
+  $("#stockChips").innerHTML=Object.keys(IDX_NAMES).map(k=>{ const m=MARKET[k];
+    return '<button class="chip'+(state.stock===k?" active":"")+'" data-stock="'+k+'" type="button">'+k+'<small>Rp'+Math.round(m.price).toLocaleString("id-ID")+' · '+(m.chgPct>=0?"+":"")+fmt(m.chgPct,2)+'%</small></button>'; }).join("");
+  document.querySelectorAll("[data-stock]").forEach(b=>b.addEventListener("click",()=>{ state.stock=b.dataset.stock; renderStockChips(); renderAsset(); }));
+}
+
+/* ---------- news ---------- */
+const NEWS=[
+ {asset:"Bitcoin", bias:"bear", biasLabel:"Bearish — menekan BTC turun", impact:"high", impactLabel:"Dampak Tinggi",
+  title:"Bitcoin jatuh ±13–14% dalam sehari — penurunan terdalam sejak krisis FTX 2022",
+  body:"Rabu 2 Des, NSA AS mendesak percepatan migrasi ke enkripsi post-quantum karena kekhawatiran AI bisa melemahkan kriptografi. Kamis 3 Des BTC anjlok ke $50.926 — terendah sejak Agu 2024 — dengan likuidasi lebih dari $1 miliar. Laporan lanjutan menyebut enkripsi BTC (RSA-2048 / elliptic curve) belum terbukti jebol, dan BTC sempat rebound — tapi di snapshot Sabtu ini BTC lanjut melemah ke $43.636 (low $42.605), searah peringatan analis BTIG: selama belum reclaim $60.000, risiko turun ke low-$40.000-an terbuka. Arah candle: tekanan SELL masih dominan, waspada spike rebound tajam.",
+  meta:"3–4 Des 2026 · Geo TV · Anadolu Agency · HTX Insights",
+  url:"https://www.geo.tv/latest/693683-bitcoin-crash-below-5100-whats-driving-selloff", src:"Baca sumber: Geo TV"},
+ {asset:"Emas", bias:"bull", biasLabel:"Bullish — mendorong Gold naik", impact:"high", impactLabel:"Dampak Tinggi",
+  title:"Dana lari ke safe haven: Gold naik >2% mendekati $3.800 saat BTC runtuh",
+  body:"Rotasi keluar dari kripto masuk ke logam mulia: spot gold naik lebih dari 2% ke atas $3.750/oz dan sempat mendekati $3.800, silver +4%. Yield obligasi AS turun ±10 bps karena permintaan safe haven. Di snapshot ini Gold bertahan di $3.783,3 (+0,33%) dengan high $3.821,8 — bias naik selama risk-off berlanjut dan dolar melemah pasca-NFP buruk.",
+  meta:"3–4 Des 2026 · Anadolu Agency · HTX Insights",
+  url:"https://www.aa.com.tr/en/economy/global-markets-plunge-due-to-new-crypto-security-fears-ai-profitability-concerns/4147428", src:"Baca sumber: Anadolu Agency"},
+ {asset:"Nasdaq", bias:"mix", biasLabel:"Campuran — AI naik, indeks tertekan Sabtu", impact:"med", impactLabel:"Dampak Sedang",
+  title:"Nasdaq sempat jadi satu-satunya indeks yang hijau — ditopang AI & cybersecurity",
+  body:"Kamis 3 Des Nasdaq Composite naik 0,3% saat pasar lain goyah: saham AI (Anthropic +8%, AMD ±6%) dan cybersecurity (Cloudflare, Palo Alto Networks, CrowdStrike +13–14%) melonjak karena tema keamanan post-quantum. Tapi snapshot Sabtu menunjukkan Nasdaq 100 berbalik turun −2,59% ke 26.895 — profit taking + kekhawatiran valuasi AI. Arahnya campuran: jangan BUY membabi buta, tunggu konfirmasi sinyal di grafik.",
+  meta:"3–5 Des 2026 · HTX Insights · Eurasia Business News · data Yahoo Finance",
+  url:"https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-3-2026-bitcoin-slides-12-on-fears-ai-could-crack-crypto-security-nasdaq-gains-0-3-gold-jumps-to-3733/", src:"Baca sumber: Eurasia Business News"},
+ {asset:"Ekonomi AS", bias:"bull", biasLabel:"Bullish Gold · Bearish USD", impact:"high", impactLabel:"Dampak Tinggi",
+  title:"NFP November jeblok: −6 ribu pekerjaan vs perkiraan +90 ribu",
+  body:"BLS merilis Jumat 4 Des: ekonomi AS justru kehilangan 6.000 pekerjaan di November (perkiraan ±+90 ribu, bulan sebelumnya +144 ribu direvisi), pengangguran 4,0%. Data tenaga kerja yang lemah melemahkan dolar dan memicu rebound emas & perak setelah rilis. Untuk trader: angka buruk = tekanan ke USD, biasanya mengangkat Gold — tapi respons BTC gagal bertahan (rebound tidak kuat).",
+  meta:"Rilis 4 Des 2026 · BLS via IndexBox · TradeLuma calendar review",
+  url:"https://www.indexbox.io/blog/bitcoin-slides-to-two-year-low-as-jobs-data-disappoints/", src:"Baca sumber: IndexBox"},
+ {asset:"Saham IDX", bias:"mix", biasLabel:"Campuran — asing berbalik arah dalam 2 hari", impact:"high", impactLabel:"Dampak Tinggi",
+  title:"Asing borong BBCA Rp353,7 M (2 Des), lalu balik jual Rp634 M (3 Des) — IHSG turun ke 5.413",
+  body:"BBCA jadi saham paling diburu asing di awal Desember (net buy Rp420,49 M pada 1 Des, Rp353,71 M pada 2 Des), lalu berbalik jadi yang paling dilepas: net sell Rp634,1 M pada 3 Des, BBCA turun 3,64% ke Rp5.950 dan IHSG melemah 0,39% ke 5.413,13. Rupiah di kisaran Rp18.433/USD ikut menekan. Di snapshot Sabtu BBCA pulih ke Rp6.100 (+2,52%) — arus asing yang berbalik cepat ini alasan kenapa sinyal saham IDX di app ini tetap wajib menunggu konfirmasi, bukan menebak arus asing.",
+  meta:"1–3 Des 2026 · Ajaib / Kontan · Maybank Sekuritas",
+  url:"https://ajaib.co.id/belajar/saham/saham-bbca-anjlok-5-950-asing-net-sell-634-miliar", src:"Baca sumber: Ajaib"},
+ {asset:"Saham IDX", bias:"bull", biasLabel:"Bullish jangka pendek — penopang IHSG", impact:"med", impactLabel:"Dampak Sedang",
+  title:"Awal Desember IHSG +1,52%: pembelian asing terkonsentrasi di BBCA & BBRI",
+  body:"1 Des IHSG ditutup 5.476,18 (+1,52%) dengan net buy asing Rp619,22 miliar — 66,9% dari 10 saham teratas mengalir ke BBCA (Rp420,49 M) dan BBRI (Rp213,97 M). BBCA, TLKM, BBRI & ASII menyumbang 47,8% kenaikan indeks. Konsentrasi seperti ini bikin IHSG rapuh kalau asing berbalik — dan itu yang terjadi 3 Des (lihat kartu di atas).",
+  meta:"1 Des 2026 · Banyu Capital / data BEI & Stockbit",
+  url:"https://banyucapital.com/ihsg-eod-1-desember-2026/", src:"Baca sumber: Banyu Capital"},
+];
+const CAL=[
+ {when:"Jum, 4 Des · 21:30 WITA", ev:"Nonfarm Payrolls (NFP) AS — November", cur:"USD", impact:"high", fc:"± +90 ribu", prev:"+144 ribu", act:"−6 ribu", note:"Sudah rilis — jauh di bawah perkiraan. USD melemah, Gold rebound."},
+ {when:"Kam, 10 Des · 03:00 WITA", ev:"Keputusan Suku Bunga FOMC + Dot Plot", cur:"USD", impact:"high", fc:"4,00–4,25% (pasar pricing kenaikan 25 bps ±96%)", prev:"3,75–4,00%", act:"Belum rilis", note:"Acara terbesar minggu ini. Kenaikan + nada hawkish = tekanan ke Gold, BTC & Nasdaq. Hindari posisi besar sebelum rilis."},
+ {when:"Kam, 10 Des · 21:30 WITA", ev:"CPI / Inflasi AS — November", cur:"USD", impact:"high", fc:"Core ±0,3% MoM", prev:"—", act:"Belum rilis", note:"Keluar sehari setelah FOMC — bisa membalikkan arah tren pasca-FOMC."},
+ {when:"Sel, 15 Des · 21:30 WITA", ev:"PPI / Inflasi Produsen AS — November", cur:"USD", impact:"med", fc:"—", prev:"—", act:"Belum rilis", note:"Sinyal inflasi pipa — dampak sedang ke Gold & Nasdaq."},
+ {when:"Rab, 16 Des · 21:30 WITA", ev:"Retail Sales AS — November", cur:"USD", impact:"med", fc:"—", prev:"—", act:"Belum rilis", note:"Kekuatan konsumen AS — berpengaruh ke Nasdaq & sentimen risiko."},
+ {when:"Rab, 23 Des · 21:30 WITA", ev:"PCE Price Index + GDP AS (estimasi ke-3)", cur:"USD", impact:"high", fc:"Core PCE vs 3,1% sebelumnya", prev:"Core PCE 3,1%", act:"Belum rilis", note:"Ukuran inflasi favorit The Fed — penentu arah akhir tahun."},
+];
+function renderNews(){
+  $("#newsGrid").innerHTML=NEWS.map(n=>'<article class="news-card"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="bias '+(n.bias==="bull"?"bull":n.bias==="bear"?"bear":"mix")+'">'+(n.bias==="bull"?"▲ ":n.bias==="bear"?"▼ ":"◆ ")+n.biasLabel+'</span><span class="impact '+n.impact+'">'+n.impactLabel+'</span></div><h3>'+n.title+'</h3><p>'+n.body+'</p><div class="news-meta"><span>'+n.meta+'</span></div><a href="'+n.url+'" target="_blank" rel="noopener" style="font-weight:700;font-size:13px;margin-top:auto">'+n.src+' ↗</a></article>').join("");
+  $("#calList").innerHTML=CAL.map(c=>'<div class="cal-row"><div class="when">'+c.when+'<br><span class="impact '+c.impact+'">'+(c.impact==="high"?"● HIGH":"● MEDIUM")+' · '+c.cur+'</span></div><div><div class="ev">'+c.ev+'</div><div class="note">'+c.note+'</div></div><div class="cal-nums"><span>Forecast<br><b>'+c.fc+'</b></span><span>Previous<br><b>'+c.prev+'</b></span><span>Actual<br><b>'+c.act+'</b></span></div></div>').join("");
+}
+
+/* ---------- unduh file — tautan asli ditempel ke halaman (klik otomatis tanpa tautan di DOM diblokir webview/Firefox) ---------- */
+let lastDlUrl=null;
+function saveBlobFile(name, blob){
+  if(lastDlUrl){ try{ URL.revokeObjectURL(lastDlUrl); }catch(e){} }
+  const url=URL.createObjectURL(blob); lastDlUrl=url;
+  const a=document.createElement("a");
+  a.href=url; a.download=name; a.rel="noopener"; a.style.display="none";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(()=>{ a.remove(); },800);
+  return url;
+}
+
+/* ---------- journal ---------- */
+function escHtml(s){ return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function renderJournal(){
+  const closed=journal.filter(j=>j.result==="TP"||j.result==="SL");
+  const wins=journal.filter(j=>j.result==="TP").length;
+  const wr=closed.length? Math.round(wins/closed.length*100):null;
+  let pnl=0; journal.forEach(j=>{ if(j.exit!=null && j.entry){ const d=j.dir==="BUY"? j.exit-j.entry : j.entry-j.exit; pnl+=d; } });
+  $("#jStats").innerHTML=[["Total Trade",journal.length],["Sudah Selesai",closed.length],["Winrate (TP vs SL)", wr===null?"—":wr+"%"],["Total P/L (poin harga)", fmt(pnl,2)]].map(x=>'<div class="stat"><div class="s-n">'+x[0]+'</div><div class="s-v">'+x[1]+'</div></div>').join("");
+  if(!journal.length){ $("#jTableWrap").innerHTML='<div class="empty">Jurnal sesi ini masih kosong. Tambah catatan trade pertamamu di atas — mis. trade BTC yang kena spike dulu baru turun itu, biar jadi pelajaran tercatat.</div>'; return; }
+  $("#jTableWrap").innerHTML='<div style="overflow-x:auto"><table class="j-table"><thead><tr><th>Waktu</th><th>Aset</th><th>Arah</th><th>Entry</th><th>Exit</th><th>Hasil</th><th>Catatan</th><th></th></tr></thead><tbody>'
+    + journal.map((j,idx)=>'<tr><td data-l="Waktu">'+escHtml(j.time)+'</td><td data-l="Aset">'+escHtml(j.asset)+'</td><td data-l="Arah"><b class="'+(j.dir==="BUY"?"up":"down")+'">'+escHtml(j.dir)+'</b></td><td data-l="Entry">'+fmt(j.entry,2)+'</td><td data-l="Exit">'+(j.exit==null?"—":fmt(j.exit,2))+'</td><td data-l="Hasil">'+escHtml(j.result)+'</td><td data-l="Catatan" style="font-family:Manrope,sans-serif">'+escHtml(j.note)+'</td><td><button class="btn small" data-del="'+idx+'" type="button">Hapus</button></td></tr>').join("")
+    +'</tbody></table></div>';
+  document.querySelectorAll("[data-del]").forEach(b=>b.addEventListener("click",()=>{ journal.splice(+b.dataset.del,1); renderJournal(); }));
+}
+$("#jForm").addEventListener("submit",e=>{ e.preventDefault();
+  const entry=parseFloat($("#jEntry").value); if(isNaN(entry)){ toast("Isi harga entry dulu ya."); return; }
+  const exitRaw=$("#jExit").value; const exit=exitRaw===""?null:parseFloat(exitRaw);
+  journal.unshift({time:new Date().toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}), asset:$("#jAsset").value, dir:$("#jDir").value, entry, exit, result:$("#jResult").value, note:$("#jNote").value||"—"});
+  renderJournal(); toast("Catatan trade ditambahkan ke jurnal sesi ini."); e.target.reset();
+});
+$("#exportCsv").addEventListener("click",()=>{
+  if(!journal.length){ toast("Jurnal masih kosong — belum ada yang bisa di-export."); return; }
+  const csv="waktu,aset,arah,entry,exit,hasil,catatan\n"+journal.map(j=>[j.time,j.asset,j.dir,j.entry,j.exit==null?"":j.exit,j.result,'"'+String(j.note).replace(/"/g,'""')+'"'].join(",")).join("\n");
+  saveBlobFile("jurnal-trading.csv", new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}));
+  toast("File jurnal-trading.csv di-download — cek folder Download / Unduhan.");
+});
+$("#clearJournal").addEventListener("click",()=>{ journal=[]; renderJournal(); toast("Jurnal sesi ini dibersihkan."); });
+
+/* ---------- tabs / tf ---------- */
+function syncTabs(){
+  document.querySelectorAll("#tabs .tab").forEach(t=>t.classList.toggle("active", t.dataset.tab===state.tab));
+  const isAsset=["gold","btc","nasdaq","saham"].includes(state.tab);
+  $("#sec-asset").classList.toggle("active", isAsset);
+  $("#sec-berita").classList.toggle("active", state.tab==="berita");
+  $("#sec-jurnal").classList.toggle("active", state.tab==="jurnal");
+  $("#stockPicker").style.display = state.tab==="saham" ? "block":"none";
+  if(state.tab==="gold") state.asset="GOLD"; if(state.tab==="btc") state.asset="BTC"; if(state.tab==="nasdaq") state.asset="NASDAQ";
+  if(state.tab==="saham") renderStockChips();
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+document.querySelectorAll("#tabs .tab").forEach(t=>t.addEventListener("click",()=>{ state.tab=t.dataset.tab; syncTabs(); if(["gold","btc","nasdaq","saham"].includes(state.tab)) renderAsset(); }));
+document.querySelectorAll(".tf").forEach(b=>b.addEventListener("click",()=>{ state.tf=b.dataset.tf; document.querySelectorAll(".tf").forEach(x=>x.classList.toggle("active",x===b)); renderAsset(); }));
+window.addEventListener("resize",()=>{ if(["gold","btc","nasdaq","saham"].includes(state.tab)) renderAsset(); });
+
+/* ---------- download & refresh ---------- */
+/* Link download disiapkan SEJAK halaman dibuka dan ditempel ke tombol kuning asli di halaman.
+   Tidak ada klik otomatis buatan JavaScript — ketukan pengguna pada link asli inilah yang
+   diizinkan browser & webview untuk mengunduh file. */
+let fileUrl=null;
+function buildFileHtml(){
+  const clone=document.documentElement.cloneNode(true);
+  const db=clone.querySelector("#downloadBtn"); if(db) db.setAttribute("href","#");
+  const ob=clone.querySelector("#openFileBtn"); if(ob) ob.setAttribute("href","#");
+  const st=clone.querySelector("#dlStatus"); if(st) st.textContent="Link download disiapkan otomatis saat file ini dibuka — ketuk tombol “Download File (.html)” di bagian atas, di bawah logo B besar.";
+  const sp=clone.querySelector("#splash"); if(sp) sp.remove();
+  const tst=clone.querySelector("#toast"); if(tst){ tst.classList.remove("show"); tst.textContent=""; }
+  return "<!doctype html>\n"+clone.outerHTML;
+}
+function prepareDownloadLinks(){
+  try{
+    if(fileUrl){ try{ URL.revokeObjectURL(fileUrl); }catch(e){} }
+    fileUrl=URL.createObjectURL(new Blob([buildFileHtml()],{type:"text/html;charset=utf-8"}));
+    const dl=$("#downloadBtn"); dl.href=fileUrl; dl.setAttribute("download","sinyal-trading-gold-btc-nasdaq-saham-idx.html");
+    $("#openFileBtn").href=fileUrl;
+    $("#dlStatus").innerHTML="✅ <b>Link download sudah siap</b> — ketuk tombol <b>“⬇ Download File (.html)”</b> di bagian atas, di bawah logo B besar. File yang ter-download berisi data yang sedang tampil di halaman ini.";
+  }catch(e){
+    $("#dlStatus").textContent="Link otomatis gagal disiapkan di browser ini — pakai Cara 3: tekan Ctrl+S untuk menyimpan halaman ini sebagai file .html.";
+  }
+}
+$("#refreshBtn").addEventListener("click", async ()=>{
+  const note=$("#refreshNote"); note.textContent="Mencoba mengambil data live dari Yahoo Finance…";
+  const symMap={GOLD:"GC=F",BTC:"BTC-USD",NASDAQ:"%5ENDX",BBCA:"BBCA.JK",BBRI:"BBRI.JK",BMRI:"BMRI.JK",TLKM:"TLKM.JK",GOTO:"GOTO.JK",ASII:"ASII.JK",UNVR:"UNVR.JK",AMRT:"AMRT.JK",ICBP:"ICBP.JK",KLBF:"KLBF.JK"};
+  let ok=0;
+  for(const k of Object.keys(symMap)){
+    try{
+      const target="https://query1.finance.yahoo.com/v8/finance/chart/"+symMap[k]+"?interval=5m&range=5d";
+      const res=await fetch("https://api.allorigins.win/raw?url="+encodeURIComponent(target));
+      if(!res.ok) throw new Error("proxy");
+      const data=await res.json(); const r=data.chart.result[0]; const q=r.indicators.quote[0]; const candles=[];
+      r.timestamp.forEach((t,idx)=>{ if(q.open[idx]!=null&&q.close[idx]!=null) candles.push([t,q.open[idx],q.high[idx],q.low[idx],q.close[idx],q.volume?q.volume[idx]||0:0]); });
+      if(candles.length>20){ MARKET[k].candles=candles.slice(-140); MARKET[k].price=r.meta.regularMarketPrice; MARKET[k].high=r.meta.regularMarketDayHigh; MARKET[k].low=r.meta.regularMarketDayLow; const prev=r.meta.previousClose||r.meta.chartPreviousClose; if(prev) MARKET[k].chgPct=Math.round((r.meta.regularMarketPrice-prev)/prev*10000)/100; ok++; }
+    }catch(e){ /* keep snapshot */ }
+  }
+  if(ok){ note.innerHTML="Status data: <b>berhasil refresh live</b> untuk "+ok+" aset · "+new Date().toLocaleString("id-ID")+" · Sumber: Yahoo Finance via proxy publik."; renderAsset(); prepareDownloadLinks(); toast("Data berhasil di-refresh live untuk "+ok+" aset — link download juga diperbarui dengan data terbaru ini."); }
+  else { note.innerHTML="Status data: refresh live <b>gagal</b> (proxy publik tidak merespons / offline) — tetap memakai <b>snapshot 5 Des 2026 18:56 WITA</b>. Coba lagi nanti, atau pakai tombol Download untuk menyimpan versi snapshot ini."; toast("Refresh live gagal — snapshot tetap dipakai."); }
+});
+
+/* ---------- widget ---------- */
+function renderWidget(){
+  try{
+    const rows=["GOLD","BTC","NASDAQ","BBCA"].map(k=>{ const s=computeSignal(k,"M5"); const a=ASSETS[k];
+      return '<div class="w-row"><span><b>'+a.short+'</b> · '+fmtPrice(a,s.price)+'</span><span style="font-weight:900;color:'+(s.dir==="BUY"?"#2ee59d":s.dir==="SELL"?"#ff7a76":"#ffb020")+'">'+s.dir+(s.dir!=="TUNGGU"?" · "+s.grade:"")+'</span></div>'; }).join("");
+    $("#widgetCard").innerHTML='<div style="font-weight:900;font-size:13px;margin-bottom:4px">Sinyal M5 · '+SNAPSHOT_LABEL+'</div>'+rows;
+  }catch(e){}
+}
+
+/* ---------- splash, install aplikasi & mode standalone ---------- */
+(function(){
+  // Splash: tampil sebentar dengan logo B besar, lalu hilang
+  var splash=document.getElementById("splash");
+  function hideSplash(){ if(splash) splash.classList.add("hide"); setTimeout(function(){ if(splash) splash.remove(); },600); }
+  if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches){ hideSplash(); }
+  else { window.addEventListener("load",function(){ setTimeout(hideSplash,750); }); setTimeout(hideSplash,2600); }
+  if(splash) splash.addEventListener("click",hideSplash);
+
+  // Deteksi sudah ter-install (dibuka dari ikon di desktop / layar utama)
+  var standalone=(window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone===true;
+  if(standalone) document.body.classList.add("is-standalone");
+
+  // Tombol Install — pakai jendela install bawaan browser (event beforeinstallprompt) kalau tersedia
+  var deferredInstall=null;
+  var installBtn=document.getElementById("installBtn");
+  var installStatus=document.getElementById("installStatus");
+  window.addEventListener("beforeinstallprompt",function(e){
+    e.preventDefault(); deferredInstall=e;
+    if(installStatus) installStatus.innerHTML="<b>Siap di-install:</b> ketuk tombol <b>⬇ Install Aplikasi</b> di atas — jendela install akan langsung muncul, ikon <b>B kuning</b> akan terpasang di desktop &amp; taskbar laptop-mu.";
+    if(installBtn) installBtn.textContent="⬇ Install Aplikasi — Siap!";
+  });
+  if(installBtn) installBtn.addEventListener("click",async function(){
+    if(deferredInstall){
+      try{ var showInstallDialog=deferredInstall.prompt.bind(deferredInstall); showInstallDialog(); var choice=await deferredInstall.userChoice; if(choice && choice.outcome==="accepted"){ toast("Aplikasi sedang di-install — cek ikon B kuning di desktop / taskbar-mu."); } deferredInstall=null; }catch(err){}
+    } else if(standalone){
+      toast("Kamu sudah membuka aplikasi yang ter-install.");
+    } else {
+      // Prompt otomatis tidak tersedia (di dalam aplikasi Muse / iOS / Firefox) — arahkan ke cara manual yang sudah tertulis
+      if(installStatus){ installStatus.scrollIntoView({behavior:"smooth",block:"center"}); }
+      toast("Ikuti cara install manual di bawah tombol ini — menu ⋮ browser → Install halaman sebagai aplikasi.");
+    }
+  });
+  window.addEventListener("appinstalled",function(){
+    document.body.classList.add("is-standalone");
+    toast("Berhasil! Aplikasi ter-install — buka dari ikon B kuning di desktop / layar utama.");
+  });
+
+  // Service worker untuk offline setelah install (hanya di konteks https/hosted; gagal diam-diam di file:// atau iframe)
+  if("serviceWorker" in navigator && location.protocol.indexOf("http")===0){
+    window.addEventListener("load",function(){ navigator.serviceWorker.register("data:application/javascript;base64,LyogU2lueWFsIFRyYWRpbmcg4oCUIFNlcnZpY2UgV29ya2VyIChvZmZsaW5lIHNuYXBzaG90KQogICBDYWNoZS1maXJzdCB1bnR1ayBoYWxhbWFuICYgaWtvbiBzdXBheWEgYXBsaWthc2kgdGV0YXAgYmlzYSBkaWJ1a2EKICAgc2V0ZWxhaCBkaS1pbnN0YWxsLCB3YWxhdSBpbnRlcm5ldCBtYXRpLiBEYXRhIGhhcmdhIHRldGFwIHNuYXBzaG90CiAgIGJlcmxhYmVsIHRhbmdnYWwgZGkgZGFsYW0gaGFsYW1hbi4gKi8KY29uc3QgQ0FDSEUgPSAic2lueWFsLXRyYWRpbmctdjUtYXBwIjsKY29uc3QgQ09SRSA9IFsKICAiLi4vaW5kZXguaHRtbCIsCiAgIi4vbWFuaWZlc3Qud2VibWFuaWZlc3QiLAogICIuL2ljb24tMTkyLnBuZyIsCiAgIi4vaWNvbi01MTIucG5nIiwKICAiLi9hcHBsZS10b3VjaC1pY29uLnBuZyIKXTsKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJpbnN0YWxsIiwgKGUpID0+IHsKICBlLndhaXRVbnRpbCgKICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKChjKSA9PiBjLmFkZEFsbChDT1JFKS5jYXRjaCgoKSA9PiB7fSkpLnRoZW4oKCkgPT4gc2VsZi5za2lwV2FpdGluZygpKQogICk7Cn0pOwpzZWxmLmFkZEV2ZW50TGlzdGVuZXIoImFjdGl2YXRlIiwgKGUpID0+IHsKICBlLndhaXRVbnRpbCgKICAgIGNhY2hlcy5rZXlzKCkudGhlbigoa2V5cykgPT4gUHJvbWlzZS5hbGwoa2V5cy5maWx0ZXIoKGspID0+IGsgIT09IENBQ0hFKS5tYXAoKGspID0+IGNhY2hlcy5kZWxldGUoaykpKSkudGhlbigoKSA9PiBzZWxmLmNsaWVudHMuY2xhaW0oKSkKICApOwp9KTsKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJmZXRjaCIsIChlKSA9PiB7CiAgaWYgKGUucmVxdWVzdC5tZXRob2QgIT09ICJHRVQiKSByZXR1cm47CiAgZS5yZXNwb25kV2l0aCgKICAgIGNhY2hlcy5tYXRjaChlLnJlcXVlc3QpLnRoZW4oKGhpdCkgPT4gewogICAgICBjb25zdCBuZXQgPSBmZXRjaChlLnJlcXVlc3QpLnRoZW4oKHJlcykgPT4gewogICAgICAgIGlmIChyZXMgJiYgcmVzLnN0YXR1cyA9PT0gMjAwICYmIGUucmVxdWVzdC51cmwuc3RhcnRzV2l0aChzZWxmLmxvY2F0aW9uLm9yaWdpbikpIHsKICAgICAgICAgIGNvbnN0IGNvcHkgPSByZXMuY2xvbmUoKTsKICAgICAgICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKChjKSA9PiBjLnB1dChlLnJlcXVlc3QsIGNvcHkpKS5jYXRjaCgoKSA9PiB7fSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXM7CiAgICAgIH0pLmNhdGNoKCgpID0+IGhpdCk7CiAgICAgIHJldHVybiBoaXQgfHwgbmV0OwogICAgfSkKICApOwp9KTsK").catch(function(){}); });
+  }
+})();
+
+/* ---------- init ---------- */
+renderNews(); renderJournal(); syncTabs(); renderAsset(); prepareDownloadLinks();
+</script>
+</body>
+</html>
